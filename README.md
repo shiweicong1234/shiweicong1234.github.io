@@ -5,6 +5,18 @@ Chinese director, screenwriter, actor and producer. A graduate of the Beijing Fi
 
 [中文官网](https://shiweicong.bigapplekk.chatgpt.site/) · [English](https://shiweicong.bigapplekk.chatgpt.site/en) · [国内备用站](https://shiweicong1234.github.io/) · [45 秒作品集锦 / Showreel](https://shiweicong.bigapplekk.chatgpt.site/reel) · [合作联系 / Contact](https://shiweicong.bigapplekk.chatgpt.site/contact)
 
+## 国际拍摄与编导制片 · International production
+
+施维聪有国际拍摄经验，参与过面向日本市场的本土竖屏剧项目。创作定位为**低成本、高质量**，可兼任编剧、导演与制片人。
+
+Shi Weicong has international filming experience, including work on locally produced vertical dramas for the Japanese market. He aims to make high-quality work on limited budgets and can take on writing, directing and producing within a single project.
+
+[《反转时空爱上你》](https://shiweicong.bigapplekk.chatgpt.site/film-loop)第 1 集和第 11 集的片尾列出施维聪的编剧、导演、总制片人之一及出品人署名。日本项目的具体分工以各片公开资料为准。
+
+The end credits of episodes 1 and 11 of [《反转时空爱上你》](https://shiweicong.bigapplekk.chatgpt.site/en-film-loop) list Shi as a writer, director, one of the chief producers and a presenting producer. Credits for the Japanese productions are documented separately where available.
+
+[日本竖屏剧项目](https://shiweicong.bigapplekk.chatgpt.site/vertical) · [Vertical dramas](https://shiweicong.bigapplekk.chatgpt.site/en-vertical) · [编导制片署名记录](https://shiweicong1234.github.io/work-loop.json) · [日本项目资料](https://shiweicong1234.github.io/work-jp1.json)
+
 ## 从三场戏开始 · Three places to start
 
 ### 剧集　《危情关系》 · The Dangerous Love
