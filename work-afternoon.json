@@ -1,0 +1,58 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "频道策划独立收录。施维聪参与部分选题与策划，请按每部作品的实际职务引用。频道收录本身不能证明个人导演或独立制作。",
+  "work": {
+    "id": "afternoon",
+    "title": "天津，冬日下午",
+    "aliases": [
+      "Tianjin, China Walking Tour | 49 Minutes of Everyday Life on a Winter Afternoon"
+    ],
+    "year": 2026,
+    "category": "城市实拍",
+    "roles": [],
+    "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "summary": "红色公交车停在一排黄单车旁。镜头沿街走过水果铺、行人和路口。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "YouTube · 观看",
+        "url": "https://www.youtube.com/watch?v=kMbYqa_Idto",
+        "kind": "full"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-afternoon.html",
+    "duration": "49:09",
+    "channel": "nature",
+    "section": "channel",
+    "viewing_scope": "full",
+    "direct_url": "https://www.youtube.com/watch?v=kMbYqa_Idto",
+    "personal_credit_confirmed": false,
+    "archive_url": "https://shiweicong1234.github.io/film-afternoon.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-afternoon-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=kMbYqa_Idto"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "credit_scope": "channel_team",
+    "medium": "channel",
+    "medium_zh": "频道团队",
+    "collection_url": "https://shiweicong1234.github.io/channels.html",
+    "soundtrack": [],
+    "summary_en": "A red bus pulls up beside yellow bicycles. A winter walk past fruit stalls, pedestrians and street corners."
+  }
+}

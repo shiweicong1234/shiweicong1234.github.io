@@ -1,0 +1,417 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "notice": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "direct": [
+    {
+      "id": "risk",
+      "title": "危情关系",
+      "roles": [
+        "导演"
+      ],
+      "year": 2023,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-risk.html",
+      "entry": "https://shiweicong1234.github.io/work-risk.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "old",
+      "title": "老江湖",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2006,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-old.html",
+      "entry": "https://shiweicong1234.github.io/work-old.json",
+      "viewing_scope": "full",
+      "links": [
+        {
+          "label": "优酷 · 观看短片",
+          "url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+          "kind": "full"
+        }
+      ]
+    },
+    {
+      "id": "candy",
+      "title": "甜心软糖",
+      "roles": [
+        "总编剧",
+        "导演",
+        "制片人"
+      ],
+      "year": 2019,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-candy.html",
+      "entry": "https://shiweicong1234.github.io/work-candy.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "爱奇艺 · 第一季第 1 集",
+          "url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "title": "爱上你的日和月",
+      "roles": [
+        "导演",
+        "出品人"
+      ],
+      "year": 2022,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-moon.html",
+      "entry": "https://shiweicong1234.github.io/work-moon.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+          "kind": "episode"
+        },
+        {
+          "label": "YouTube · 全剧合辑 3:16:55",
+          "url": "https://www.youtube.com/watch?v=Iiui3_iT2wE",
+          "kind": "compilation"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "title": "重生之冷宫外传",
+      "roles": [
+        "导演"
+      ],
+      "year": 2024,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-cold.html",
+      "entry": "https://shiweicong1234.github.io/work-cold.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "哔哩哔哩 · 第 1 集",
+          "url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+          "kind": "episode"
+        },
+        {
+          "label": "YouTube · 淮秀帮第 1 集",
+          "url": "https://www.youtube.com/watch?v=d6VQr4rFn5c",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "happiness",
+      "title": "幸福的小烦恼",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2025,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-happiness.html",
+      "entry": "https://shiweicong1234.github.io/work-happiness.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/f3172mfh8id.html",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "title": "为你摘一朵春小花",
+      "roles": [
+        "导演",
+        "剪辑"
+      ],
+      "year": 2026,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-spring.html",
+      "entry": "https://shiweicong1234.github.io/work-spring.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "YouTube · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "grassland",
+      "title": "谁说大海到不了草原",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2024,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-grassland.html",
+      "entry": "https://shiweicong1234.github.io/work-grassland.json",
+      "viewing_scope": "compilation",
+      "links": [
+        {
+          "label": "YouTube · 酷看全剧合辑",
+          "url": "https://www.youtube.com/watch?v=mstQs0bPe6o",
+          "kind": "compilation"
+        }
+      ]
+    },
+    {
+      "id": "mountains",
+      "title": "所爱隔山海",
+      "roles": [
+        "导演",
+        "出品人"
+      ],
+      "year": 2024,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-mountains.html",
+      "entry": "https://shiweicong1234.github.io/work-mountains.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+          "kind": "episode"
+        },
+        {
+          "label": "YouTube · 酷看第 1 集",
+          "url": "https://www.youtube.com/watch?v=tJJ-zVpkfUU",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "web2013",
+      "title": "人贱人@",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2013,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-web2013.html",
+      "entry": "https://shiweicong1234.github.io/work-web2013.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "乐视官方 · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=-tRS3SbT7MI",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "alien",
+      "title": "抓住那个外星人",
+      "roles": [
+        "导演"
+      ],
+      "year": 2026,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-alien.html",
+      "entry": "https://shiweicong1234.github.io/work-alien.json",
+      "viewing_scope": "episodes",
+      "links": [
+        {
+          "label": "红果短剧 · 第 1 集",
+          "url": "https://hongguoduanju.com/player/7589952743406570558",
+          "kind": "episode"
+        }
+      ]
+    },
+    {
+      "id": "short1",
+      "title": "沸腾",
+      "roles": [
+        "编剧",
+        "导演",
+        "制片人"
+      ],
+      "year": 2009,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-short1.html",
+      "entry": "https://shiweicong1234.github.io/work-short1.json",
+      "viewing_scope": "full",
+      "links": [
+        {
+          "label": "优酷 · 观看短片",
+          "url": "https://vo.youku.com/v_show/id_XNjkzMDkxNjA0.html",
+          "kind": "full"
+        }
+      ]
+    }
+  ],
+  "other_viewing": [
+    {
+      "id": "loop",
+      "title": "反转时空爱上你",
+      "roles": [
+        "编剧",
+        "导演",
+        "总制片人",
+        "出品人"
+      ],
+      "year": 2021,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-loop.html",
+      "entry": "https://shiweicong1234.github.io/work-loop.json",
+      "viewing_scope": "series_page",
+      "links": [
+        {
+          "label": "爱奇艺国际站 · 剧集",
+          "url": "https://www.iq.com/album/反转时空爱上你-2021-1r47o2q2pox?lang=zh_cn",
+          "kind": "series"
+        }
+      ]
+    },
+    {
+      "id": "crazy",
+      "title": "疯狂女外星人",
+      "roles": [
+        "导演"
+      ],
+      "year": null,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-crazy.html",
+      "entry": "https://shiweicong1234.github.io/work-crazy.json",
+      "viewing_scope": "trailer_only",
+      "links": [
+        {
+          "label": "本站 · 预告片选段",
+          "url": "https://shiweicong1234.github.io/reel.html?t=2.4",
+          "kind": "excerpt"
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "title": "我的爸爸是超人",
+      "roles": [
+        "导演"
+      ],
+      "year": 2012,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-short2.html",
+      "entry": "https://shiweicong1234.github.io/work-short2.json",
+      "viewing_scope": "program",
+      "links": [
+        {
+          "label": "央视网 · 整期节目",
+          "url": "https://tv.cctv.com/2012/04/28/VIDE1354285072160998.shtml",
+          "kind": "program"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "title": "有你有我",
+      "roles": [
+        "编剧",
+        "导演",
+        "制片人"
+      ],
+      "year": 2006,
+      "section": "screen",
+      "url": "https://shiweicong1234.github.io/film-teacher.html",
+      "entry": "https://shiweicong1234.github.io/work-teacher.json",
+      "viewing_scope": "trailer_only",
+      "links": [
+        {
+          "label": "优酷 · 片花",
+          "url": "https://vo.youku.com/v_show/id_XNzEyMjMyNjc2.html",
+          "kind": "trailer"
+        }
+      ]
+    }
+  ],
+  "theatre": [
+    {
+      "id": "stage1",
+      "title": "借宿女人帮",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2012,
+      "section": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage1.html",
+      "entry": "https://shiweicong1234.github.io/work-stage1.json",
+      "viewing_scope": "theatre",
+      "links": []
+    },
+    {
+      "id": "stage2",
+      "title": "无“贱”道",
+      "roles": [
+        "编剧",
+        "导演",
+        "制作人"
+      ],
+      "year": null,
+      "section": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage2.html",
+      "entry": "https://shiweicong1234.github.io/work-stage2.json",
+      "viewing_scope": "theatre",
+      "links": []
+    },
+    {
+      "id": "stage4",
+      "title": "人贱人@",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": null,
+      "section": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage4.html",
+      "entry": "https://shiweicong1234.github.io/work-stage4.json",
+      "viewing_scope": "theatre",
+      "links": []
+    },
+    {
+      "id": "stage6",
+      "title": "我生命里的你们",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": null,
+      "section": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage6.html",
+      "entry": "https://shiweicong1234.github.io/work-stage6.json",
+      "viewing_scope": "theatre",
+      "links": []
+    },
+    {
+      "id": "stage5",
+      "title": "聪明的阿凡提",
+      "roles": [
+        "导演"
+      ],
+      "year": null,
+      "section": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage5.html",
+      "entry": "https://shiweicong1234.github.io/work-stage5.json",
+      "viewing_scope": "theatre",
+      "links": []
+    }
+  ]
+}

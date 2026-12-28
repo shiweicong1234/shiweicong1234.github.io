@@ -1,0 +1,42 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "话剧按舞台版本收录。这里提供演出资料和创作分工，尚未核实可公开观看的全场录像。",
+  "work": {
+    "id": "stage7",
+    "title": "民国屌丝的抗战传奇——嘀咕2",
+    "aliases": [
+      "嘀咕2"
+    ],
+    "year": null,
+    "category": "话剧",
+    "roles": [
+      "编剧"
+    ],
+    "credit_note": "职务据本人简历。",
+    "summary": "《嘀咕》系列的第二部舞台作品，故事的时代背景转入民国抗战时期。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-stage7.html",
+    "theatre_kind": "话剧",
+    "section": "theatre",
+    "direct_url": null,
+    "summary_type": "program_note",
+    "archive_url": "https://shiweicong1234.github.io/film-stage7.html",
+    "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage7",
+    "recognition": [],
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "职务据本人简历。",
+    "credit_scope": "work",
+    "medium": "theatre",
+    "medium_zh": "话剧",
+    "collection_url": "https://shiweicong1234.github.io/theatre.html",
+    "soundtrack": [],
+    "summary_en": "The second play in the Digu series moves the story to wartime Republican China."
+  }
+}

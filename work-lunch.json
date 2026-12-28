@@ -1,0 +1,58 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "频道策划独立收录。施维聪参与部分选题与策划，请按每部作品的实际职务引用。频道收录本身不能证明个人导演或独立制作。",
+  "work": {
+    "id": "lunch",
+    "title": "妈妈做饭为什么这么快？",
+    "aliases": [
+      "媽媽做飯為什麼這麼快？兩道菜還冒著熱氣，鍋都刷好了 ｜ How Mom Times Lunch"
+    ],
+    "year": 2026,
+    "category": "生活实拍",
+    "roles": [],
+    "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "summary": "两道菜还冒着热气，锅已经洗干净了。一顿午饭里，有好几件事在同时发生。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "YouTube · 观看",
+        "url": "https://www.youtube.com/watch?v=EiJIYNXfgjA",
+        "kind": "full"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-lunch.html",
+    "duration": "07:57",
+    "channel": "nature",
+    "section": "channel",
+    "viewing_scope": "full",
+    "direct_url": "https://www.youtube.com/watch?v=EiJIYNXfgjA",
+    "personal_credit_confirmed": false,
+    "archive_url": "https://shiweicong1234.github.io/film-lunch.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-lunch-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=EiJIYNXfgjA"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "credit_scope": "channel_team",
+    "medium": "channel",
+    "medium_zh": "频道团队",
+    "collection_url": "https://shiweicong1234.github.io/channels.html",
+    "soundtrack": [],
+    "summary_en": "Two dishes are still steaming and the wok is already clean. Watch how many jobs overlap in making lunch."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "restoration",
+    "title": "泰坦尼克号 3D 版",
+    "aliases": [
+      "Titanic 3D"
+    ],
+    "year": 2012,
+    "category": "电影",
+    "roles": [
+      "局部修复工作"
+    ],
+    "credit_note": "据本人简历，担任约一分钟修复片段的中方导演。此项为局部修复工作。",
+    "summary": "杰克与露丝在泰坦尼克号的首航中相识。电影于 2012 年以 3D 版本重映，施维聪的工作限于其中约一分钟内容的修复。",
+    "viewing_note": "链接为二十世纪影业英国频道发布的 3D 版预告片，用来辨认版本。预告片不一定包含本人参与修复的镜头。",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "片方 · 3D 版预告",
+        "url": "https://www.youtube.com/watch?v=CSq7i7v_D5o",
+        "kind": "trailer"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-restoration.html",
+    "section": "screen",
+    "viewing_scope": "trailer_only",
+    "direct_url": null,
+    "archive_url": "https://shiweicong1234.github.io/film-restoration.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-restoration-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=CSq7i7v_D5o"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "据本人简历，担任约一分钟修复片段的中方导演。此项为局部修复工作。",
+    "credit_scope": "work",
+    "medium": "film",
+    "medium_zh": "电影",
+    "collection_url": "https://shiweicong1234.github.io/film.html",
+    "soundtrack": [
+      {
+        "id": "restoration-theme",
+        "name": "My Heart Will Go On",
+        "work_id": "restoration",
+        "placement": "theme",
+        "performer": "Céline Dion",
+        "access": "album",
+        "platform": "Apple Music Classical",
+        "url": "https://classical.music.apple.com/cn/album/506688603",
+        "source_url": "https://classical.music.apple.com/cn/album/506688603"
+      }
+    ],
+    "summary_en": "The story of Jack and Rose returned to cinemas in 3D in 2012. Shi worked on the restoration of about a minute of footage."
+  }
+}

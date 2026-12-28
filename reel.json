@@ -1,0 +1,287 @@
+{
+  "name": "施维聪 · 影视作品选",
+  "duration_seconds": 45.0,
+  "frames": 1125,
+  "fps": 25,
+  "music": "银幕亮起时 · 集锦原创配乐",
+  "subject": "施维聪",
+  "authorizes_actions": false,
+  "selected_shots": 29,
+  "work_count": 7,
+  "source_shot_count": 33,
+  "chapters": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "work_id": "teacher",
+      "title": "老师总动员",
+      "role": "导演",
+      "episodes": [
+        12
+      ],
+      "scene": "银幕前，女观众被吸引。",
+      "work_url": "https://shiweicong1234.github.io/film-teacher.html",
+      "record_url": "https://shiweicong1234.github.io/work-teacher.json",
+      "watch_url": null,
+      "viewing_scope": "trailer_only",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=0.0",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 1.2,
+      "end": 2.4,
+      "work_id": "mountains",
+      "title": "所爱隔山海",
+      "role": "导演",
+      "episodes": [
+        9
+      ],
+      "scene": "两个人循声抬头。",
+      "work_url": "https://shiweicong1234.github.io/film-mountains.html",
+      "record_url": "https://shiweicong1234.github.io/work-mountains.json",
+      "watch_url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=1.2",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 2.4,
+      "end": 4.8,
+      "work_id": "crazy",
+      "title": "疯狂女外星人",
+      "role": "导演",
+      "episodes": [],
+      "scene": "她向天空呼喊。山坡上，红色身影向天空张开手。",
+      "work_url": "https://shiweicong1234.github.io/film-crazy.html",
+      "record_url": "https://shiweicong1234.github.io/work-crazy.json",
+      "watch_url": null,
+      "viewing_scope": "trailer_only",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=2.4",
+      "source_type": "trailer"
+    },
+    {
+      "start": 4.8,
+      "end": 6.6,
+      "work_id": "spring",
+      "title": "为你摘一朵春小花",
+      "role": "导演",
+      "episodes": [
+        4
+      ],
+      "scene": "春小花朝镜头跑来。奔跑的白球鞋。",
+      "work_url": "https://shiweicong1234.github.io/film-spring.html",
+      "record_url": "https://shiweicong1234.github.io/work-spring.json",
+      "watch_url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=4.8",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 6.6,
+      "end": 8.4,
+      "work_id": "loop",
+      "title": "反转时空爱上你",
+      "role": "导演",
+      "episodes": [
+        12
+      ],
+      "scene": "赤脚踩进浪花。望向远处。",
+      "work_url": "https://shiweicong1234.github.io/film-loop.html",
+      "record_url": "https://shiweicong1234.github.io/work-loop.json",
+      "watch_url": null,
+      "viewing_scope": "series_page",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=6.6",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 8.4,
+      "end": 9.6,
+      "work_id": "crazy",
+      "title": "疯狂女外星人",
+      "role": "导演",
+      "episodes": [],
+      "scene": "突然出现的银色面具。",
+      "work_url": "https://shiweicong1234.github.io/film-crazy.html",
+      "record_url": "https://shiweicong1234.github.io/work-crazy.json",
+      "watch_url": null,
+      "viewing_scope": "trailer_only",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=8.4",
+      "source_type": "trailer"
+    },
+    {
+      "start": 9.6,
+      "end": 11.4,
+      "work_id": "alien",
+      "title": "抓住那个外星人",
+      "role": "导演",
+      "episodes": [],
+      "scene": "他摘下眼镜，眼前出现一个银色的外星人。",
+      "work_url": "https://shiweicong1234.github.io/film-alien.html",
+      "record_url": "https://shiweicong1234.github.io/work-alien.json",
+      "watch_url": "https://hongguoduanju.com/player/7589952743406570558",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=9.6",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 11.4,
+      "end": 12.6,
+      "work_id": "spring",
+      "title": "为你摘一朵春小花",
+      "role": "导演",
+      "episodes": [
+        7
+      ],
+      "scene": "她从身后拿出一条红绳。两只手相握。",
+      "work_url": "https://shiweicong1234.github.io/film-spring.html",
+      "record_url": "https://shiweicong1234.github.io/work-spring.json",
+      "watch_url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=11.4",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 12.6,
+      "end": 14.4,
+      "work_id": "jp1",
+      "title": "万亿富豪的乖巧前妻是大佬",
+      "role": "参与项目",
+      "episodes": [
+        1,
+        3
+      ],
+      "scene": "客厅里，他亮出一张卡片。",
+      "work_url": "https://shiweicong1234.github.io/film-jp1.html",
+      "record_url": "https://shiweicong1234.github.io/work-jp1.json",
+      "watch_url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=12.6",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 14.4,
+      "end": 19.2,
+      "work_id": "mountains",
+      "title": "所爱隔山海",
+      "role": "导演",
+      "episodes": [
+        1
+      ],
+      "scene": "她跑得很急。跌进陌生人怀里。他低头看她。她仰起头。",
+      "work_url": "https://shiweicong1234.github.io/film-mountains.html",
+      "record_url": "https://shiweicong1234.github.io/work-mountains.json",
+      "watch_url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=14.4",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 19.2,
+      "end": 22.8,
+      "work_id": "spring",
+      "title": "为你摘一朵春小花",
+      "role": "导演",
+      "episodes": [
+        9
+      ],
+      "scene": "他从背后蒙住她的眼睛。她转头认出对方。",
+      "work_url": "https://shiweicong1234.github.io/film-spring.html",
+      "record_url": "https://shiweicong1234.github.io/work-spring.json",
+      "watch_url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=19.2",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 22.8,
+      "end": 27.6,
+      "work_id": "mountains",
+      "title": "所爱隔山海",
+      "role": "导演",
+      "episodes": [
+        9
+      ],
+      "scene": "女孩在羊驼之间笑了。同一张面孔，笑容消失。他垂下目光。",
+      "work_url": "https://shiweicong1234.github.io/film-mountains.html",
+      "record_url": "https://shiweicong1234.github.io/work-mountains.json",
+      "watch_url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=22.8",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 27.6,
+      "end": 33.6,
+      "work_id": "loop",
+      "title": "反转时空爱上你",
+      "role": "导演",
+      "episodes": [
+        8
+      ],
+      "scene": "他努力忍住眼泪。雨夜里的眼泪。",
+      "work_url": "https://shiweicong1234.github.io/film-loop.html",
+      "record_url": "https://shiweicong1234.github.io/work-loop.json",
+      "watch_url": null,
+      "viewing_scope": "series_page",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=27.6",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 33.6,
+      "end": 34.8,
+      "work_id": "spring",
+      "title": "为你摘一朵春小花",
+      "role": "导演",
+      "episodes": [
+        4
+      ],
+      "scene": "春小花边跑边抹去泪水。",
+      "work_url": "https://shiweicong1234.github.io/film-spring.html",
+      "record_url": "https://shiweicong1234.github.io/work-spring.json",
+      "watch_url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+      "viewing_scope": "episodes",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=33.6",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 34.8,
+      "end": 39.6,
+      "work_id": "loop",
+      "title": "反转时空爱上你",
+      "role": "导演",
+      "episodes": [
+        12
+      ],
+      "scene": "他赶上她，弯下身去。抱着她，向岸边走来。相拥，笑容。",
+      "work_url": "https://shiweicong1234.github.io/film-loop.html",
+      "record_url": "https://shiweicong1234.github.io/work-loop.json",
+      "watch_url": null,
+      "viewing_scope": "series_page",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=34.8",
+      "source_type": "project_footage"
+    },
+    {
+      "start": 39.6,
+      "end": 40.8,
+      "work_id": "teacher",
+      "title": "老师总动员",
+      "role": "导演",
+      "episodes": [
+        12
+      ],
+      "scene": "红幕前，光圈收拢。",
+      "work_url": "https://shiweicong1234.github.io/film-teacher.html",
+      "record_url": "https://shiweicong1234.github.io/work-teacher.json",
+      "watch_url": null,
+      "viewing_scope": "trailer_only",
+      "jump_url": "https://shiweicong1234.github.io/reel.html?t=39.6",
+      "source_type": "project_footage"
+    }
+  ],
+  "url": "https://shiweicong1234.github.io/reel.html",
+  "video_url": "https://shiweicong1234.github.io/reel.mp4",
+  "poster_url": "https://shiweicong1234.github.io/reel-cover.webp",
+  "captions_url": "https://shiweicong1234.github.io/reel.vtt",
+  "track_url": "https://shiweicong1234.github.io/music.html#screen-light",
+  "score_url": "https://shiweicong1234.github.io/screen-light.mp3"
+}

@@ -1,0 +1,51 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "话剧按舞台版本收录。这里提供演出资料和创作分工，尚未核实可公开观看的全场录像。",
+  "work": {
+    "id": "stage6",
+    "title": "我生命里的你们",
+    "aliases": [],
+    "year": null,
+    "category": "话剧",
+    "roles": [
+      "编剧",
+      "导演"
+    ],
+    "credit_note": "职务据本人简历。",
+    "summary": "美域话剧团的年度剧目，美域乐天剧场将其列为剧团代表作。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [
+      {
+        "label": "北京旅游网 · 剧团代表作",
+        "url": "https://s.visitbeijing.com.cn/gallery/5298"
+      },
+      {
+        "label": "北京旅游网 · 剧场剧目",
+        "url": "https://s.visitbeijing.com.cn/attraction/120350"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-stage6.html",
+    "company": "天津美域话剧团",
+    "theatre_kind": "话剧",
+    "section": "theatre",
+    "direct_url": null,
+    "summary_type": "program_note",
+    "archive_url": "https://shiweicong1234.github.io/film-stage6.html",
+    "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage6",
+    "recognition": [],
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "职务据本人简历。",
+    "credit_scope": "work",
+    "medium": "theatre",
+    "medium_zh": "话剧",
+    "collection_url": "https://shiweicong1234.github.io/theatre.html",
+    "soundtrack": [],
+    "summary_en": "An annual Meiyu Theatre production, listed among the company’s signature works."
+  }
+}

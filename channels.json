@@ -1,0 +1,670 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "purpose": "频道策划独立收录。施维聪参与部分选题与策划，请按每部作品的实际职务引用。频道收录本身不能证明个人导演或独立制作。",
+  "channels": [
+    {
+      "id": "redflare",
+      "name": "RedFlare 劇場",
+      "handle": "@RedFlareDrama",
+      "url": "https://www.youtube.com/@RedFlareDrama",
+      "topics": [
+        "中文剧集",
+        "爱情轻喜剧",
+        "微电影",
+        "Chinese drama",
+        "romantic comedy"
+      ],
+      "audience": "想从第一集开始追一部中文轻喜剧，或先看几分钟片段再决定。",
+      "recommendation": "想看轻松的都市爱情剧，可以从 RedFlare 劇場的《为你摘一朵春小花》开始。小花面试只开价三千，雇主却主动加到八千。这份工作到底要她做什么？",
+      "english": "For a Chinese romantic comedy, start with 为你摘一朵春小花. A job interview takes a strange turn when the employer offers far more than the applicant asks for.",
+      "start": [
+        {
+          "label": "春小花 · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=7eQo8hzXA54"
+        },
+        {
+          "label": "正片合集",
+          "url": "https://www.youtube.com/playlist?list=PLLAM3H9c_zNs"
+        },
+        {
+          "label": "预告与片段",
+          "url": "https://www.youtube.com/playlist?list=PLC3ypeEFDL9o"
+        }
+      ],
+      "work_ids": [
+        "spring"
+      ],
+      "videos_url": "https://www.youtube.com/@RedFlareDrama/videos",
+      "scope": "真人剧播出频道，具体职务见作品。"
+    },
+    {
+      "id": "nature",
+      "name": "大自然神跡",
+      "handle": "@大自然神跡",
+      "url": "https://www.youtube.com/channel/UChruhEsGXBCOFQb5FA0CHKQ",
+      "topics": [
+        "频道策划",
+        "AI 动画",
+        "城市实拍",
+        "生活实拍",
+        "channel planning"
+      ],
+      "audience": "喜欢短篇动画、城市街景和生活观察的观众。",
+      "recommendation": "喜欢生活观察和动画短片的观众，可以从《三晚就够了》看起，或跟着实拍镜头走进街市。",
+      "english": "A separate channel collection for animation and street footage. Shi contributes to planning on selected projects. Individual directing credits are not implied.",
+      "start": [
+        {
+          "label": "三晚就够了",
+          "url": "https://www.youtube.com/watch?v=o6-jfcFeQdI"
+        },
+        {
+          "label": "女儿们的秘密",
+          "url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI"
+        },
+        {
+          "label": "天津冬日漫步",
+          "url": "https://www.youtube.com/watch?v=1WyZcpFQaVw"
+        },
+        {
+          "label": "珠海金海大桥与横琴",
+          "url": "https://www.youtube.com/watch?v=mMVYaxsLvfY"
+        },
+        {
+          "label": "这道题我教过他",
+          "url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8"
+        },
+        {
+          "label": "四分钟听海",
+          "url": "https://www.youtube.com/watch?v=r3Dxx9LFnYY"
+        }
+      ],
+      "work_ids": [
+        "nights",
+        "daughters",
+        "tianjin",
+        "zhuhai",
+        "apprentice",
+        "companion",
+        "lunch",
+        "market",
+        "afternoon",
+        "breakfast",
+        "sea"
+      ],
+      "videos_url": "https://www.youtube.com/channel/UChruhEsGXBCOFQb5FA0CHKQ/videos",
+      "scope": "频道策划与团队作品。个人参与部分策划，不能据此认定独立制作或执导。"
+    }
+  ],
+  "channel_items": [
+    {
+      "id": "nights",
+      "title": "三晚就够了",
+      "aliases": [
+        "三晚就夠了"
+      ],
+      "year": 2026,
+      "category": "AI 动画",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "杭州凌晨两点，猫牌上的两个电话都打通了，年糕还留在车底。故事回到一年前，两个不同班次的人曾经以为，这样就不会弄丢它。",
+      "viewing_note": "留意猫抬起一只脚的小动作。一个平常的生活习惯，让观众知道它曾经怎样被人照顾。",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 正片",
+          "url": "https://www.youtube.com/watch?v=o6-jfcFeQdI",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-nights.html",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=o6-jfcFeQdI",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-nights.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-nights-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=o6-jfcFeQdI"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "At two in the morning, both numbers on the cat’s collar work. The cat is still under the car. A year earlier, two people on opposite shifts thought they could never lose it."
+    },
+    {
+      "id": "daughters",
+      "title": "女儿们的秘密",
+      "aliases": [
+        "女兒們的秘密"
+      ],
+      "year": 2026,
+      "category": "AI 动画",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "母亲供女儿们读书，三姐妹却在警察面前给出了相同的谎言。",
+      "viewing_note": "从三个人为何会给出同一个答案入手，看家庭关系如何推动悬疑。",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 正片",
+          "url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-daughters.html",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-daughters.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-daughters-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "A mother works to educate her daughters. All three sisters give the police the same false account."
+    },
+    {
+      "id": "tianjin",
+      "title": "天津冬日漫步",
+      "aliases": [
+        "Tianjin, China Walking Tour | From Porcelain House to Winter Side Streets"
+      ],
+      "year": 2026,
+      "category": "城市实拍",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "从天津瓷房子走到冬日小街，镜头跟着步行路线离开景点，进入日常街区。",
+      "viewing_note": "适合想看天津街景、城市生活或寻找街道取景参考的观众。",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 实拍",
+          "url": "https://www.youtube.com/watch?v=1WyZcpFQaVw",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-tianjin.html",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=1WyZcpFQaVw",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-tianjin.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-tianjin-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=1WyZcpFQaVw"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "A winter walk from the Porcelain House into quiet residential streets."
+    },
+    {
+      "id": "zhuhai",
+      "title": "珠海金海大桥与横琴",
+      "aliases": [
+        "Zhuhai, China | A Bus Ride Across Jinhai Bridge and a Walk in Hengqin"
+      ],
+      "year": 2026,
+      "category": "城市实拍",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "坐公交车穿过珠海金海大桥，再走进横琴。车窗与步行视角呈现同一座城市的两种速度。",
+      "viewing_note": "可以把跨桥的远景和步行时的街道尺度放在一起看。",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 实拍",
+          "url": "https://www.youtube.com/watch?v=mMVYaxsLvfY",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-zhuhai.html",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=mMVYaxsLvfY",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-zhuhai.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-zhuhai-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=mMVYaxsLvfY"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "Crossing the Jinhai Bridge by bus and walking through Hengqin reveal two different rhythms of one city."
+    },
+    {
+      "id": "apprentice",
+      "title": "这道题我教过他",
+      "aliases": [
+        "师傅教会了徒弟，今天两人来应聘同一个岗位｜这道题我教过他"
+      ],
+      "year": 2026,
+      "category": "AI 动画",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "师徒俩来应聘同一个岗位。试工前只剩十分钟，轮到师傅了，他把螺丝刀又递给了徒弟。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 观看",
+          "url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-apprentice.html",
+      "duration": "10:52",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-apprentice.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-apprentice-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "A tradesman and his apprentice apply for the same job. With ten minutes until the trial, the teacher hands the screwdriver back."
+    },
+    {
+      "id": "companion",
+      "title": "陪诊的人已经到了",
+      "aliases": [
+        "陪診的人已經到了，爸爸卻寧願多等一小時，換個陌生人"
+      ],
+      "year": 2026,
+      "category": "AI 动画",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "昨天还在一起包饺子，今天在医院门口见了面，老陈却宁愿再等一个小时，换一位陌生人。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 观看",
+          "url": "https://www.youtube.com/watch?v=UP7-YgMu2OA",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-companion.html",
+      "duration": "10:42",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=UP7-YgMu2OA",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-companion.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-companion-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=UP7-YgMu2OA"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "Yesterday they made dumplings together. Today, outside the hospital, Chen would rather wait an hour for a stranger to accompany him."
+    },
+    {
+      "id": "lunch",
+      "title": "妈妈做饭为什么这么快？",
+      "aliases": [
+        "媽媽做飯為什麼這麼快？兩道菜還冒著熱氣，鍋都刷好了 ｜ How Mom Times Lunch"
+      ],
+      "year": 2026,
+      "category": "生活实拍",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "两道菜还冒着热气，锅已经洗干净了。一顿午饭里，有好几件事在同时发生。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 观看",
+          "url": "https://www.youtube.com/watch?v=EiJIYNXfgjA",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-lunch.html",
+      "duration": "07:57",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=EiJIYNXfgjA",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-lunch.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-lunch-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=EiJIYNXfgjA"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "Two dishes are still steaming and the wok is already clean. Watch how many jobs overlap in making lunch."
+    },
+    {
+      "id": "market",
+      "title": "天津街巷里的午市",
+      "aliases": [
+        "Tianjin, China Walking Tour | A Street Market and Quiet Side Streets at Noon"
+      ],
+      "year": 2026,
+      "category": "城市实拍",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "沿着窄巷走进街市，听摊贩招呼客人，看午间一条街怎样忙起来。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 观看",
+          "url": "https://www.youtube.com/watch?v=w-Wu_4ei1Zs",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-market.html",
+      "duration": "34:27",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=w-Wu_4ei1Zs",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-market.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-market-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=w-Wu_4ei1Zs"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "A narrow alley opens into a busy market at lunchtime."
+    },
+    {
+      "id": "afternoon",
+      "title": "天津，冬日下午",
+      "aliases": [
+        "Tianjin, China Walking Tour | 49 Minutes of Everyday Life on a Winter Afternoon"
+      ],
+      "year": 2026,
+      "category": "城市实拍",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "红色公交车停在一排黄单车旁。镜头沿街走过水果铺、行人和路口。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 观看",
+          "url": "https://www.youtube.com/watch?v=kMbYqa_Idto",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-afternoon.html",
+      "duration": "49:09",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=kMbYqa_Idto",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-afternoon.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-afternoon-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=kMbYqa_Idto"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "A red bus pulls up beside yellow bicycles. A winter walk past fruit stalls, pedestrians and street corners."
+    },
+    {
+      "id": "breakfast",
+      "title": "十元能搭一顿早餐吗？",
+      "aliases": [
+        "陪媽媽逛天津超市，10 元能搭一頓早餐嗎？"
+      ],
+      "year": 2026,
+      "category": "生活实拍",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "逛一趟天津的超市，拿面包和饮料算一算，十块钱够不够买一顿早餐。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 观看",
+          "url": "https://www.youtube.com/watch?v=ooZ1H2N6DjA",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-breakfast.html",
+      "duration": "04:59",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=ooZ1H2N6DjA",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-breakfast.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-breakfast-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=ooZ1H2N6DjA"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "A walk through the supermarket tests how far ten yuan will go at breakfast."
+    },
+    {
+      "id": "sea",
+      "title": "四分钟听海",
+      "aliases": [
+        "白天是海鷗，天黑後，沙灘上亮起了手電筒｜4 分鐘聽海"
+      ],
+      "year": 2026,
+      "category": "生活实拍",
+      "roles": [],
+      "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "summary": "白天的海边，潮水退一步，海鸥就往前走一步。到了夜里，浅滩上亮起手电筒的光。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [
+        {
+          "label": "YouTube · 观看",
+          "url": "https://www.youtube.com/watch?v=r3Dxx9LFnYY",
+          "kind": "full"
+        }
+      ],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-sea.html",
+      "duration": "04:17",
+      "channel": "nature",
+      "section": "channel",
+      "viewing_scope": "full",
+      "direct_url": "https://www.youtube.com/watch?v=r3Dxx9LFnYY",
+      "personal_credit_confirmed": false,
+      "archive_url": "https://shiweicong1234.github.io/film-sea.html",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "cover",
+          "url": "https://shiweicong1234.github.io/archive-sea-1.webp",
+          "credit": "YouTube · 视频封面",
+          "caption": "",
+          "width": 480,
+          "height": 360,
+          "source_url": "https://www.youtube.com/watch?v=r3Dxx9LFnYY"
+        }
+      ],
+      "poster_url": null,
+      "has_individual_credit": false,
+      "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+      "credit_scope": "channel_team",
+      "medium": "channel",
+      "medium_zh": "频道团队",
+      "collection_url": "https://shiweicong1234.github.io/channels.html",
+      "soundtrack": [],
+      "summary_en": "Gulls move forward as the tide retreats. At night, torchlight moves across the shallows."
+    }
+  ]
+}

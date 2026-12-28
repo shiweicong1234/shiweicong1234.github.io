@@ -1,0 +1,156 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "cold",
+    "title": "重生之冷宫外传",
+    "aliases": [
+      "冷宫外传"
+    ],
+    "year": 2024,
+    "category": "短剧",
+    "roles": [
+      "导演"
+    ],
+    "credit_note": "导演由施维聪本人确认。淮秀帮发布，合集另含预告和番外。",
+    "summary": "办公室里受老板管，穿越到后宫，老板竟然成了皇上。淮秀帮把职场关系搬进了宫墙里。",
+    "viewing_note": "淮秀帮在哔哩哔哩与 YouTube 发布了 5 集正片，哔哩哔哩合集还收录了预告及番外。",
+    "episodes": 5,
+    "watch": [
+      {
+        "label": "哔哩哔哩 · 第 1 集",
+        "url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "淮秀帮 · 合集",
+        "url": "https://space.bilibili.com/20706631/channel/collectiondetail?sid=4246454",
+        "kind": "playlist"
+      },
+      {
+        "label": "哔哩哔哩 · 预告",
+        "url": "https://www.bilibili.com/video/BV197z5YNEcK/",
+        "kind": "trailer"
+      },
+      {
+        "label": "YouTube · 淮秀帮第 1 集",
+        "url": "https://www.youtube.com/watch?v=d6VQr4rFn5c",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 淮秀帮播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLCuO6aFOyp9pBgHwkuNgYyWFs5iwNHWa0",
+        "kind": "playlist"
+      },
+      {
+        "label": "哔哩哔哩 · 番外《假如胖橘重生遇到如懿》",
+        "url": "https://www.bilibili.com/video/BV1muqZYkES8/",
+        "kind": "extra"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-cold.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.bilibili.com/video/BV1T1z3YJEKB/"
+      },
+      {
+        "number": 2,
+        "url": "https://www.bilibili.com/video/BV1VwzbYkE5L/"
+      },
+      {
+        "number": 3,
+        "url": "https://www.bilibili.com/video/BV17jiRY7EAa/"
+      },
+      {
+        "number": 4,
+        "url": "https://www.bilibili.com/video/BV1pnqAY2EMG/"
+      },
+      {
+        "number": 5,
+        "url": "https://www.bilibili.com/video/BV1SBBjYvEQi/"
+      }
+    ],
+    "episode_note": "淮秀帮在哔哩哔哩发布的分集。",
+    "other_editions": [
+      {
+        "name": "YouTube · 淮秀帮",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=d6VQr4rFn5c",
+            "provider": "YouTube · 淮秀帮"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=qz-KdWDz8gs",
+            "provider": "YouTube · 淮秀帮"
+          },
+          {
+            "number": 3,
+            "url": "https://www.youtube.com/watch?v=WDpLDo895ng",
+            "provider": "YouTube · 淮秀帮"
+          },
+          {
+            "number": 4,
+            "url": "https://www.youtube.com/watch?v=6CuO7mV9I98",
+            "provider": "YouTube · 淮秀帮"
+          },
+          {
+            "number": 5,
+            "url": "https://www.youtube.com/watch?v=Y5Iu0W_umsU",
+            "provider": "YouTube · 淮秀帮"
+          }
+        ],
+        "note": "YouTube · 淮秀帮发布的分集。"
+      }
+    ],
+    "episode_provider": "哔哩哔哩 · 淮秀帮",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+    "primary_credit": "导演",
+    "role_source": "施维聪本人确认",
+    "archive_url": "https://shiweicong1234.github.io/film-cold.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-cold-1.webp",
+        "credit": "哔哩哔哩 · 淮秀帮",
+        "caption": "剧集封面",
+        "width": 1120,
+        "height": 630,
+        "source_url": "https://www.bilibili.com/video/BV1T1z3YJEKB/"
+      },
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-cold-2.webp",
+        "credit": "哔哩哔哩 · 淮秀帮",
+        "caption": "合集番外",
+        "width": 1120,
+        "height": 630,
+        "source_url": "https://www.bilibili.com/video/BV1muqZYkES8/"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "施维聪本人确认",
+    "credit_scope": "work",
+    "medium": "vertical",
+    "medium_zh": "竖屏剧",
+    "collection_url": "https://shiweicong1234.github.io/vertical.html",
+    "market": "domestic",
+    "market_zh": "国内",
+    "country": "CN",
+    "orientation": "portrait",
+    "soundtrack": [],
+    "summary_en": "She travels back in time to the imperial court only to find that the emperor is her boss from the office."
+  }
+}

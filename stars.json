@@ -1,0 +1,25 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "fiction": {
+    "id": "stars",
+    "name": "捕星者",
+    "category": "科幻小说",
+    "status": "writing",
+    "status_zh": "创作中",
+    "author": "施维聪",
+    "description": "火星和木星之间，有人靠捕获小行星为生。小杰也曾捕获过一颗。",
+    "illustration": {
+      "kind": "illustration",
+      "url": "https://shiweicong1234.github.io/archive-stars-1.webp",
+      "credit": "《捕星者》插画",
+      "caption": "小杰在太空",
+      "width": 1536,
+      "height": 1024
+    },
+    "url": "https://shiweicong1234.github.io/stars.html",
+    "full_text_published_here": false
+  },
+  "description_en": "Between Mars and Jupiter, some people make a living catching asteroids. Xiaojie once caught one too."
+}

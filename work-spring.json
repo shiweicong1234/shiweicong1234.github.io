@@ -1,0 +1,171 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "spring",
+    "title": "为你摘一朵春小花",
+    "aliases": [
+      "為你摘一朵春小花",
+      "春小花"
+    ],
+    "year": 2026,
+    "category": "剧集",
+    "roles": [
+      "导演",
+      "剪辑"
+    ],
+    "credit_note": "导演、剪辑见第 4 集和第 8 集样片片尾。年份按 RedFlare 劇場上线时间。",
+    "summary": "春小花进城找工作，开口要三千，雇主沈夏至却给八千。从这场面试开始，一个直来直去的姑娘和一个嘴硬的作家住进了彼此的生活。",
+    "viewing_note": "先看第一集的工资谈判。钱给得越多，观众反而越想知道，这份工作有什么条件。",
+    "episodes": 12,
+    "watch": [
+      {
+        "label": "YouTube · 第 1 集",
+        "url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "正片合集",
+        "url": "https://www.youtube.com/playlist?list=PLLAM3H9c_zNs",
+        "kind": "playlist"
+      },
+      {
+        "label": "预告与片段",
+        "url": "https://www.youtube.com/playlist?list=PLC3ypeEFDL9o",
+        "kind": "clips"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-spring.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+        "topic": "意外的工资条件"
+      },
+      {
+        "number": 2,
+        "url": "https://www.youtube.com/watch?v=qOFhgEUs2Tg",
+        "topic": "白天的争执与夜里的陪伴"
+      },
+      {
+        "number": 3,
+        "url": "https://www.youtube.com/watch?v=zqYH9SmI6ec",
+        "topic": "一句迟来的谢谢"
+      },
+      {
+        "number": 4,
+        "url": "https://www.youtube.com/watch?v=ma9uaAYWWgw",
+        "topic": "小花的去留"
+      },
+      {
+        "number": 5,
+        "url": "https://www.youtube.com/watch?v=4WHnf6EOUuk",
+        "topic": "前任的解释"
+      },
+      {
+        "number": 6,
+        "url": "https://www.youtube.com/watch?v=s052q2kuiXc",
+        "topic": "临时的婚约"
+      },
+      {
+        "number": 7,
+        "url": "https://www.youtube.com/watch?v=KbVRlS4Eu1Q",
+        "topic": "谁是外人"
+      },
+      {
+        "number": 8,
+        "url": "https://www.youtube.com/watch?v=kJptiK57GD4",
+        "topic": "真正的应聘者"
+      },
+      {
+        "number": 9,
+        "url": "https://www.youtube.com/watch?v=--K_gt82r-U",
+        "topic": "钥匙和戒指"
+      }
+    ],
+    "trailer_links": [
+      {
+        "number": 1,
+        "url": "https://www.youtube.com/watch?v=HTGJxcOb0e8"
+      },
+      {
+        "number": 2,
+        "url": "https://www.youtube.com/watch?v=3zo3w2H9JjM"
+      },
+      {
+        "number": 3,
+        "url": "https://www.youtube.com/watch?v=vDYlwGyT8ts"
+      },
+      {
+        "number": 4,
+        "url": "https://www.youtube.com/watch?v=Ey3DON8GOFA"
+      },
+      {
+        "number": 5,
+        "url": "https://www.youtube.com/watch?v=GvtzPRoopbI"
+      },
+      {
+        "number": 6,
+        "url": "https://www.youtube.com/watch?v=CJlTFxAFwys"
+      },
+      {
+        "number": 7,
+        "url": "https://www.youtube.com/watch?v=zDKyClXbW_U"
+      },
+      {
+        "number": 8,
+        "url": "https://www.youtube.com/watch?v=87kYMAbLje0"
+      },
+      {
+        "number": 9,
+        "url": "https://www.youtube.com/watch?v=zDTX5IWm_l0"
+      }
+    ],
+    "channel": "redflare",
+    "episode_note": "以下是 RedFlare 劇場已经公开且核对过的正片和对应预告。",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+    "episode_provider": "YouTube · RedFlare 劇場",
+    "primary_credit": "导演",
+    "archive_url": "https://shiweicong1234.github.io/film-spring.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-spring-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=7eQo8hzXA54"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "导演、剪辑见第 4 集和第 8 集样片片尾。年份按 RedFlare 劇場上线时间。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "Chun Xiaohua asks for 3,000 at a job interview. Her would-be boss offers 8,000. So begins a summer under one roof with a very stubborn writer.",
+    "production_roles": [
+      {
+        "role": "导演",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      },
+      {
+        "role": "剪辑",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      }
+    ]
+  }
+}

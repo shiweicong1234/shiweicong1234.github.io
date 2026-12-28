@@ -1,0 +1,118 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "web2013",
+    "title": "人贱人@",
+    "aliases": [
+      "哏儿都那些事儿之人贱人@",
+      "人賤人@"
+    ],
+    "year": 2013,
+    "category": "剧集",
+    "roles": [
+      "编剧",
+      "导演"
+    ],
+    "credit_note": "职务据本人简历。",
+    "summary": "一场武林大会，一路取经的师徒。美域话剧团与乐视把这些耳熟能详的故事改成网络喜剧，让古人也碰上今天的烦恼。",
+    "viewing_note": "这里是乐视官方发布的网剧。播放列表中能找到第 1 至 6 集及第 8 集，第 7 集暂缺。同名互动话剧另有舞台档案。",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "乐视官方 · 第 1 集",
+        "url": "https://www.youtube.com/watch?v=-tRS3SbT7MI",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 乐视播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLIx8QniXH-rFWsvN8fdRz3lfunE8d3r69",
+        "kind": "playlist"
+      }
+    ],
+    "sources": [
+      {
+        "label": "搜狐娱乐 · 剧团与网剧",
+        "url": "https://yule.sohu.com/20131202/n391102930.shtml"
+      },
+      {
+        "label": "百度百科 · 施维聪",
+        "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-web2013.html",
+    "related_stage": "https://shiweicong1234.github.io/theatre.html#stage4",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.youtube.com/watch?v=-tRS3SbT7MI",
+        "provider": "YouTube · 乐视视频官方频道"
+      },
+      {
+        "number": 2,
+        "url": "https://www.youtube.com/watch?v=QlTG_OG2DUI",
+        "provider": "YouTube · 乐视视频官方频道"
+      },
+      {
+        "number": 3,
+        "url": "https://www.youtube.com/watch?v=WbMGmEOD7O8",
+        "provider": "YouTube · 乐视视频官方频道"
+      },
+      {
+        "number": 4,
+        "url": "https://www.youtube.com/watch?v=8i406WBtpbY",
+        "provider": "YouTube · 乐视视频官方频道"
+      },
+      {
+        "number": 5,
+        "url": "https://www.youtube.com/watch?v=XjnFeSWfYj0",
+        "provider": "YouTube · 乐视视频官方频道"
+      },
+      {
+        "number": 6,
+        "url": "https://www.youtube.com/watch?v=96stOYWSxLg",
+        "provider": "YouTube · 乐视视频官方频道"
+      },
+      {
+        "number": 8,
+        "url": "https://www.youtube.com/watch?v=R4yEEboeNIY",
+        "provider": "YouTube · 乐视视频官方频道"
+      }
+    ],
+    "episode_note": "沿用乐视原始集号，公开列表收录 7 集。",
+    "episode_provider": "YouTube · 乐视视频官方频道",
+    "section": "screen",
+    "missing_numbers": [
+      7
+    ],
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.youtube.com/watch?v=-tRS3SbT7MI",
+    "primary_credit": "导演",
+    "archive_url": "https://shiweicong1234.github.io/film-web2013.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-web2013-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=-tRS3SbT7MI"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "职务据本人简历。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "A martial arts contest and a pilgrimage meet modern predicaments in this web comedy from Meiyu Theatre and LeTV."
+  }
+}

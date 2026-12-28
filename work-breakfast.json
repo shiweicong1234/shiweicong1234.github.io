@@ -1,0 +1,58 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "频道策划独立收录。施维聪参与部分选题与策划，请按每部作品的实际职务引用。频道收录本身不能证明个人导演或独立制作。",
+  "work": {
+    "id": "breakfast",
+    "title": "十元能搭一顿早餐吗？",
+    "aliases": [
+      "陪媽媽逛天津超市，10 元能搭一頓早餐嗎？"
+    ],
+    "year": 2026,
+    "category": "生活实拍",
+    "roles": [],
+    "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "summary": "逛一趟天津的超市，拿面包和饮料算一算，十块钱够不够买一顿早餐。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "YouTube · 观看",
+        "url": "https://www.youtube.com/watch?v=ooZ1H2N6DjA",
+        "kind": "full"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-breakfast.html",
+    "duration": "04:59",
+    "channel": "nature",
+    "section": "channel",
+    "viewing_scope": "full",
+    "direct_url": "https://www.youtube.com/watch?v=ooZ1H2N6DjA",
+    "personal_credit_confirmed": false,
+    "archive_url": "https://shiweicong1234.github.io/film-breakfast.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-breakfast-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=ooZ1H2N6DjA"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "credit_scope": "channel_team",
+    "medium": "channel",
+    "medium_zh": "频道团队",
+    "collection_url": "https://shiweicong1234.github.io/channels.html",
+    "soundtrack": [],
+    "summary_en": "A walk through the supermarket tests how far ten yuan will go at breakfast."
+  }
+}

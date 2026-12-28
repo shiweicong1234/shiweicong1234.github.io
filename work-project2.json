@@ -1,0 +1,52 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "依据本人简历、作品清单与公开报道整理。年份可能指拍摄、播出或参与项目的时间。具体分工和版本见各条目。",
+  "work": {
+    "id": "project2",
+    "title": "第二次初吻",
+    "aliases": [],
+    "year": null,
+    "category": "项目记录",
+    "roles": [
+      "编剧",
+      "导演"
+    ],
+    "credit_note": "创作分工据本人简历。本人确认尚未正式播出。",
+    "summary": "尚未正式播出，保留项目名称与创作分工。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [
+      {
+        "label": "百度百科 · 高倩儒参演记录",
+        "url": "https://bkso.baidu.com/item/%E9%AB%98%E5%80%A9%E5%84%92/67652830?fromModule=lemma_inlink"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-project2.html",
+    "release_status": "unreleased",
+    "release_note": "尚未正式播出",
+    "release_checked": "2026-12-27",
+    "section": "screen",
+    "direct_url": null,
+    "summary_type": "unreleased",
+    "archive_url": "https://shiweicong1234.github.io/film-project2.html",
+    "legacy_url": "https://shiweicong1234.github.io/works.html#project2",
+    "recognition": [],
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "创作分工据本人简历。本人确认尚未正式播出。",
+    "credit_scope": "work",
+    "medium": "vertical",
+    "medium_zh": "竖屏剧",
+    "collection_url": "https://shiweicong1234.github.io/vertical.html",
+    "market": "domestic",
+    "market_zh": "国内",
+    "country": "CN",
+    "orientation": "portrait",
+    "soundtrack": [],
+    "summary_en": "This project has not yet been officially released. Only the title and creative roles are public."
+  }
+}

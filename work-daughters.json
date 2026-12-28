@@ -1,0 +1,57 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "频道策划独立收录。施维聪参与部分选题与策划，请按每部作品的实际职务引用。频道收录本身不能证明个人导演或独立制作。",
+  "work": {
+    "id": "daughters",
+    "title": "女儿们的秘密",
+    "aliases": [
+      "女兒們的秘密"
+    ],
+    "year": 2026,
+    "category": "AI 动画",
+    "roles": [],
+    "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "summary": "母亲供女儿们读书，三姐妹却在警察面前给出了相同的谎言。",
+    "viewing_note": "从三个人为何会给出同一个答案入手，看家庭关系如何推动悬疑。",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "YouTube · 正片",
+        "url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI",
+        "kind": "full"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-daughters.html",
+    "channel": "nature",
+    "section": "channel",
+    "viewing_scope": "full",
+    "direct_url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI",
+    "personal_credit_confirmed": false,
+    "archive_url": "https://shiweicong1234.github.io/film-daughters.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-daughters-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "credit_scope": "channel_team",
+    "medium": "channel",
+    "medium_zh": "频道团队",
+    "collection_url": "https://shiweicong1234.github.io/channels.html",
+    "soundtrack": [],
+    "summary_en": "A mother works to educate her daughters. All three sisters give the police the same false account."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "依据本人简历、作品清单与公开报道整理。年份可能指拍摄、播出或参与项目的时间。具体分工和版本见各条目。",
+  "work": {
+    "id": "car2",
+    "title": "车在囧途2",
+    "aliases": [],
+    "year": null,
+    "category": "电影",
+    "roles": [
+      "策划",
+      "编剧"
+    ],
+    "credit_note": "本人简历列出的项目经历，未确认上映情况。",
+    "summary": "《车在囧途》系列的后续剧本项目，施维聪参与策划和编剧。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-car2.html",
+    "section": "screen",
+    "direct_url": null,
+    "summary_type": "project_note",
+    "archive_url": "https://shiweicong1234.github.io/film-car2.html",
+    "legacy_url": "https://shiweicong1234.github.io/works.html#car2",
+    "recognition": [],
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "本人简历列出的项目经历，未确认上映情况。",
+    "credit_scope": "work",
+    "medium": "film",
+    "medium_zh": "电影",
+    "collection_url": "https://shiweicong1234.github.io/film.html",
+    "soundtrack": [],
+    "summary_en": "Development and screenplay work on a follow-up to 车在囧途."
+  }
+}

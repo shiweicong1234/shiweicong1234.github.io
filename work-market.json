@@ -1,0 +1,58 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "频道策划独立收录。施维聪参与部分选题与策划，请按每部作品的实际职务引用。频道收录本身不能证明个人导演或独立制作。",
+  "work": {
+    "id": "market",
+    "title": "天津街巷里的午市",
+    "aliases": [
+      "Tianjin, China Walking Tour | A Street Market and Quiet Side Streets at Noon"
+    ],
+    "year": 2026,
+    "category": "城市实拍",
+    "roles": [],
+    "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "summary": "沿着窄巷走进街市，听摊贩招呼客人，看午间一条街怎样忙起来。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "YouTube · 观看",
+        "url": "https://www.youtube.com/watch?v=w-Wu_4ei1Zs",
+        "kind": "full"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-market.html",
+    "duration": "34:27",
+    "channel": "nature",
+    "section": "channel",
+    "viewing_scope": "full",
+    "direct_url": "https://www.youtube.com/watch?v=w-Wu_4ei1Zs",
+    "personal_credit_confirmed": false,
+    "archive_url": "https://shiweicong1234.github.io/film-market.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-market-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=w-Wu_4ei1Zs"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "credit_scope": "channel_team",
+    "medium": "channel",
+    "medium_zh": "频道团队",
+    "collection_url": "https://shiweicong1234.github.io/channels.html",
+    "soundtrack": [],
+    "summary_en": "A narrow alley opens into a busy market at lunchtime."
+  }
+}

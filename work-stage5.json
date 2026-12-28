@@ -1,0 +1,41 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "话剧按舞台版本收录。这里提供演出资料和创作分工，尚未核实可公开观看的全场录像。",
+  "work": {
+    "id": "stage5",
+    "title": "聪明的阿凡提",
+    "aliases": [],
+    "year": null,
+    "category": "话剧",
+    "roles": [
+      "导演"
+    ],
+    "credit_note": "职务据本人简历。",
+    "summary": "孩子们熟悉的阿凡提从故事里走到舞台上。这部儿童剧由天津人民艺术剧院出品，施维聪担任导演。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-stage5.html",
+    "theatre_kind": "儿童剧",
+    "section": "theatre",
+    "direct_url": null,
+    "summary_type": "program_note",
+    "company": "天津人民艺术剧院",
+    "archive_url": "https://shiweicong1234.github.io/film-stage5.html",
+    "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage5",
+    "recognition": [],
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "职务据本人简历。",
+    "credit_scope": "work",
+    "medium": "theatre",
+    "medium_zh": "话剧",
+    "collection_url": "https://shiweicong1234.github.io/theatre.html",
+    "soundtrack": [],
+    "summary_en": "Afanti steps out of children’s stories and onto the stage. A production of the Tianjin People’s Art Theatre, directed by Shi Weicong."
+  }
+}

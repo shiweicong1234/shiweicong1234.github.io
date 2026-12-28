@@ -1,0 +1,251 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "risk",
+    "title": "危情关系",
+    "aliases": [
+      "The Dangerous Love",
+      "Dangerous Relationship"
+    ],
+    "year": 2023,
+    "category": "短剧",
+    "roles": [
+      "导演"
+    ],
+    "credit_note": "猫眼和搜视网均列施维聪为导演。",
+    "summary": "穆希婼的婚约遭人争夺，一个自称失明的男人反复出手相助。他能帮她守住婚约，也让她更难判断谁可以相信。",
+    "viewing_note": "从第一集开始留意谁在隐瞒信息。每次援手都可能改变两个人在婚约里的位置。",
+    "episodes": 24,
+    "watch": [
+      {
+        "label": "腾讯视频 · 第 1 集",
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+        "kind": "episode",
+        "number": 1
+      }
+    ],
+    "sources": [
+      {
+        "label": "搜视网 · 主创",
+        "url": "https://www.tvsou.com/show/069bf7ba/"
+      },
+      {
+        "label": "猫眼 · 危情关系",
+        "url": "https://i.maoyan.com/asgard/movie/1500138?_v_=yes"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-risk.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 2,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/c0046imn3ys.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 3,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046d4niot.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 4,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/v0046cab943.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 5,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/c00462c9ar6.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 6,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/o00463zbw17.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 7,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/m0046acu32r.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 8,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/j0046nxhywz.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 9,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/x00469nnc00.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 10,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/g0046n1wsri.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 11,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/l0046j0bhr7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 12,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/k00467mzajx.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 13,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/w0046xbsfnr.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 14,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/h0046f23vza.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 15,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/w0046nkh4i4.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 16,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/e0046xte3no.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 17,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/d0046bzm96f.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 18,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/b00468mruj9.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 19,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/h0046oi68u8.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 20,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/j0046ykyr00.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 21,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/p0046c1nse6.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 22,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/j0046zb7k6e.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 23,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/g00467lxr8r.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 24,
+        "url": "https://v.qq.com/x/cover/mzc002001tpnswq/f00464euaxv.html",
+        "provider": "腾讯视频"
+      }
+    ],
+    "episode_note": "腾讯视频原版选集，部分集数需会员或限指定地区观看。",
+    "episode_provider": "腾讯视频",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+    "primary_credit": "导演",
+    "recognition": [
+      {
+        "kind": "chart_title",
+        "scope": "work",
+        "text": "2023 年 6 月 3 日，猫眼短剧热度榜日冠。",
+        "en": "No. 1 on Maoyan’s daily short-drama chart, 3 June 2023.",
+        "date": "2023-06-03",
+        "evidence_url": "https://shiweicong1234.github.io/archive-risk-4.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      },
+      {
+        "kind": "chart_title",
+        "scope": "work",
+        "text": "猫眼家庭短剧热度榜两次周冠，分别在 2023 年 6 月 4 日和 11 日。",
+        "en": "Twice No. 1 on Maoyan’s weekly family short-drama chart, 4 and 11 June 2023.",
+        "evidence_url": "https://shiweicong1234.github.io/archive-risk-4.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-risk.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-risk-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 934,
+        "height": 1660
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-risk-2.webp",
+        "credit": "红红火火影视 · 作品资料",
+        "caption": "群像版海报",
+        "width": 1147,
+        "height": 1720
+      },
+      {
+        "kind": "still",
+        "url": "https://shiweicong1234.github.io/archive-risk-3.webp",
+        "credit": "腾讯视频",
+        "caption": "《危情关系》第 1 集",
+        "width": 252,
+        "height": 142,
+        "source_url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html"
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-risk-4.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "猫眼短剧热度榜日冠、家庭短剧热度榜两次周冠",
+        "width": 1051,
+        "height": 1380
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-risk-5.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "2023 年 6 月 3 日 · 猫眼短剧热度榜 · 全平台实时排名",
+        "width": 638,
+        "height": 1380
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-risk-6.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "2023 年 6 月 3 日 · 猫眼短剧热度榜 · 腾讯视频实时排名",
+        "width": 638,
+        "height": 1380
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-risk-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "导演见搜视网。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "Mu Xiruo is fighting to keep her engagement. A man who says he is blind offers to help. Every time he comes to her rescue, it gets harder to know whom to trust."
+  }
+}

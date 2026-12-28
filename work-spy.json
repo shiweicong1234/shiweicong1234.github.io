@@ -1,0 +1,355 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "spy",
+    "title": "潜伏",
+    "aliases": [
+      "潛伏",
+      "Qian Fu",
+      "Lurk"
+    ],
+    "year": 2008,
+    "category": "剧集",
+    "roles": [
+      "执行导演",
+      "演员",
+      "场记"
+    ],
+    "credit_note": "执行导演的工作经历和书店伙计一角由施维聪本人确认。百纳经典独播剧场版第 14 集片尾约 43 分 38 秒，施维聪署名场记。",
+    "summary": "余则成潜伏在军统天津站，翠平以妻子的身份和他共同生活。面对接连而来的试探，两人既要扮好夫妻，又要在危险中建立真正的信任。",
+    "viewing_note": "第 14 集约 19 分 38 秒，余则成走进书店。看画面左侧，穿棕色长衫的伙计正放下手里的活，走向罗掌柜。截图取自 19 分 43 秒。时间以百纳经典独播剧场版为准。",
+    "episodes": 30,
+    "watch": [
+      {
+        "label": "YouTube · 第 14 集",
+        "url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+        "kind": "episode",
+        "number": 14
+      },
+      {
+        "label": "优酷 · 第 1 集",
+        "url": "https://vo.youku.com/v_show/id_XMTgwNjc4NTE2.html",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 百纳经典独播剧场第 1 集",
+        "url": "https://www.youtube.com/watch?v=uqfIpRfa18A",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 百纳经典独播剧场播放列表",
+        "url": "https://www.youtube.com/playlist?list=PL7Hz9GT50Q3wlMV8TaazXtBPlLFzwDnjx",
+        "kind": "playlist"
+      }
+    ],
+    "sources": [
+      {
+        "label": "同元书店 · 19:38",
+        "url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s"
+      },
+      {
+        "label": "片尾署名 · 43:36 起",
+        "url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=2616s"
+      },
+      {
+        "label": "爱奇艺 · 第 14 集剧情",
+        "url": "https://www.iqiyi.com/dianshiju/qf/fjjs.html"
+      },
+      {
+        "label": "百度百科 · 剧组资料",
+        "url": "https://wapbaike.baidu.com/item/%E6%BD%9C%E4%BC%8F/7704875"
+      },
+      {
+        "label": "上海电视节 · 白玉兰奖获奖名单",
+        "url": "https://www.stvf.com/content?aid=import-cms-115"
+      },
+      {
+        "label": "央视网 · 飞天奖名单",
+        "url": "https://ent.cctv.com/20090905/103015.shtml"
+      },
+      {
+        "label": "中国电视艺术家协会 · 金鹰奖名单",
+        "url": "https://ctaa.org.cn/jyj/md/202407/t20240712_1324604.html"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-spy.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.youtube.com/watch?v=uqfIpRfa18A",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 2,
+        "url": "https://www.youtube.com/watch?v=dK9xoIZTXA8",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 3,
+        "url": "https://www.youtube.com/watch?v=f6gE71AgOXc",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 4,
+        "url": "https://www.youtube.com/watch?v=syaxwmETX8Q",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 5,
+        "url": "https://www.youtube.com/watch?v=Rasuxrk3e6g",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 6,
+        "url": "https://www.youtube.com/watch?v=kr_d03gisd0",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 7,
+        "url": "https://www.youtube.com/watch?v=PQS2cC8qnDk",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 8,
+        "url": "https://www.youtube.com/watch?v=D48JNWnds84",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 9,
+        "url": "https://www.youtube.com/watch?v=iqDD90NlL3M",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 10,
+        "url": "https://www.youtube.com/watch?v=bdZNJJCSoBc",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 11,
+        "url": "https://www.youtube.com/watch?v=ZL_8Khlg81s",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 12,
+        "url": "https://www.youtube.com/watch?v=bCdvowl-vEk",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 13,
+        "url": "https://www.youtube.com/watch?v=eagGaPgE7zs",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 14,
+        "url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+        "provider": "YouTube · 百纳经典独播剧场",
+        "scene": {
+          "episode": 14,
+          "character": "书店伙计",
+          "character_en": "bookshop clerk",
+          "location": "同元书店",
+          "episode_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+          "scene_url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s",
+          "start_seconds": 1178,
+          "still_seconds": 1183.24,
+          "still_time": "19:43",
+          "still_url": "https://shiweicong1234.github.io/qianfu-14.webp",
+          "caption": "《潜伏》第 14 集。施维聪饰演书店伙计，画面左侧穿棕色长衫。",
+          "provider": "YouTube · 百纳经典独播剧场",
+          "role_source": "施维聪本人确认"
+        }
+      },
+      {
+        "number": 15,
+        "url": "https://www.youtube.com/watch?v=ZB5qiIShazY",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 16,
+        "url": "https://www.youtube.com/watch?v=t_vl7haNO-w",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 17,
+        "url": "https://www.youtube.com/watch?v=JhtEt1k6T0Q",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 18,
+        "url": "https://www.youtube.com/watch?v=dNpniZ1QJiw",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 19,
+        "url": "https://www.youtube.com/watch?v=WPc-TTNhmUQ",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 20,
+        "url": "https://www.youtube.com/watch?v=OeU5_o13EUU",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 21,
+        "url": "https://www.youtube.com/watch?v=hlMe82fzAvw",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 22,
+        "url": "https://www.youtube.com/watch?v=0g-8YZ41Zek",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 23,
+        "url": "https://www.youtube.com/watch?v=hcALQ5wmg5M",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 24,
+        "url": "https://www.youtube.com/watch?v=obLW40NoSJs",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 25,
+        "url": "https://www.youtube.com/watch?v=aVBSwIdxjJ8",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 26,
+        "url": "https://www.youtube.com/watch?v=K0Pc4Zby3Hs",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 27,
+        "url": "https://www.youtube.com/watch?v=tXQVsaCopqM",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 28,
+        "url": "https://www.youtube.com/watch?v=skN03cxoCos",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 29,
+        "url": "https://www.youtube.com/watch?v=siWSkPslhFU",
+        "provider": "YouTube · 百纳经典独播剧场"
+      },
+      {
+        "number": 30,
+        "url": "https://www.youtube.com/watch?v=SF4THUJ2lnA",
+        "provider": "YouTube · 百纳经典独播剧场"
+      }
+    ],
+    "episode_note": "百纳经典独播剧场版，共 30 集。书店伙计出现在第 14 集。",
+    "episode_provider": "YouTube · 百纳经典独播剧场",
+    "appearance": {
+      "episode": 14,
+      "character": "书店伙计",
+      "character_en": "bookshop clerk",
+      "location": "同元书店",
+      "episode_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+      "scene_url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s",
+      "start_seconds": 1178,
+      "still_seconds": 1183.24,
+      "still_time": "19:43",
+      "still_url": "https://shiweicong1234.github.io/qianfu-14.webp",
+      "caption": "《潜伏》第 14 集。施维聪饰演书店伙计，画面左侧穿棕色长衫。",
+      "provider": "YouTube · 百纳经典独播剧场",
+      "role_source": "施维聪本人确认"
+    },
+    "production_roles": [
+      {
+        "role": "执行导演",
+        "source": "施维聪本人确认",
+        "source_type": "self_reported"
+      },
+      {
+        "role": "场记",
+        "source": "百纳经典独播剧场版第 14 集片尾",
+        "source_type": "on_screen_credit",
+        "episode": 14,
+        "seconds": 2618,
+        "url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=2616s"
+      }
+    ],
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+    "scene_summary": "第 14 集，余则成走进同元书店，找罗掌柜接头。施维聪饰演的伙计从柜台后走来，告诉掌柜书局来催银票了。",
+    "recognition": [
+      {
+        "kind": "award",
+        "scope": "work",
+        "text": "第 15 届上海电视节白玉兰奖 · 电视连续剧金奖。",
+        "en": "Gold Award for a TV Series, 15th Shanghai TV Festival Magnolia Awards.",
+        "date": "2009-06-12",
+        "source": "上海电视节 · 白玉兰奖获奖名单",
+        "source_url": "https://www.stvf.com/content?aid=import-cms-115"
+      },
+      {
+        "kind": "award",
+        "scope": "work",
+        "text": "第 27 届中国电视剧飞天奖 · 长篇电视剧一等奖。",
+        "en": "First prize for a long-form series, 27th Flying Apsaras Awards.",
+        "source": "央视网 · 飞天奖名单",
+        "source_url": "https://ent.cctv.com/20090905/103015.shtml"
+      },
+      {
+        "kind": "award",
+        "scope": "work",
+        "text": "第 25 届中国电视金鹰奖 · 优秀电视剧奖。",
+        "en": "Outstanding TV Series, 25th China TV Golden Eagle Awards.",
+        "source": "中国电视艺术家协会 · 金鹰奖名单",
+        "source_url": "https://ctaa.org.cn/jyj/md/202407/t20240712_1324604.html"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-spy.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-spy-1.webp",
+        "credit": "百度百科 · 潜伏",
+        "caption": "",
+        "width": 524,
+        "height": 677,
+        "source_url": "https://wapbaike.baidu.com/item/%E6%BD%9C%E4%BC%8F/7704875?fromModule=tashuo-article_bottom-lemma"
+      },
+      {
+        "kind": "still",
+        "url": "https://shiweicong1234.github.io/qianfu-14.webp",
+        "credit": "百纳经典独播剧场 · 第 14 集",
+        "caption": "施维聪饰书店伙计，画面左侧。",
+        "width": 1920,
+        "height": 1080,
+        "source_url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s"
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-spy-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "执行导演的工作经历和书店伙计一角由施维聪本人确认。百纳经典独播剧场版第 14 集片尾约 43 分 38 秒，施维聪署名场记。",
+    "credit_scope": "work",
+    "medium": "tv",
+    "medium_zh": "电视剧",
+    "collection_url": "https://shiweicong1234.github.io/tv.html",
+    "soundtrack": [
+      {
+        "id": "spy-end",
+        "name": "深海",
+        "work_id": "spy",
+        "placement": "ending",
+        "performer": "亚洲爱乐合唱团",
+        "access": "performance",
+        "platform": "央视网",
+        "url": "https://tv.cctv.com/v/v2/VIDE1355304768411665.html",
+        "source_url": "https://wapbaike.baidu.com/item/%E6%BD%9C%E4%BC%8F/7704875?fromModule=tashuo-article_bottom-lemma"
+      }
+    ],
+    "summary_en": "An undercover agent and a woman posing as his wife must learn to trust one another as each new test threatens to expose them."
+  }
+}

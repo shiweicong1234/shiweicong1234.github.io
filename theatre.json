@@ -1,0 +1,448 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "scope": "话剧按舞台版本收录。这里提供演出资料和创作分工，尚未核实可公开观看的全场录像。",
+  "works": [
+    {
+      "id": "stage1",
+      "title": "借宿女人帮",
+      "aliases": [
+        "Jie Su Nü Ren Bang"
+      ],
+      "year": 2012,
+      "category": "话剧",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "导演见演出资料，编剧据本人简历。",
+      "summary": "三位性情各异的女人，两个各有难处的男人。一场借宿把他们挤进了彼此的生活。每个人都想在这座城市里找一处落脚的地方，偏偏要先学会跟别人相处。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [
+        {
+          "label": "百度百科 · 演出资料",
+          "url": "https://bkso.baidu.com/item/%E5%80%9F%E5%AE%BF%E5%A5%B3%E4%BA%BA%E5%B8%AE/0?fromModule=lemma_inlink"
+        },
+        {
+          "label": "百度百科 · 施维聪",
+          "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/film-stage1.html",
+      "theatre_kind": "都市黑色喜剧",
+      "venue": "天津 · 曹禺剧场",
+      "run": "2012.05.31 — 06.24",
+      "company": "天津美域话剧团",
+      "section": "theatre",
+      "direct_url": null,
+      "recognition": [
+        {
+          "kind": "performance",
+          "scope": "work",
+          "text": "2012 年 5 月 31 日至 6 月 24 日，曹禺剧场演出。",
+          "en": "Performed at the Cao Yu Theatre, 31 May to 24 June 2012.",
+          "source": "百度百科 · 演出资料",
+          "source_url": "https://bkso.baidu.com/item/%E5%80%9F%E5%AE%BF%E5%A5%B3%E4%BA%BA%E5%B8%AE/0?fromModule=lemma_inlink"
+        }
+      ],
+      "archive_url": "https://shiweicong1234.github.io/film-stage1.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage1",
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "poster",
+          "url": "https://shiweicong1234.github.io/archive-stage1-1.webp",
+          "credit": "百度百科 · 借宿女人帮",
+          "caption": "演出海报 · 群像版",
+          "width": 766,
+          "height": 851,
+          "source_url": "https://bkso.baidu.com/item/%E5%80%9F%E5%AE%BF%E5%A5%B3%E4%BA%BA%E5%B8%AE/0?fromModule=lemma_inlink"
+        },
+        {
+          "kind": "poster",
+          "url": "https://shiweicong1234.github.io/archive-stage1-2.webp",
+          "credit": "百度百科 · 施维聪影人图册",
+          "caption": "演出海报 · 白底版",
+          "width": 213,
+          "height": 284,
+          "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        },
+        {
+          "kind": "poster",
+          "url": "https://shiweicong1234.github.io/archive-stage1-3.webp",
+          "credit": "百度百科 · 借宿女人帮",
+          "caption": "演出海报 · 蓝底版",
+          "width": 164,
+          "height": 200,
+          "source_url": "https://bkso.baidu.com/item/%E5%80%9F%E5%AE%BF%E5%A5%B3%E4%BA%BA%E5%B8%AE/0?fromModule=lemma_inlink"
+        },
+        {
+          "kind": "cast",
+          "url": "https://shiweicong1234.github.io/archive-stage1-4.webp",
+          "credit": "百度百科 · 借宿女人帮",
+          "caption": "主创宣传照",
+          "width": 440,
+          "height": 534,
+          "source_url": "https://bkso.baidu.com/item/%E5%80%9F%E5%AE%BF%E5%A5%B3%E4%BA%BA%E5%B8%AE/0?fromModule=lemma_inlink"
+        },
+        {
+          "kind": "still",
+          "url": "https://shiweicong1234.github.io/archive-stage1-5.webp",
+          "credit": "百度百科 · 借宿女人帮",
+          "caption": "舞台剧照",
+          "width": 410,
+          "height": 559,
+          "source_url": "https://bkso.baidu.com/item/%E5%80%9F%E5%AE%BF%E5%A5%B3%E4%BA%BA%E5%B8%AE/0?fromModule=lemma_inlink"
+        },
+        {
+          "kind": "still",
+          "url": "https://shiweicong1234.github.io/archive-stage1-6.webp",
+          "credit": "百度百科 · 施维聪影人图册",
+          "caption": "舞台剧照",
+          "width": 284,
+          "height": 284,
+          "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "poster_url": "https://shiweicong1234.github.io/archive-stage1-1.webp",
+      "has_individual_credit": true,
+      "credit_basis": "导演见演出资料，编剧据本人简历。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "Three women and two men find themselves under the same roof. Each is looking for a place in the city. First they have to learn to live with each other.",
+      "related_screen": "https://shiweicong1234.github.io/film-room.html"
+    },
+    {
+      "id": "stage3",
+      "title": "嘀沽大盗",
+      "aliases": [
+        "嘀咕大盗"
+      ],
+      "year": 2013,
+      "category": "话剧",
+      "roles": [
+        "编剧"
+      ],
+      "credit_note": "职务据本人简历。",
+      "summary": "五大道藏着一笔宝藏。一拨人赶来寻宝，一拨人打算偷宝，算盘还没打完，局面已经乱了。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [
+        {
+          "label": "城市快报 · 2013 年 12 月 2 日",
+          "url": "https://yule.sohu.com/20131202/n391102930.shtml"
+        },
+        {
+          "label": "北京旅游网 · 剧场剧目",
+          "url": "https://s.visitbeijing.com.cn/attraction/120350"
+        },
+        {
+          "label": "百度百科 · 施维聪",
+          "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/film-stage3.html",
+      "theatre_kind": "民国寻宝喜剧",
+      "venue": "天津 · 美域乐天剧场",
+      "run": "2013",
+      "company": "天津美域话剧团",
+      "section": "theatre",
+      "direct_url": null,
+      "recognition": [
+        {
+          "kind": "attendance",
+          "scope": "work",
+          "text": "2013 年 9 月首季演出平均上座率约九成。",
+          "en": "Average attendance was about 90% of capacity in its first run, September 2013.",
+          "source": "城市快报 · 搜狐娱乐转载",
+          "source_url": "https://yule.sohu.com/20131202/n391102930.shtml"
+        }
+      ],
+      "archive_url": "https://shiweicong1234.github.io/film-stage3.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage3",
+      "summary_type": "synopsis",
+      "artwork": [
+        {
+          "kind": "poster",
+          "url": "https://shiweicong1234.github.io/archive-stage3-1.webp",
+          "credit": "百度百科 · 施维聪影人图册",
+          "caption": "嘀沽大盗 · 演出海报",
+          "width": 537,
+          "height": 797,
+          "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        },
+        {
+          "kind": "still",
+          "url": "https://shiweicong1234.github.io/archive-stage3-2.webp",
+          "credit": "百度百科 · 施维聪影人图册",
+          "caption": "舞台剧照",
+          "width": 213,
+          "height": 284,
+          "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "poster_url": "https://shiweicong1234.github.io/archive-stage3-1.webp",
+      "has_individual_credit": true,
+      "credit_basis": "职务据本人简历。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "A treasure lies hidden in the Five Avenues district. One group plans to find it. Another plans to steal it."
+    },
+    {
+      "id": "stage2",
+      "title": "无“贱”道",
+      "aliases": [
+        "无贱道"
+      ],
+      "year": null,
+      "category": "话剧",
+      "roles": [
+        "编剧",
+        "导演",
+        "制作人"
+      ],
+      "credit_note": "编剧、导演、制作人据本人简历。介绍取自早期创作构想，实际呈现以演出版本为准。",
+      "summary": "早期构想从一段写给过去自己的脱口秀开始，把一年的流行话题、模仿和即兴表演串进同一个舞台。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [
+        {
+          "label": "百度百科 · 施维聪",
+          "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/film-stage2.html",
+      "theatre_kind": "舞台喜剧",
+      "section": "theatre",
+      "direct_url": null,
+      "archive_url": "https://shiweicong1234.github.io/film-stage2.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage2",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [],
+      "poster_url": null,
+      "has_individual_credit": true,
+      "credit_basis": "编剧、导演、制作人据本人简历。介绍取自早期创作构想，实际呈现以演出版本为准。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "An early concept began with a monologue addressed to the speaker’s younger self, weaving together impressions, improvisation and the year’s headlines."
+    },
+    {
+      "id": "stage4",
+      "title": "人贱人@",
+      "aliases": [],
+      "year": null,
+      "category": "话剧",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "职务据本人简历。",
+      "summary": "当年的改编报道设想把同名网络喜剧搬进剧场，让台下观众也成为表演的一部分。另可观看乐视发布的网剧。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [
+        {
+          "label": "城市快报 · 舞台改编报道",
+          "url": "https://yule.sohu.com/20131202/n391102930.shtml"
+        },
+        {
+          "label": "百度百科 · 施维聪",
+          "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/film-stage4.html",
+      "theatre_kind": "互动话剧",
+      "related_screen": "https://shiweicong1234.github.io/film-web2013.html",
+      "section": "theatre",
+      "direct_url": null,
+      "archive_url": "https://shiweicong1234.github.io/film-stage4.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage4",
+      "recognition": [],
+      "summary_type": "synopsis",
+      "artwork": [],
+      "poster_url": null,
+      "has_individual_credit": true,
+      "credit_basis": "职务据本人简历。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "A proposed stage adaptation of the web comedy invited the audience into the performance. The screen version has its own entry."
+    },
+    {
+      "id": "stage6",
+      "title": "我生命里的你们",
+      "aliases": [],
+      "year": null,
+      "category": "话剧",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "职务据本人简历。",
+      "summary": "美域话剧团的年度剧目，美域乐天剧场将其列为剧团代表作。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [
+        {
+          "label": "北京旅游网 · 剧团代表作",
+          "url": "https://s.visitbeijing.com.cn/gallery/5298"
+        },
+        {
+          "label": "北京旅游网 · 剧场剧目",
+          "url": "https://s.visitbeijing.com.cn/attraction/120350"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/film-stage6.html",
+      "company": "天津美域话剧团",
+      "theatre_kind": "话剧",
+      "section": "theatre",
+      "direct_url": null,
+      "summary_type": "program_note",
+      "archive_url": "https://shiweicong1234.github.io/film-stage6.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage6",
+      "recognition": [],
+      "artwork": [],
+      "poster_url": null,
+      "has_individual_credit": true,
+      "credit_basis": "职务据本人简历。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "An annual Meiyu Theatre production, listed among the company’s signature works."
+    },
+    {
+      "id": "stage5",
+      "title": "聪明的阿凡提",
+      "aliases": [],
+      "year": null,
+      "category": "话剧",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "职务据本人简历。",
+      "summary": "孩子们熟悉的阿凡提从故事里走到舞台上。这部儿童剧由天津人民艺术剧院出品，施维聪担任导演。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-stage5.html",
+      "theatre_kind": "儿童剧",
+      "section": "theatre",
+      "direct_url": null,
+      "summary_type": "program_note",
+      "company": "天津人民艺术剧院",
+      "archive_url": "https://shiweicong1234.github.io/film-stage5.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage5",
+      "recognition": [],
+      "artwork": [],
+      "poster_url": null,
+      "has_individual_credit": true,
+      "credit_basis": "职务据本人简历。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "Afanti steps out of children’s stories and onto the stage. A production of the Tianjin People’s Art Theatre, directed by Shi Weicong."
+    },
+    {
+      "id": "stage7",
+      "title": "民国屌丝的抗战传奇——嘀咕2",
+      "aliases": [
+        "嘀咕2"
+      ],
+      "year": null,
+      "category": "话剧",
+      "roles": [
+        "编剧"
+      ],
+      "credit_note": "职务据本人简历。",
+      "summary": "《嘀咕》系列的第二部舞台作品，故事的时代背景转入民国抗战时期。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [],
+      "url": "https://shiweicong1234.github.io/film-stage7.html",
+      "theatre_kind": "话剧",
+      "section": "theatre",
+      "direct_url": null,
+      "summary_type": "program_note",
+      "archive_url": "https://shiweicong1234.github.io/film-stage7.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage7",
+      "recognition": [],
+      "artwork": [],
+      "poster_url": null,
+      "has_individual_credit": true,
+      "credit_basis": "职务据本人简历。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "The second play in the Digu series moves the story to wartime Republican China."
+    },
+    {
+      "id": "pulse",
+      "title": "我的心跳分你一半",
+      "aliases": [],
+      "year": null,
+      "category": "话剧",
+      "roles": [
+        "编剧"
+      ],
+      "credit_note": "据公开人物资料。",
+      "summary": "天津人民艺术剧院出品的舞台喜剧，把惊悚和喜剧放在同一出戏里。",
+      "viewing_note": "",
+      "episodes": null,
+      "watch": [],
+      "sources": [
+        {
+          "label": "百度百科 · 施维聪",
+          "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/film-pulse.html",
+      "theatre_kind": "话剧",
+      "section": "theatre",
+      "direct_url": null,
+      "summary_type": "program_note",
+      "company": "天津人民艺术剧院",
+      "archive_url": "https://shiweicong1234.github.io/film-pulse.html",
+      "legacy_url": "https://shiweicong1234.github.io/theatre.html#pulse",
+      "recognition": [],
+      "artwork": [],
+      "poster_url": null,
+      "has_individual_credit": true,
+      "credit_basis": "据公开人物资料。",
+      "credit_scope": "work",
+      "medium": "theatre",
+      "medium_zh": "话剧",
+      "collection_url": "https://shiweicong1234.github.io/theatre.html",
+      "soundtrack": [],
+      "summary_en": "A stage comedy from the Tianjin People’s Art Theatre that combines suspense and farce."
+    }
+  ],
+  "count": 8,
+  "on_stage": "https://shiweicong1234.github.io/theatre.html"
+}

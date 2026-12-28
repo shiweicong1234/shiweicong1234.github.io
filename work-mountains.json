@@ -1,0 +1,267 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "mountains",
+    "title": "所爱隔山海",
+    "aliases": [
+      "所愛隔山海",
+      "Love Across Mountains and Seas"
+    ],
+    "year": 2024,
+    "category": "剧集",
+    "roles": [
+      "导演",
+      "出品人"
+    ],
+    "credit_note": "猫眼列施维聪为导演。第 1 集片尾列为出品人、导演，另有参演鸣谢，未注明角色。",
+    "summary": "钟宁和绾青青曾经因戏相爱，又秘密结婚、离婚。两年后要在同一个片场重新做搭档，过去的感情成了两人最难演的一场戏。",
+    "viewing_note": "看罗一心和娄馨月出演的 12 集版。留意角色何时在为镜头表演，何时开始对彼此说真话。",
+    "episodes": 12,
+    "watch": [
+      {
+        "label": "腾讯视频 · 第 1 集",
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 酷看第 1 集",
+        "url": "https://www.youtube.com/watch?v=tJJ-zVpkfUU",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 酷看独播剧场播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLEXBGg5OB0B_Ixqbg-Fm9DgPXstvPv0ZP",
+        "kind": "playlist"
+      }
+    ],
+    "sources": [
+      {
+        "label": "百度百科 · 主创",
+        "url": "https://bkso.baidu.com/item/%E6%89%80%E7%88%B1%E9%9A%94%E5%B1%B1%E6%B5%B7/60668112"
+      },
+      {
+        "label": "猫眼 · 所爱隔山海",
+        "url": "https://i.maoyan.com/asgard/movie/1525496?_v_=yes"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-mountains.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 2,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/o41003n1z9e.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 3,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/i4100etyct4.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 4,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/r41000nt9r7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 5,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/w4100gjzzza.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 6,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/v4100r64ar7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 7,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/g4100e6tqym.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 8,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/c4100bdpahn.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 9,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/y4100fkig11.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 10,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/t4100lpfoc9.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 11,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/n4100lgzqyf.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 12,
+        "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/m41005kix2p.html",
+        "provider": "腾讯视频"
+      }
+    ],
+    "episode_note": "腾讯视频原版选集，部分集数需会员或限指定地区观看。",
+    "episode_provider": "腾讯视频",
+    "other_editions": [
+      {
+        "name": "YouTube · 酷看独播剧场",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=tJJ-zVpkfUU",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=ojt1JKpNVdQ",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 3,
+            "url": "https://www.youtube.com/watch?v=SZ9l0hTi2z8",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 4,
+            "url": "https://www.youtube.com/watch?v=MKi2sWCSOeU",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 5,
+            "url": "https://www.youtube.com/watch?v=0vawKzjgmJE",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 6,
+            "url": "https://www.youtube.com/watch?v=73fDCUydtKs",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 7,
+            "url": "https://www.youtube.com/watch?v=0P3V0k_asOM",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 8,
+            "url": "https://www.youtube.com/watch?v=NIZNEBP9zfY",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 9,
+            "url": "https://www.youtube.com/watch?v=cc8i1VNkEhA",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 10,
+            "url": "https://www.youtube.com/watch?v=JiDcgbBh8E0",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 11,
+            "url": "https://www.youtube.com/watch?v=pOZYyGovT6g",
+            "provider": "YouTube · 酷看独播剧场"
+          },
+          {
+            "number": 12,
+            "url": "https://www.youtube.com/watch?v=fsZXlg4HGNI",
+            "provider": "YouTube · 酷看独播剧场"
+          }
+        ],
+        "note": "YouTube · 酷看独播剧场发布的分集。"
+      }
+    ],
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+    "primary_credit": "导演",
+    "production_roles": [
+      {
+        "role": "导演",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      },
+      {
+        "role": "出品人",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      }
+    ],
+    "recognition": [
+      {
+        "kind": "snapshot",
+        "scope": "work",
+        "text": "2024 年 4 月 22 日 16:06，猫眼短剧实时热度榜全平台第 1。",
+        "en": "No. 1 across platforms on Maoyan’s real-time short-drama chart at 16:06 on 22 April 2024.",
+        "date": "2024-04-22",
+        "evidence_url": "https://shiweicong1234.github.io/archive-mountains-5.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-mountains.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-mountains-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 667,
+        "height": 1000
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-mountains-2.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "横版海报",
+        "width": 1380,
+        "height": 777
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-mountains-3.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1184,
+        "height": 680
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-mountains-4.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1380,
+        "height": 777
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-mountains-5.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "2024 年 4 月 22 日 16:06 · 猫眼短剧热度榜实时第 1",
+        "width": 637,
+        "height": 1380
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-mountains-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "猫眼列施维聪为导演。第 1 集片尾列为出品人、导演，另有参演鸣谢，未注明角色。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "Two actors fell in love on set, married in secret and divorced. Two years later, they have to play opposite one another again.",
+    "cast_acknowledgement": "参演鸣谢，未注明角色"
+  }
+}

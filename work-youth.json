@@ -1,0 +1,234 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "youth",
+    "title": "我们正年少",
+    "aliases": [
+      "Hearts in Bloom"
+    ],
+    "year": 2025,
+    "category": "短剧",
+    "roles": [
+      "监制"
+    ],
+    "credit_note": "监制据本人简历。北京市广电局通告可核对剧名、集数和发行许可。",
+    "summary": "从职业院校的实训与校园生活出发，讲年轻人面对学业、职业选择和同伴关系时的变化。",
+    "viewing_note": "想了解职业教育题材的观众，可以先看真实校园环境如何进入故事。",
+    "episodes": 16,
+    "watch": [
+      {
+        "label": "爱奇艺 · 第 1 集",
+        "url": "https://www.iqiyi.com/v_2556woq1ypg.html",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "爱奇艺 · 剧集",
+        "url": "https://www.iqiyi.com/a_o13u7700ed.html",
+        "kind": "series"
+      },
+      {
+        "label": "YouTube · 捷成华视偶像剧场第 1 集",
+        "url": "https://www.youtube.com/watch?v=kMchF2wdOsk",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 捷成华视偶像剧场播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLRBClVey5BqzhWwMp-dRhtrpa1zPrDzHg",
+        "kind": "playlist"
+      }
+    ],
+    "sources": [
+      {
+        "label": "北京市广电局 · 发行许可第 50 项",
+        "url": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202507/t20250729_4161358.html"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-youth.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.iqiyi.com/v_2556woq1ypg.html"
+      },
+      {
+        "number": 2,
+        "url": "https://www.iqiyi.com/v_ii7abca1a8.html"
+      },
+      {
+        "number": 3,
+        "url": "https://www.iqiyi.com/v_mfexdzahhc.html"
+      },
+      {
+        "number": 4,
+        "url": "https://www.iqiyi.com/v_q6at3t70yg.html"
+      },
+      {
+        "number": 5,
+        "url": "https://www.iqiyi.com/v_22hp3y79b9c.html"
+      },
+      {
+        "number": 6,
+        "url": "https://www.iqiyi.com/v_1gkp76enqok.html"
+      },
+      {
+        "number": 7,
+        "url": "https://www.iqiyi.com/v_2cymh4b29js.html"
+      },
+      {
+        "number": 8,
+        "url": "https://www.iqiyi.com/v_hvndr6dfcc.html"
+      },
+      {
+        "number": 9,
+        "url": "https://www.iqiyi.com/v_1p6p6mtbo44.html"
+      },
+      {
+        "number": 10,
+        "url": "https://www.iqiyi.com/v_16av0m5w8o0.html"
+      },
+      {
+        "number": 11,
+        "url": "https://www.iqiyi.com/v_2fmxxw3cws0.html"
+      },
+      {
+        "number": 12,
+        "url": "https://www.iqiyi.com/v_15gcl9fvq80.html"
+      },
+      {
+        "number": 13,
+        "url": "https://www.iqiyi.com/v_dr1ihccdzk.html"
+      },
+      {
+        "number": 14,
+        "url": "https://www.iqiyi.com/v_1pzup76lvtk.html"
+      },
+      {
+        "number": 15,
+        "url": "https://www.iqiyi.com/v_1y5kyts0aqs.html"
+      },
+      {
+        "number": 16,
+        "url": "https://www.iqiyi.com/v_1dblf5fmmso.html"
+      }
+    ],
+    "episode_note": "爱奇艺 · 全 16 集。",
+    "other_editions": [
+      {
+        "name": "YouTube · 捷成华视偶像剧场",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=kMchF2wdOsk",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=xc_M1zWK0Xs",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 3,
+            "url": "https://www.youtube.com/watch?v=wueib-P2SbA",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 4,
+            "url": "https://www.youtube.com/watch?v=gvED8vp73Ao",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 5,
+            "url": "https://www.youtube.com/watch?v=FOkP-caNNmQ",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 6,
+            "url": "https://www.youtube.com/watch?v=8pVxXZvyOwQ",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 7,
+            "url": "https://www.youtube.com/watch?v=bbNMfgrdits",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 8,
+            "url": "https://www.youtube.com/watch?v=OsRMFooICp4",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 9,
+            "url": "https://www.youtube.com/watch?v=zjKq3eIOXq8",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 10,
+            "url": "https://www.youtube.com/watch?v=Ps5lu6PJWd0",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 11,
+            "url": "https://www.youtube.com/watch?v=ntve69z5efU",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 12,
+            "url": "https://www.youtube.com/watch?v=0orVtEB_xCc",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 13,
+            "url": "https://www.youtube.com/watch?v=aEj6DbVLSoY",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 14,
+            "url": "https://www.youtube.com/watch?v=A4DAIg53dr8",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 15,
+            "url": "https://www.youtube.com/watch?v=F1csIc1VphE",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          },
+          {
+            "number": 16,
+            "url": "https://www.youtube.com/watch?v=P8gOwn13JOE",
+            "provider": "YouTube · 捷成华视偶像剧场"
+          }
+        ],
+        "note": "YouTube · 捷成华视偶像剧场发布的分集。"
+      }
+    ],
+    "episode_provider": "爱奇艺",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.iqiyi.com/v_2556woq1ypg.html",
+    "archive_url": "https://shiweicong1234.github.io/film-youth.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-youth-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1186,
+        "height": 1660
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-youth-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "监制据本人简历。北京市广电局通告可核对剧名、集数和发行许可。",
+    "credit_scope": "work",
+    "medium": "pending",
+    "medium_zh": "短剧",
+    "collection_url": "https://shiweicong1234.github.io/works.html#pending",
+    "soundtrack": [],
+    "summary_en": "Vocational students navigate practical training, friendships and the decisions that will shape their working lives."
+  }
+}

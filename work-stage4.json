@@ -1,0 +1,51 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "话剧按舞台版本收录。这里提供演出资料和创作分工，尚未核实可公开观看的全场录像。",
+  "work": {
+    "id": "stage4",
+    "title": "人贱人@",
+    "aliases": [],
+    "year": null,
+    "category": "话剧",
+    "roles": [
+      "编剧",
+      "导演"
+    ],
+    "credit_note": "职务据本人简历。",
+    "summary": "当年的改编报道设想把同名网络喜剧搬进剧场，让台下观众也成为表演的一部分。另可观看乐视发布的网剧。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [
+      {
+        "label": "城市快报 · 舞台改编报道",
+        "url": "https://yule.sohu.com/20131202/n391102930.shtml"
+      },
+      {
+        "label": "百度百科 · 施维聪",
+        "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-stage4.html",
+    "theatre_kind": "互动话剧",
+    "related_screen": "https://shiweicong1234.github.io/film-web2013.html",
+    "section": "theatre",
+    "direct_url": null,
+    "archive_url": "https://shiweicong1234.github.io/film-stage4.html",
+    "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage4",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "职务据本人简历。",
+    "credit_scope": "work",
+    "medium": "theatre",
+    "medium_zh": "话剧",
+    "collection_url": "https://shiweicong1234.github.io/theatre.html",
+    "soundtrack": [],
+    "summary_en": "A proposed stage adaptation of the web comedy invited the audience into the performance. The screen version has its own entry."
+  }
+}

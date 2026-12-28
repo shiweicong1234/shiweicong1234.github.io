@@ -1,0 +1,86 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "话剧按舞台版本收录。这里提供演出资料和创作分工，尚未核实可公开观看的全场录像。",
+  "work": {
+    "id": "stage3",
+    "title": "嘀沽大盗",
+    "aliases": [
+      "嘀咕大盗"
+    ],
+    "year": 2013,
+    "category": "话剧",
+    "roles": [
+      "编剧"
+    ],
+    "credit_note": "职务据本人简历。",
+    "summary": "五大道藏着一笔宝藏。一拨人赶来寻宝，一拨人打算偷宝，算盘还没打完，局面已经乱了。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [
+      {
+        "label": "城市快报 · 2013 年 12 月 2 日",
+        "url": "https://yule.sohu.com/20131202/n391102930.shtml"
+      },
+      {
+        "label": "北京旅游网 · 剧场剧目",
+        "url": "https://s.visitbeijing.com.cn/attraction/120350"
+      },
+      {
+        "label": "百度百科 · 施维聪",
+        "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-stage3.html",
+    "theatre_kind": "民国寻宝喜剧",
+    "venue": "天津 · 美域乐天剧场",
+    "run": "2013",
+    "company": "天津美域话剧团",
+    "section": "theatre",
+    "direct_url": null,
+    "recognition": [
+      {
+        "kind": "attendance",
+        "scope": "work",
+        "text": "2013 年 9 月首季演出平均上座率约九成。",
+        "en": "Average attendance was about 90% of capacity in its first run, September 2013.",
+        "source": "城市快报 · 搜狐娱乐转载",
+        "source_url": "https://yule.sohu.com/20131202/n391102930.shtml"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-stage3.html",
+    "legacy_url": "https://shiweicong1234.github.io/theatre.html#stage3",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-stage3-1.webp",
+        "credit": "百度百科 · 施维聪影人图册",
+        "caption": "嘀沽大盗 · 演出海报",
+        "width": 537,
+        "height": 797,
+        "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      },
+      {
+        "kind": "still",
+        "url": "https://shiweicong1234.github.io/archive-stage3-2.webp",
+        "credit": "百度百科 · 施维聪影人图册",
+        "caption": "舞台剧照",
+        "width": 213,
+        "height": 284,
+        "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-stage3-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "职务据本人简历。",
+    "credit_scope": "work",
+    "medium": "theatre",
+    "medium_zh": "话剧",
+    "collection_url": "https://shiweicong1234.github.io/theatre.html",
+    "soundtrack": [],
+    "summary_en": "A treasure lies hidden in the Five Avenues district. One group plans to find it. Another plans to steal it."
+  }
+}

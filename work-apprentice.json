@@ -1,0 +1,58 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "频道策划独立收录。施维聪参与部分选题与策划，请按每部作品的实际职务引用。频道收录本身不能证明个人导演或独立制作。",
+  "work": {
+    "id": "apprentice",
+    "title": "这道题我教过他",
+    "aliases": [
+      "师傅教会了徒弟，今天两人来应聘同一个岗位｜这道题我教过他"
+    ],
+    "year": 2026,
+    "category": "AI 动画",
+    "roles": [],
+    "credit_note": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "summary": "师徒俩来应聘同一个岗位。试工前只剩十分钟，轮到师傅了，他把螺丝刀又递给了徒弟。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "YouTube · 观看",
+        "url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8",
+        "kind": "full"
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-apprentice.html",
+    "duration": "10:52",
+    "channel": "nature",
+    "section": "channel",
+    "viewing_scope": "full",
+    "direct_url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8",
+    "personal_credit_confirmed": false,
+    "archive_url": "https://shiweicong1234.github.io/film-apprentice.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-apprentice-1.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "大自然神跡频道内容。施维聪参与部分选题与策划，个人创作与导演署名未逐条确认。",
+    "credit_scope": "channel_team",
+    "medium": "channel",
+    "medium_zh": "频道团队",
+    "collection_url": "https://shiweicong1234.github.io/channels.html",
+    "soundtrack": [],
+    "summary_en": "A tradesman and his apprentice apply for the same job. With ten minutes until the trial, the teacher hands the screwdriver back."
+  }
+}

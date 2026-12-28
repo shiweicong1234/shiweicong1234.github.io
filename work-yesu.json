@@ -1,0 +1,79 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "依据本人简历、作品清单与公开报道整理。年份可能指拍摄、播出或参与项目的时间。具体分工和版本见各条目。",
+  "work": {
+    "id": "yesu",
+    "title": "夜宿",
+    "aliases": [
+      "Night Accommodation"
+    ],
+    "year": 2016,
+    "category": "剧集",
+    "roles": [
+      "编剧",
+      "导演"
+    ],
+    "primary_credit": "导演",
+    "role_source": "施维聪本人确认",
+    "credit_note": "施维聪本人确认担任编剧、导演。所存宣传海报上的编剧、导演署名为唐梓翔。",
+    "summary": "夜幕落下，有人赶着回家，有人停在路边，有人迟迟不愿离开。几段发生在城市夜色里的情感故事，写下成年人对亲密与归宿的不同期待。",
+    "summary_type": "editorial",
+    "viewing_note": "2016 年制作，2017 年在爱奇艺推广。暂未核实仍可打开的正片页面。",
+    "year_note": "年份按制作记录。",
+    "episodes": null,
+    "watch": [],
+    "sources": [],
+    "section": "screen",
+    "url": "https://shiweicong1234.github.io/film-yesu.html",
+    "direct_url": null,
+    "viewing_scope": "archive",
+    "media_year": 2017,
+    "archive_url": "https://shiweicong1234.github.io/film-yesu.html",
+    "recognition": [],
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-yesu-1.webp",
+        "credit": "施维聪 · 作品档案",
+        "caption": "《夜宿》宣传海报 · 1",
+        "width": 968,
+        "height": 1380
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-yesu-2.webp",
+        "credit": "施维聪 · 作品档案",
+        "caption": "《夜宿》宣传海报 · 2",
+        "width": 900,
+        "height": 1280
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-yesu-3.webp",
+        "credit": "施维聪 · 作品档案",
+        "caption": "《夜宿》宣传海报 · 3",
+        "width": 900,
+        "height": 1254
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-yesu-4.webp",
+        "credit": "施维聪 · 作品档案",
+        "caption": "《夜宿》宣传海报 · 4",
+        "width": 899,
+        "height": 1280
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-yesu-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "施维聪本人确认",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "At nightfall some hurry home, some stop by the road and others are in no rush to leave. These stories of a city after dark ask what it takes to feel close to someone."
+  }
+}

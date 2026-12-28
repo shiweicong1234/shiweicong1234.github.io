@@ -1,0 +1,350 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "moon",
+    "title": "爱上你的日和月",
+    "aliases": [
+      "愛上你的日和月",
+      "Love You Day and Month"
+    ],
+    "year": 2022,
+    "category": "剧集",
+    "roles": [
+      "导演",
+      "出品人"
+    ],
+    "credit_note": "导演见豆瓣演职员表，出品人据本人简历。",
+    "summary": "明晓晓和霍云霆因误会在度假村相遇。一次意外让他们从陌生人变成朝夕相处的雇主和看护。",
+    "viewing_note": "想从头看完，可以直接打开腾讯精选微剧的 YouTube 合辑，页面标注时长 3 小时 16 分 55 秒。按集观看可选腾讯视频或 YouTube。",
+    "episodes": 12,
+    "watch": [
+      {
+        "label": "腾讯视频 · 第 1 集",
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 全剧合辑 3:16:55",
+        "url": "https://www.youtube.com/watch?v=Iiui3_iT2wE",
+        "kind": "compilation"
+      },
+      {
+        "label": "YouTube · 腾讯精选微剧 12 集",
+        "url": "https://www.youtube.com/playlist?list=PLyLbHF3-UFDCJyS8D3_24bBre18XbqwHz",
+        "kind": "playlist"
+      },
+      {
+        "label": "YouTube · 腾讯青春剧场第 1 集",
+        "url": "https://www.youtube.com/watch?v=Bl1IW9fo3EE",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "WeTV 英文频道 · 播放列表",
+        "url": "https://www.youtube.com/playlist?list=PLccVkeaBgQVjCo5Xvscb-y0Ybd-OqVIRq",
+        "kind": "playlist"
+      },
+      {
+        "label": "WeTV 台湾 · 第 1 集",
+        "url": "https://www.youtube.com/watch?v=D-hdejW3sc0",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 腾讯视频终极预告",
+        "url": "https://www.youtube.com/watch?v=jaO_rxrcKVA",
+        "kind": "trailer"
+      },
+      {
+        "label": "YouTube · 腾讯视频先导预告",
+        "url": "https://www.youtube.com/watch?v=ipgSQwwY470",
+        "kind": "trailer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "豆瓣 · 演职员",
+        "url": "https://movie.douban.com/subject/35900084/celebrities"
+      },
+      {
+        "label": "百度百科 · 剧集",
+        "url": "https://bkso.baidu.com/item/%E7%88%B1%E4%B8%8A%E4%BD%A0%E7%9A%84%E6%97%A5%E5%92%8C%E6%9C%88/61009445?fromModule=lemma_inlink"
+      },
+      {
+        "label": "猫眼 · 爱上你的日和月",
+        "url": "https://i.maoyan.com/asgard/movie/1469360?_v_=yes"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-moon.html",
+    "other_editions": [
+      {
+        "name": "YouTube · 腾讯精选微剧",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=QBWrMNDSGA4",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=253eQZf0-F8",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 3,
+            "url": "https://www.youtube.com/watch?v=zeayYLtO_rE",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 4,
+            "url": "https://www.youtube.com/watch?v=LSnPMh3MT2w",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 5,
+            "url": "https://www.youtube.com/watch?v=pqFCltPaUSw",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 6,
+            "url": "https://www.youtube.com/watch?v=Gd0W557_2iA",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 7,
+            "url": "https://www.youtube.com/watch?v=whzYhDNNDe4",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 8,
+            "url": "https://www.youtube.com/watch?v=w4Nqo5-Ukbo",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 9,
+            "url": "https://www.youtube.com/watch?v=9P9Hh3C2mxA",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 10,
+            "url": "https://www.youtube.com/watch?v=qIMRdz1yUZs",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 11,
+            "url": "https://www.youtube.com/watch?v=Rg4ZEXKxfjs",
+            "provider": "YouTube · 腾讯精选微剧"
+          },
+          {
+            "number": 12,
+            "url": "https://www.youtube.com/watch?v=6ORrxk9a5hs",
+            "provider": "YouTube · 腾讯精选微剧"
+          }
+        ],
+        "note": "腾讯视频精选微剧频道发布的 12 集，附英文字幕。"
+      },
+      {
+        "name": "YouTube · WeTV 台湾",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=D-hdejW3sc0",
+            "provider": "YouTube · WeTV 台湾"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=D4u2kIjIddw",
+            "provider": "YouTube · WeTV 台湾"
+          },
+          {
+            "number": 3,
+            "url": "https://www.youtube.com/watch?v=kRCUd04EfnA",
+            "provider": "YouTube · WeTV 台湾"
+          }
+        ],
+        "note": "WeTV 台湾频道的第 1 至 3 集。"
+      },
+      {
+        "name": "YouTube · WeTV 英文频道",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=AsytbH04DJ8"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=qZTwIy5viwQ"
+          }
+        ],
+        "note": "以下分集来自 YouTube 的WeTV 英文频道，仅列已核对的页面。"
+      }
+    ],
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 2,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/q0042zh6blm.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 3,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/q00423hitnl.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 4,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/x0042bicv05.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 5,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/t0042z4c3rh.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 6,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/x0042hbld6d.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 7,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/c0042czbeac.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 8,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/a0042xwv70a.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 9,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/h0042on3dh8.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 10,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/r0042aj6xzo.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 11,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/v0042xeyl8o.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 12,
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/o0042glxbgk.html",
+        "provider": "腾讯视频"
+      }
+    ],
+    "episode_note": "腾讯视频原版选集，部分集数需会员或限指定地区观看。",
+    "episode_provider": "腾讯视频",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+    "primary_credit": "导演",
+    "recognition": [
+      {
+        "kind": "chart_title",
+        "scope": "work",
+        "text": "2022 年 6 月 12 日，猫眼短剧热度榜日冠。",
+        "en": "No. 1 on Maoyan’s daily short-drama chart, 12 June 2022.",
+        "date": "2022-06-12",
+        "evidence_url": "https://shiweicong1234.github.io/archive-moon-3.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      },
+      {
+        "kind": "snapshot",
+        "scope": "work",
+        "text": "2022 年 5 月 29 日 10:13，猫眼网络剧实时热度第 4（全平台）。",
+        "en": "No. 4 for web series across platforms on Maoyan at 10:13 on 29 May 2022.",
+        "date": "2022-05-29",
+        "evidence_url": "https://shiweicong1234.github.io/archive-moon-5.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      },
+      {
+        "kind": "snapshot",
+        "scope": "work",
+        "text": "同日 10:13，猫眼网络剧实时热度第 1（腾讯视频）。",
+        "en": "No. 1 for web series on Tencent Video in the same Maoyan snapshot.",
+        "date": "2022-05-29",
+        "evidence_url": "https://shiweicong1234.github.io/archive-moon-4.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-moon.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-moon-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1078,
+        "height": 1622
+      },
+      {
+        "kind": "still",
+        "url": "https://shiweicong1234.github.io/archive-moon-2.webp",
+        "credit": "腾讯视频",
+        "caption": "《爱上你的日和月》第 1 集",
+        "width": 252,
+        "height": 142,
+        "source_url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html"
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-moon-3.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "2022 年 6 月 12 日 · 猫眼短剧热度榜日冠",
+        "width": 878,
+        "height": 1380
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-moon-4.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "2022 年 5 月 29 日 · 腾讯视频网络剧实时第 1",
+        "width": 777,
+        "height": 1380
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-moon-5.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "2022 年 5 月 29 日 · 全平台网络剧实时第 4",
+        "width": 777,
+        "height": 1380
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-moon-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "导演见豆瓣演职员表，出品人据本人简历。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [
+      {
+        "id": "moon-intro",
+        "name": "无泪鲸的诗",
+        "work_id": "moon",
+        "placement": "opening",
+        "performer": "陈雨",
+        "access": "episode",
+        "platform": "腾讯视频",
+        "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+        "source_url": "https://bkso.baidu.com/item/%E7%88%B1%E4%B8%8A%E4%BD%A0%E7%9A%84%E6%97%A5%E5%92%8C%E6%9C%88/61009445?fromModule=lemma_inlink"
+      }
+    ],
+    "summary_en": "A misunderstanding brings two strangers together at a resort. After an accident, one hires the other as a carer."
+  }
+}

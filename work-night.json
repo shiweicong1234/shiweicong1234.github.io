@@ -1,0 +1,579 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "night",
+    "title": "夜天子",
+    "aliases": [
+      "The Dark Lord"
+    ],
+    "year": 2018,
+    "category": "剧集",
+    "roles": [
+      "宣传运营"
+    ],
+    "credit_note": "宣传运营据本人简历。",
+    "summary": "狱卒叶小天受人之托送一封遗书，却由此踏入一场追逐，走上意想不到的仕途。",
+    "viewing_note": "这部古装剧收录在宣传运营经历中。",
+    "episodes": 48,
+    "watch": [
+      {
+        "label": "腾讯视频 · 第 1 集",
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027jaob76.html",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 腾讯视频第 1 集",
+        "url": "https://www.youtube.com/watch?v=BevxcQOEDMY",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 腾讯古装剧场",
+        "url": "https://www.youtube.com/playlist?list=PLs3DOuT3JlGR4hzzNPJmUE0zqVSYCFydL",
+        "kind": "playlist"
+      },
+      {
+        "label": "YouTube · 华视网聚 · 群像预告",
+        "url": "https://www.youtube.com/watch?v=HtWsE5OtgxE",
+        "kind": "trailer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "猫眼 · 夜天子",
+        "url": "https://baidu.maoyan.com/asgard/movie/1203947?_v_=yes"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-night.html",
+    "other_editions": [
+      {
+        "name": "YouTube · 腾讯视频古装剧场",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=MIdiNJRf-_0"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=ovBKxi4TCEE"
+          },
+          {
+            "number": 3,
+            "url": "https://www.youtube.com/watch?v=AtLFDOygOd8"
+          },
+          {
+            "number": 4,
+            "url": "https://www.youtube.com/watch?v=JIhUjiew-Pc"
+          },
+          {
+            "number": 5,
+            "url": "https://www.youtube.com/watch?v=dIx_b3aONCA"
+          },
+          {
+            "number": 6,
+            "url": "https://www.youtube.com/watch?v=OLvUrByIjkI"
+          },
+          {
+            "number": 7,
+            "url": "https://www.youtube.com/watch?v=GvWoAGsWPKY"
+          },
+          {
+            "number": 8,
+            "url": "https://www.youtube.com/watch?v=sIC44dGop9c"
+          },
+          {
+            "number": 9,
+            "url": "https://www.youtube.com/watch?v=fI-GQ198fnY"
+          },
+          {
+            "number": 10,
+            "url": "https://www.youtube.com/watch?v=r8UHN3NcuGo"
+          },
+          {
+            "number": 11,
+            "url": "https://www.youtube.com/watch?v=We53zimzxvc"
+          },
+          {
+            "number": 12,
+            "url": "https://www.youtube.com/watch?v=cRwUxA-U5DQ"
+          },
+          {
+            "number": 13,
+            "url": "https://www.youtube.com/watch?v=qBbKOlOsuvU"
+          },
+          {
+            "number": 14,
+            "url": "https://www.youtube.com/watch?v=gHyyIn65b1I"
+          },
+          {
+            "number": 15,
+            "url": "https://www.youtube.com/watch?v=V6uxBcTPsMw"
+          },
+          {
+            "number": 16,
+            "url": "https://www.youtube.com/watch?v=v-iiWqJ7GXA"
+          },
+          {
+            "number": 17,
+            "url": "https://www.youtube.com/watch?v=XykX892H3_s"
+          },
+          {
+            "number": 18,
+            "url": "https://www.youtube.com/watch?v=HY5rxYSMW14"
+          },
+          {
+            "number": 19,
+            "url": "https://www.youtube.com/watch?v=id4l8ou96Y4"
+          },
+          {
+            "number": 20,
+            "url": "https://www.youtube.com/watch?v=SvmTlv82Uns"
+          },
+          {
+            "number": 21,
+            "url": "https://www.youtube.com/watch?v=HzMMvkHfwvc"
+          },
+          {
+            "number": 22,
+            "url": "https://www.youtube.com/watch?v=u-Wfna-yuqU"
+          },
+          {
+            "number": 23,
+            "url": "https://www.youtube.com/watch?v=ggVXcfEOMv0"
+          },
+          {
+            "number": 24,
+            "url": "https://www.youtube.com/watch?v=l7HsliWQe-4"
+          },
+          {
+            "number": 25,
+            "url": "https://www.youtube.com/watch?v=iNCrsPqHaxc"
+          },
+          {
+            "number": 26,
+            "url": "https://www.youtube.com/watch?v=XYM7aBEjrIE"
+          },
+          {
+            "number": 27,
+            "url": "https://www.youtube.com/watch?v=saOk7AzjOc0"
+          },
+          {
+            "number": 28,
+            "url": "https://www.youtube.com/watch?v=p1jhMKZKwwM"
+          },
+          {
+            "number": 29,
+            "url": "https://www.youtube.com/watch?v=29KdI3eQaqU"
+          },
+          {
+            "number": 30,
+            "url": "https://www.youtube.com/watch?v=Xl1pwrY4DHo"
+          },
+          {
+            "number": 31,
+            "url": "https://www.youtube.com/watch?v=g_LIzmDQ_C0"
+          },
+          {
+            "number": 32,
+            "url": "https://www.youtube.com/watch?v=3xpvFOWesN8"
+          },
+          {
+            "number": 33,
+            "url": "https://www.youtube.com/watch?v=QPbmG2IDL2g"
+          },
+          {
+            "number": 34,
+            "url": "https://www.youtube.com/watch?v=yfdksycaNAk"
+          },
+          {
+            "number": 35,
+            "url": "https://www.youtube.com/watch?v=kkF5oXOcM8o"
+          },
+          {
+            "number": 36,
+            "url": "https://www.youtube.com/watch?v=n1NZPxM9HAY"
+          },
+          {
+            "number": 37,
+            "url": "https://www.youtube.com/watch?v=0Av8eXG_-84"
+          },
+          {
+            "number": 38,
+            "url": "https://www.youtube.com/watch?v=CwSCnMTCLOk"
+          },
+          {
+            "number": 39,
+            "url": "https://www.youtube.com/watch?v=wld-dWMK_7I"
+          },
+          {
+            "number": 40,
+            "url": "https://www.youtube.com/watch?v=QhFlww_WiXc"
+          },
+          {
+            "number": 41,
+            "url": "https://www.youtube.com/watch?v=KicXmGMeqMw"
+          },
+          {
+            "number": 42,
+            "url": "https://www.youtube.com/watch?v=Bh4pbdzQ1_M"
+          },
+          {
+            "number": 43,
+            "url": "https://www.youtube.com/watch?v=snzviy8xBIg"
+          },
+          {
+            "number": 44,
+            "url": "https://www.youtube.com/watch?v=oGB4gBwja4k"
+          },
+          {
+            "number": 45,
+            "url": "https://www.youtube.com/watch?v=drH9-nAO5d8"
+          },
+          {
+            "number": 46,
+            "url": "https://www.youtube.com/watch?v=EcOfl22ezTI"
+          },
+          {
+            "number": 47,
+            "url": "https://www.youtube.com/watch?v=0Q4IQJpVmFw"
+          },
+          {
+            "number": 48,
+            "url": "https://www.youtube.com/watch?v=uEpdr6A8tlc"
+          }
+        ],
+        "note": "以下分集来自 YouTube 的腾讯视频古装剧场，仅列已核对的页面。"
+      }
+    ],
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027jaob76.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 2,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/e0027cmks2m.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 3,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/h0027oqgp8c.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 4,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027jup9hq.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 5,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/w0027cv8w33.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 6,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027whd2he.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 7,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/l0027ptu4b2.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 8,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/m0027e98uvl.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 9,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/z0027yp15j7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 10,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/l00276zqij8.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 11,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/o0027vhht9a.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 12,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/v00276xu7xn.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 13,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/s0027yv8k3p.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 14,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/h0027gc3id2.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 15,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/t0027r6x4sy.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 16,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/w0027o48zyf.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 17,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/s0027jyrvuz.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 18,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/i0027udpv4z.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 19,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/z0027d0i23x.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 20,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/n0027mg8lz4.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 21,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/g0027ifaojl.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 22,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/v0027wv7hhg.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 23,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/c0027ylxvbp.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 24,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/t0027u0kjaq.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 25,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/r0027vlw5ir.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 26,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/j0027b4fg7m.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 27,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/o0027slhpa4.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 28,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/f0027n3u3fz.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 29,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/x0027u9m76m.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 30,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/l0027pz8c3x.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 31,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/f0027lqhotf.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 32,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/q0027odxrn2.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 33,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/h0027wg8iq9.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 34,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/h00277c97w7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 35,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/r0027f4nw1a.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 36,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/f0027klc08p.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 37,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/x0027wk6acw.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 38,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/o0027u4eju7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 39,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/g0027wmvytr.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 40,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/f0027y8c5p2.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 41,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/k0027bat9hx.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 42,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/h0027vzbqcn.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 43,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/o0027k5t367.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 44,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/c0027kgoip5.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 45,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/m0027fmozl7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 46,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/g0027sbfj90.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 47,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/f0027ou5lxp.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 48,
+        "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/g0027u26h3p.html",
+        "provider": "腾讯视频"
+      }
+    ],
+    "episode_note": "腾讯视频原版选集，部分集数需会员或限指定地区观看。",
+    "episode_provider": "腾讯视频",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027jaob76.html",
+    "archive_url": "https://shiweicong1234.github.io/film-night.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-night-1.webp",
+        "credit": "TMDB · 夜天子",
+        "caption": "",
+        "width": 920,
+        "height": 1380,
+        "source_url": "https://www.themoviedb.org/tv/81558/images/posters?language=zh-TW"
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-night-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "宣传运营据本人简历。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [
+      {
+        "id": "night-open",
+        "name": "重生",
+        "work_id": "night",
+        "placement": "opening",
+        "performer": "金志文",
+        "access": "song",
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/us/song/1778580193",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%9C%E5%A4%A9%E5%AD%90"
+      },
+      {
+        "id": "night-end1",
+        "name": "任花落",
+        "work_id": "night",
+        "placement": "ending",
+        "performer": "吉克隽逸",
+        "access": "album",
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/us/album/%E5%A4%9C%E5%A4%A9%E5%AD%90-%E7%94%B5%E8%A7%86%E5%89%A7%E5%BD%B1%E8%A7%86%E5%8E%9F%E5%A3%B0%E5%B8%A6/1778580192",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%9C%E5%A4%A9%E5%AD%90"
+      },
+      {
+        "id": "night-end2",
+        "name": "忘了我",
+        "work_id": "night",
+        "placement": "ending",
+        "performer": "李嘉格",
+        "access": "album",
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/us/album/%E5%A4%9C%E5%A4%A9%E5%AD%90-%E7%94%B5%E8%A7%86%E5%89%A7%E5%BD%B1%E8%A7%86%E5%8E%9F%E5%A3%B0%E5%B8%A6/1778580192",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%9C%E5%A4%A9%E5%AD%90"
+      },
+      {
+        "id": "night-theme",
+        "name": "山外青山楼外楼",
+        "work_id": "night",
+        "placement": "theme",
+        "performer": "李嘉格、GAI",
+        "access": "album",
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/us/album/%E5%A4%9C%E5%A4%A9%E5%AD%90-%E7%94%B5%E8%A7%86%E5%89%A7%E5%BD%B1%E8%A7%86%E5%8E%9F%E5%A3%B0%E5%B8%A6/1778580192",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%9C%E5%A4%A9%E5%AD%90"
+      },
+      {
+        "id": "night-insert",
+        "name": "带我走",
+        "work_id": "night",
+        "placement": "insert",
+        "performer": "王莫涵、蒋沁芸",
+        "access": "album",
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/us/album/%E5%A4%9C%E5%A4%A9%E5%AD%90-%E7%94%B5%E8%A7%86%E5%89%A7%E5%BD%B1%E8%A7%86%E5%8E%9F%E5%A3%B0%E5%B8%A6/1778580192",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%9C%E5%A4%A9%E5%AD%90"
+      }
+    ],
+    "summary_en": "A prison guard agrees to deliver a will. A chase ensues, setting him on an unlikely path to public office."
+  }
+}

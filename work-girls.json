@@ -1,0 +1,321 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "girls",
+    "title": "了不起的女孩",
+    "aliases": [
+      "Dear Missy"
+    ],
+    "year": 2020,
+    "category": "剧集",
+    "roles": [
+      "中方制片人"
+    ],
+    "credit_note": "中方制片人一职据本人简历。爱奇艺页面及《新京报》的改编项目报道可核对片名、集数和人物，具体署名以成片为准。",
+    "summary": "陆可和沈思怡曾是最亲近的朋友。多年后，她们在同一家杂志社重逢，旧日分歧也跟着回来。",
+    "viewing_note": "爱奇艺国内站收录 36 集。YouTube 官方列表标注 36 个视频，本次访问只显示前两集，其他集数的开放范围由平台决定。",
+    "episodes": 36,
+    "watch": [
+      {
+        "label": "爱奇艺 · 第 1 集",
+        "url": "https://www.iqiyi.com/v_y3gu2mjq4o.html",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 爱奇艺官方第 1 集",
+        "url": "https://www.youtube.com/watch?v=RkljhB1qMdQ",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 爱奇艺官方列表",
+        "url": "https://www.youtube.com/playlist?list=PLlCrV9TCfzMY5sQ9UKzgvz4ZUZdz10sf-",
+        "kind": "playlist"
+      },
+      {
+        "label": "YouTube · 爱奇艺 · 正式预告",
+        "url": "https://www.youtube.com/watch?v=6qWiOA0yv_U",
+        "kind": "trailer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "新京报 · 项目与备案",
+        "url": "https://m.bjnews.com.cn/detail/156094324414723.html"
+      },
+      {
+        "label": "爱奇艺 · 剧集页",
+        "url": "https://www.iqiyi.com/a_26r5huc9gm5.html"
+      },
+      {
+        "label": "爱奇艺 · 开播专题",
+        "url": "https://www.iqiyi.com/kszt/1jx6ruta8dq.html"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-girls.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.iqiyi.com/v_y3gu2mjq4o.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 2,
+        "url": "https://www.iqiyi.com/v_1isaazo8ofc.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 3,
+        "url": "https://www.iqiyi.com/v_up88t89tr0.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 4,
+        "url": "https://www.iqiyi.com/v_11yl3ffv964.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 5,
+        "url": "https://www.iqiyi.com/v_yh7vc5omv8.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 6,
+        "url": "https://www.iqiyi.com/v_u3o7o9o1ok.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 7,
+        "url": "https://www.iqiyi.com/v_182xqevrh7w.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 8,
+        "url": "https://www.iqiyi.com/v_2dssx90wb0o.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 9,
+        "url": "https://www.iqiyi.com/v_1ummw9r8w8s.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 10,
+        "url": "https://www.iqiyi.com/v_1yqpzn58foc.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 11,
+        "url": "https://www.iqiyi.com/v_sv6r5p9dok.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 12,
+        "url": "https://www.iqiyi.com/v_1s7pluqtbb8.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 13,
+        "url": "https://www.iqiyi.com/v_2533it3k2i4.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 14,
+        "url": "https://www.iqiyi.com/v_z1y9c2k59g.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 15,
+        "url": "https://www.iqiyi.com/v_13osujebvzs.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 16,
+        "url": "https://www.iqiyi.com/v_bnvd5bd7mk.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 17,
+        "url": "https://www.iqiyi.com/v_1ooa2sph8fo.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 18,
+        "url": "https://www.iqiyi.com/v_2fol3e2c75g.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 19,
+        "url": "https://www.iqiyi.com/v_1nf374xd5jw.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 20,
+        "url": "https://www.iqiyi.com/v_1mcyiyjqg4o.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 21,
+        "url": "https://www.iqiyi.com/v_c40whjtlew.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 22,
+        "url": "https://www.iqiyi.com/v_1pnmfjkq6m8.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 23,
+        "url": "https://www.iqiyi.com/v_1meurboaqto.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 24,
+        "url": "https://www.iqiyi.com/v_29298rbq9h4.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 25,
+        "url": "https://www.iqiyi.com/v_108lpvuvhfg.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 26,
+        "url": "https://www.iqiyi.com/v_2eormmea14g.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 27,
+        "url": "https://www.iqiyi.com/v_16lnoloiavw.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 28,
+        "url": "https://www.iqiyi.com/v_1vby5he1mh4.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 29,
+        "url": "https://www.iqiyi.com/v_a4p717p3l8.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 30,
+        "url": "https://www.iqiyi.com/v_174uz7drq68.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 31,
+        "url": "https://www.iqiyi.com/v_1hcyu5935y8.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 32,
+        "url": "https://www.iqiyi.com/v_1yk7fe134us.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 33,
+        "url": "https://www.iqiyi.com/v_27ntbppb6ks.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 34,
+        "url": "https://www.iqiyi.com/v_23nr0ph07u0.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 35,
+        "url": "https://www.iqiyi.com/v_rfrdmd834s.html",
+        "provider": "爱奇艺"
+      },
+      {
+        "number": 36,
+        "url": "https://www.iqiyi.com/v_z2npxewm68.html",
+        "provider": "爱奇艺"
+      }
+    ],
+    "episode_note": "36 集。以下为爱奇艺原版分集页面。",
+    "episode_provider": "爱奇艺",
+    "other_editions": [
+      {
+        "name": "YouTube · 爱奇艺官方频道",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=RkljhB1qMdQ",
+            "provider": "YouTube · 爱奇艺官方频道"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=zM9UO8kiVGI",
+            "provider": "YouTube · 爱奇艺官方频道"
+          }
+        ],
+        "note": "本次可见的前两集。国内站的 36 集入口见上。"
+      }
+    ],
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.iqiyi.com/v_y3gu2mjq4o.html",
+    "recognition": [
+      {
+        "kind": "broadcast",
+        "scope": "work",
+        "text": "2020 年 12 月 21 日，爱奇艺上线，江苏卫视同步播出。",
+        "en": "Premiered on iQIYI and Jiangsu TV on 21 December 2020.",
+        "date": "2020-12-21",
+        "source": "爱奇艺 · 开播专题",
+        "source_url": "https://www.iqiyi.com/kszt/1jx6ruta8dq.html"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-girls.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-girls-1.webp",
+        "credit": "iQIYI",
+        "caption": "",
+        "width": 1080,
+        "height": 608,
+        "source_url": "https://www.iq.com/album/%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E5%A5%B3%E5%AD%A9-2020-1ubktjxarb9?lang=zh_cn"
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-girls-2.webp",
+        "credit": "iQIYI",
+        "caption": "海外版海报",
+        "width": 260,
+        "height": 360,
+        "source_url": "https://www.iq.com/album/%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E5%A5%B3%E5%AD%A9-2020-1ubktjxarb9?lang=zh_cn"
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-girls-2.webp",
+    "has_individual_credit": true,
+    "credit_basis": "中方制片人一职据本人简历。爱奇艺页面及《新京报》的改编项目报道可核对片名、集数和人物，具体署名以成片为准。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "also_broadcast_on_tv": true,
+    "soundtrack": [
+      {
+        "id": "girls-theme",
+        "name": "她",
+        "work_id": "girls",
+        "placement": "theme",
+        "performer": "张靓颖",
+        "access": "song",
+        "platform": "LINE MUSIC",
+        "url": "https://music-tw.line.me/track/3682104003",
+        "source_url": "https://music.amazon.com/albums/B08S2YRJLK"
+      }
+    ],
+    "summary_en": "Two childhood friends meet again as colleagues at a magazine. Along with their old affection come their old disagreements."
+  }
+}

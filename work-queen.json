@@ -1,0 +1,328 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "queen",
+    "title": "系统之皇后养成记",
+    "aliases": [
+      "The Queen System"
+    ],
+    "year": 2022,
+    "category": "短剧",
+    "roles": [
+      "文学总监"
+    ],
+    "credit_note": "文学总监据本人简历。",
+    "summary": "一位演员意外来到古代宫廷，在系统提示下争取皇后之位。",
+    "viewing_note": "可以从系统规则怎么变成一集一集的任务来看这部古装喜剧。",
+    "episodes": 25,
+    "watch": [
+      {
+        "label": "腾讯视频 · 第 1 集",
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0042z7eh1q.html",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "YouTube · 腾讯精选微剧",
+        "url": "https://www.youtube.com/playlist?list=PLyLbHF3-UFDCUAK-wvvrjDv4sradnoY9M",
+        "kind": "playlist"
+      },
+      {
+        "label": "YouTube · 腾讯古装剧场合辑",
+        "url": "https://www.youtube.com/watch?v=mvOUgwf-GQM",
+        "kind": "compilation"
+      },
+      {
+        "label": "YouTube · 腾讯精选微剧 · 第 1 集",
+        "url": "https://www.youtube.com/watch?v=Fn0upXg3OOY",
+        "kind": "episode",
+        "number": 1
+      }
+    ],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-queen.html",
+    "other_editions": [
+      {
+        "name": "YouTube · 腾讯精选微剧",
+        "episodes": [
+          {
+            "number": 1,
+            "url": "https://www.youtube.com/watch?v=Fn0upXg3OOY"
+          },
+          {
+            "number": 2,
+            "url": "https://www.youtube.com/watch?v=k_6x57eI49M"
+          },
+          {
+            "number": 3,
+            "url": "https://www.youtube.com/watch?v=O2mZhLSL5fU"
+          },
+          {
+            "number": 4,
+            "url": "https://www.youtube.com/watch?v=gd693uUgi-E"
+          },
+          {
+            "number": 5,
+            "url": "https://www.youtube.com/watch?v=YGDxggCFTeo"
+          },
+          {
+            "number": 6,
+            "url": "https://www.youtube.com/watch?v=VCjiCvnn1fs"
+          },
+          {
+            "number": 7,
+            "url": "https://www.youtube.com/watch?v=Cr3FUMck-PY"
+          },
+          {
+            "number": 8,
+            "url": "https://www.youtube.com/watch?v=RU3X27uGmDk"
+          },
+          {
+            "number": 9,
+            "url": "https://www.youtube.com/watch?v=FMCmeEO9ZoM"
+          },
+          {
+            "number": 10,
+            "url": "https://www.youtube.com/watch?v=U8S_41jmDU4"
+          },
+          {
+            "number": 11,
+            "url": "https://www.youtube.com/watch?v=c1yT7oBxeYo"
+          },
+          {
+            "number": 12,
+            "url": "https://www.youtube.com/watch?v=mfozCsy6GUI"
+          },
+          {
+            "number": 13,
+            "url": "https://www.youtube.com/watch?v=1An8r3FxRBw"
+          },
+          {
+            "number": 14,
+            "url": "https://www.youtube.com/watch?v=SjDBMhJni6I"
+          },
+          {
+            "number": 15,
+            "url": "https://www.youtube.com/watch?v=WIoQeZa90h0"
+          },
+          {
+            "number": 16,
+            "url": "https://www.youtube.com/watch?v=bEq_xCA-kVU"
+          },
+          {
+            "number": 17,
+            "url": "https://www.youtube.com/watch?v=Opj3I1TuI3Y"
+          },
+          {
+            "number": 18,
+            "url": "https://www.youtube.com/watch?v=dEOsFkuzWys"
+          },
+          {
+            "number": 19,
+            "url": "https://www.youtube.com/watch?v=YuefV78ZUSI"
+          },
+          {
+            "number": 20,
+            "url": "https://www.youtube.com/watch?v=f2VQWNeQl1U"
+          },
+          {
+            "number": 21,
+            "url": "https://www.youtube.com/watch?v=YZXupZgYPGg"
+          },
+          {
+            "number": 22,
+            "url": "https://www.youtube.com/watch?v=n554JPpudWM"
+          },
+          {
+            "number": 23,
+            "url": "https://www.youtube.com/watch?v=s5Hu9jgo4gQ"
+          },
+          {
+            "number": 24,
+            "url": "https://www.youtube.com/watch?v=JpmGCGnuRK8"
+          },
+          {
+            "number": 25,
+            "url": "https://www.youtube.com/watch?v=9fdBQ3hlK20"
+          }
+        ],
+        "note": "以下分集来自 YouTube 的腾讯视频精选微剧，仅列已核对的页面。"
+      }
+    ],
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0042z7eh1q.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 2,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/f0042qkecnw.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 3,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/j004295airi.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 4,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/w0042zjclkp.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 5,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/a00420cwiy6.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 6,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/l0042en17rk.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 7,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/o0042horv2k.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 8,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/z00428gbkln.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 9,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/b00425lwpa7.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 10,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/i0042dlgh03.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 11,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/v00437atje9.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 12,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0043wpwcw9.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 13,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/w004341njzs.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 14,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/r0043df5o4n.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 15,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/o0043dip5ql.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 16,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/o004368p9eb.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 17,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/g0043k9npr4.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 18,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/q0043ql5o9d.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 19,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/i0043cwiaot.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 20,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/j004342rr9l.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 21,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/q0043v1vdzi.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 22,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/m0043nkiaif.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 23,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0043cjayeb.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 24,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/d0043gnu8sz.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 25,
+        "url": "https://v.qq.com/x/cover/mzc002000vi98lz/z004338j70n.html",
+        "provider": "腾讯视频"
+      }
+    ],
+    "episode_note": "腾讯视频原版选集，部分集数需会员或限指定地区观看。",
+    "episode_provider": "腾讯视频",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0042z7eh1q.html",
+    "recognition": [
+      {
+        "kind": "award",
+        "scope": "work",
+        "text": "2022 腾讯在线视频创作者生态大会金鹅荣誉「最具潜力微短剧」。",
+        "en": "Most Promising Micro Drama at the 2022 Tencent Online Video Creator Conference.",
+        "evidence_url": "https://shiweicong1234.github.io/archive-queen-2.webp",
+        "source": "腾讯在线视频 · 金鹅荣誉"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-queen.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-queen-1.webp",
+        "credit": "TVmaze",
+        "caption": "",
+        "width": 777,
+        "height": 1380,
+        "source_url": "https://www.tvmaze.com/shows/67935/the-queen-system"
+      },
+      {
+        "kind": "award",
+        "url": "https://shiweicong1234.github.io/archive-queen-2.webp",
+        "credit": "腾讯在线视频 · 金鹅荣誉",
+        "caption": "2022 腾讯在线视频创作者生态大会 · 最具潜力微短剧",
+        "width": 636,
+        "height": 1380
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-queen-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "文学总监据本人简历。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "An actress wakes up in an imperial court. A mysterious system guides her as she works her way towards the throne."
+  }
+}

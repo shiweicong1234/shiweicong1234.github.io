@@ -1,0 +1,83 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "short2",
+    "title": "我的爸爸是超人",
+    "aliases": [],
+    "year": 2012,
+    "category": "微电影与新媒体",
+    "roles": [
+      "导演"
+    ],
+    "credit_note": "公开人物资料列为导演作品。",
+    "summary": "剧团快要散了，演员李宝接到一个特别的角色，给小男孩亮亮当爸爸。戏演到一半，孩子的亲生父亲回来了。",
+    "viewing_note": "2012 年 4 月 28 日，电影频道《爱电影》第 119 期。留意李宝是从什么时候开始，连下了戏也放不下这个角色的。",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "央视网 · 整期节目",
+        "url": "https://tv.cctv.com/2012/04/28/VIDE1354285072160998.shtml",
+        "kind": "program"
+      }
+    ],
+    "sources": [
+      {
+        "label": "百度百科 · 施维聪",
+        "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      },
+      {
+        "label": "央视网 · 我的爸爸是超人",
+        "url": "https://tv.cctv.com/2012/04/28/VIDE1354285072160998.shtml"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-short2.html",
+    "programs": [
+      {
+        "date": "2012-04-28",
+        "series": "爱拍电影",
+        "title": "我的爸爸是超人",
+        "url": "https://tv.cctv.com/2012/04/28/VIDE1354285072160998.shtml",
+        "scope": "整期节目"
+      }
+    ],
+    "section": "screen",
+    "viewing_scope": "program",
+    "direct_url": null,
+    "primary_credit": "导演",
+    "archive_url": "https://shiweicong1234.github.io/film-short2.html",
+    "recognition": [
+      {
+        "kind": "broadcast",
+        "scope": "work",
+        "text": "2012-04-28，央视网收录《爱拍电影》之《我的爸爸是超人》。",
+        "en": "2012-04-28 · CCTV programme archive · 我的爸爸是超人",
+        "source": "央视网 · 我的爸爸是超人",
+        "source_url": "https://tv.cctv.com/2012/04/28/VIDE1354285072160998.shtml"
+      }
+    ],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-short2-1.webp",
+        "credit": "央视网 · 节目画面",
+        "caption": "",
+        "width": 160,
+        "height": 120,
+        "source_url": "https://tv.cctv.com/2012/04/28/VIDE1354285072160998.shtml"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "公开人物资料列为导演作品。",
+    "credit_scope": "work",
+    "medium": "short",
+    "medium_zh": "短片与栏目",
+    "collection_url": "https://shiweicong1234.github.io/short.html",
+    "soundtrack": [],
+    "summary_en": "As his theatre troupe falls apart, actor Li Bao is hired to play a little boy’s father. Halfway through the job, the real father returns."
+  }
+}

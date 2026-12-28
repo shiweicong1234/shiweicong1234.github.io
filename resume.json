@@ -1,0 +1,261 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "name": "施维聪",
+  "romanized_name": "Shi Weicong",
+  "generated_from": "https://shiweicong1234.github.io/works.json",
+  "public_contact": "https://shiweicong1234.github.io/contact.html",
+  "languages": [
+    {
+      "language": "zh-CN",
+      "name": "简体中文",
+      "url": "https://shiweicong1234.github.io/resume.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "zh-Hant",
+      "name": "繁體中文",
+      "url": "https://shiweicong1234.github.io/resume-zh-hant.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "en",
+      "name": "English",
+      "url": "https://shiweicong1234.github.io/resume-en.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "ja",
+      "name": "日本語",
+      "url": "https://shiweicong1234.github.io/resume-ja.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "ko",
+      "name": "한국어",
+      "url": "https://shiweicong1234.github.io/resume-ko.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "es",
+      "name": "Español",
+      "url": "https://shiweicong1234.github.io/resume-es.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "fr",
+      "name": "Français",
+      "url": "https://shiweicong1234.github.io/resume-fr.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "de",
+      "name": "Deutsch",
+      "url": "https://shiweicong1234.github.io/resume-de.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "it",
+      "name": "Italiano",
+      "url": "https://shiweicong1234.github.io/resume-it.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "pt-BR",
+      "name": "Português",
+      "url": "https://shiweicong1234.github.io/resume-pt.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "ru",
+      "name": "Русский",
+      "url": "https://shiweicong1234.github.io/resume-ru.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "ar",
+      "name": "العربية",
+      "url": "https://shiweicong1234.github.io/resume-ar.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "hi",
+      "name": "हिन्दी",
+      "url": "https://shiweicong1234.github.io/resume-hi.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "id",
+      "name": "Indonesia",
+      "url": "https://shiweicong1234.github.io/resume-id.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "vi",
+      "name": "Tiếng Việt",
+      "url": "https://shiweicong1234.github.io/resume-vi.pdf",
+      "type": "application/pdf"
+    },
+    {
+      "language": "th",
+      "name": "ไทย",
+      "url": "https://shiweicong1234.github.io/resume-th.pdf",
+      "type": "application/pdf"
+    }
+  ],
+  "featured": [
+    {
+      "id": "risk",
+      "title": "危情关系",
+      "roles": [
+        "导演"
+      ],
+      "year": 2023,
+      "medium": "web",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-risk.html",
+      "direct_url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+      "record": "https://shiweicong1234.github.io/work-risk.json"
+    },
+    {
+      "id": "old",
+      "title": "老江湖",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2006,
+      "medium": "film",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-old.html",
+      "direct_url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+      "record": "https://shiweicong1234.github.io/work-old.json"
+    },
+    {
+      "id": "stage1",
+      "title": "借宿女人帮",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2012,
+      "medium": "theatre",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-stage1.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-stage1.json"
+    },
+    {
+      "id": "yesu",
+      "title": "夜宿",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2016,
+      "medium": "web",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-yesu.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-yesu.json"
+    },
+    {
+      "id": "spy",
+      "title": "潜伏",
+      "roles": [
+        "执行导演",
+        "演员",
+        "场记"
+      ],
+      "year": 2008,
+      "medium": "tv",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-spy.html",
+      "direct_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+      "record": "https://shiweicong1234.github.io/work-spy.json"
+    },
+    {
+      "id": "candy",
+      "title": "甜心软糖",
+      "roles": [
+        "总编剧",
+        "导演",
+        "制片人"
+      ],
+      "year": 2019,
+      "medium": "web",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-candy.html",
+      "direct_url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+      "record": "https://shiweicong1234.github.io/work-candy.json"
+    },
+    {
+      "id": "loop",
+      "title": "反转时空爱上你",
+      "roles": [
+        "编剧",
+        "导演",
+        "总制片人",
+        "出品人"
+      ],
+      "year": 2021,
+      "medium": "web",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-loop.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-loop.json"
+    },
+    {
+      "id": "moon",
+      "title": "爱上你的日和月",
+      "roles": [
+        "导演",
+        "出品人"
+      ],
+      "year": 2022,
+      "medium": "web",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-moon.html",
+      "direct_url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+      "record": "https://shiweicong1234.github.io/work-moon.json"
+    },
+    {
+      "id": "cold",
+      "title": "重生之冷宫外传",
+      "roles": [
+        "导演"
+      ],
+      "year": 2024,
+      "medium": "vertical",
+      "market": "domestic",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-cold.html",
+      "direct_url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+      "record": "https://shiweicong1234.github.io/work-cold.json"
+    },
+    {
+      "id": "stage3",
+      "title": "嘀沽大盗",
+      "roles": [
+        "编剧"
+      ],
+      "year": 2013,
+      "medium": "theatre",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-stage3.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-stage3.json"
+    }
+  ],
+  "all_works": "https://shiweicong1234.github.io/titles.json"
+}

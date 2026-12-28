@@ -1,0 +1,133 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "loop",
+    "title": "反转时空爱上你",
+    "aliases": [
+      "你好，新生活",
+      "我在小说里当女配",
+      "女配"
+    ],
+    "year": 2021,
+    "category": "剧集",
+    "roles": [
+      "编剧",
+      "导演",
+      "总制片人",
+      "出品人"
+    ],
+    "credit_note": "第 1 集和第 11 集片尾均列施维聪为编剧、导演、总制片人之一和出品人。",
+    "summary": "写小说的申夏发现自己活在一场被人安排的真人秀里。她得找到规则的制定者，才能重新决定自己的生活。",
+    "viewing_note": "由丁炎、杨乐、吕晴、冼峻生出演。爱奇艺国际站列有 12 集原剧，部分地区暂未开放播放。国内站为高能速看版，选集面板列有 35 段短视频。",
+    "episodes": 12,
+    "watch": [
+      {
+        "label": "爱奇艺国际站 · 剧集",
+        "url": "https://www.iq.com/album/反转时空爱上你-2021-1r47o2q2pox?lang=zh_cn",
+        "kind": "series"
+      },
+      {
+        "label": "爱奇艺 · 35 段速看版",
+        "url": "https://www.iqiyi.com/v_1v9z184kvdg.html",
+        "kind": "recap",
+        "segment_count": 35
+      }
+    ],
+    "sources": [
+      {
+        "label": "百度百科 · 主创",
+        "url": "https://bkso.baidu.com/item/%E5%8F%8D%E8%BD%AC%E6%97%B6%E7%A9%BA%E7%88%B1%E4%B8%8A%E4%BD%A0/62008128?fromModule=lemma_inlink"
+      },
+      {
+        "label": "猫眼 · 反转时空爱上你",
+        "url": "https://i.maoyan.com/asgard/movie/1417662?_v_=yes"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-loop.html",
+    "section": "screen",
+    "viewing_scope": "series_page",
+    "direct_url": null,
+    "primary_credit": "导演",
+    "recognition": [
+      {
+        "kind": "snapshot",
+        "scope": "work",
+        "text": "上线第 2 天，猫眼剧集网播实时热度第 16，热度值为 4523.38。",
+        "en": "No. 16 on Maoyan’s real-time series chart on day two, with a score of 4,523.38.",
+        "evidence_url": "https://shiweicong1234.github.io/archive-loop-4.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-loop.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-loop-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1245,
+        "height": 1660
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-loop-2.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "开机时的剧名《我在小说里当女配》",
+        "width": 1035,
+        "height": 1380
+      },
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-loop-3.webp",
+        "credit": "iQIYI",
+        "caption": "",
+        "width": 1080,
+        "height": 608,
+        "source_url": "https://www.iq.com/album/反转时空爱上你-2021-1r47o2q2pox?lang=zh_cn"
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-loop-4.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "上线第 2 天 · 猫眼剧集网播实时热度第 16",
+        "width": 986,
+        "height": 1287
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-loop-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "第 1 集和第 11 集片尾均列施维聪为编剧、导演、总制片人之一和出品人。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "Novelist Shen Xia discovers that someone has cast her in a reality show without her knowledge. To reclaim her life, she must find out who makes the rules.",
+    "production_roles": [
+      {
+        "role": "编剧",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      },
+      {
+        "role": "导演",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      },
+      {
+        "role": "总制片人",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      },
+      {
+        "role": "出品人",
+        "source": "片尾职员表",
+        "source_type": "on_screen_credit"
+      }
+    ]
+  }
+}

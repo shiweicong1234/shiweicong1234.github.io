@@ -1,0 +1,352 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "jp1",
+    "title": "万亿富豪的乖巧前妻是大佬",
+    "aliases": [
+      "亿万富豪的乖巧前妻是大佬",
+      "大富豪の大人しい元妻は大物だった"
+    ],
+    "year": 2025,
+    "category": "日本竖屏剧",
+    "roles": [],
+    "credit_note": "施维聪确认参与本项目，具体职务未单列。年份为参与项目的时间。",
+    "summary": "高桥凉介在车祸后昏迷，中村优子一直照顾他。醒来后的离婚决定，让他错过了认识妻子真实身份的机会。",
+    "viewing_note": "DramaBox 日文版共 57 集。可按集进入平台页面，完整观看可能需要客户端或会员。",
+    "episodes": 57,
+    "watch": [
+      {
+        "label": "DramaBox · 日文版第 1 集",
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "DramaBox · 57 集目录",
+        "url": "https://www.dramabox.com/ja/drama/42000011993/%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F",
+        "kind": "series"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DramaBox · 日文版剧集",
+        "url": "https://www.dramabox.com/ja/drama/42000011993/%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-jp1.html",
+    "match_status": "confirmed",
+    "edition_note": "施维聪确认的 DramaBox 日文发行版，共 57 集。",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 2,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769288_Episode-2",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 3,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769289_Episode-3",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 4,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769290_Episode-4",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 5,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769291_Episode-5",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 6,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769292_Episode-6",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 7,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769293_Episode-7",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 8,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769294_Episode-8",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 9,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769295_Episode-9",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 10,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769296_Episode-10",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 11,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769297_Episode-11",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 12,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769298_Episode-12",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 13,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769299_Episode-13",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 14,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769300_Episode-14",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 15,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769301_Episode-15",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 16,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769302_Episode-16",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 17,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769303_Episode-17",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 18,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769304_Episode-18",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 19,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769305_Episode-19",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 20,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769306_Episode-20",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 21,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769307_Episode-21",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 22,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769308_Episode-22",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 23,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769309_Episode-23",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 24,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769310_Episode-24",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 25,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769311_Episode-25",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 26,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769312_Episode-26",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 27,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769313_Episode-27",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 28,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769314_Episode-28",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 29,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769315_Episode-29",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 30,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769316_Episode-30",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 31,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769317_Episode-31",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 32,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769318_Episode-32",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 33,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769319_Episode-33",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 34,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769320_Episode-34",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 35,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769321_Episode-35",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 36,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769322_Episode-36",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 37,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769323_Episode-37",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 38,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769324_Episode-38",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 39,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769325_Episode-39",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 40,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769326_Episode-40",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 41,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769327_Episode-41",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 42,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769328_Episode-42",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 43,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769329_Episode-43",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 44,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769330_Episode-44",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 45,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769331_Episode-45",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 46,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769332_Episode-46",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 47,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769333_Episode-47",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 48,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769334_Episode-48",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 49,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769335_Episode-49",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 50,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840727_Episode-50",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 51,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840728_Episode-51",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 52,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840729_Episode-52",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 53,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840730_Episode-53",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 54,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840731_Episode-54",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 55,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840732_Episode-55",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 56,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840733_Episode-56",
+        "provider": "DramaBox · 日文版"
+      },
+      {
+        "number": 57,
+        "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700840734_Episode-57",
+        "provider": "DramaBox · 日文版"
+      }
+    ],
+    "episode_note": "日文原名《大富豪の大人しい元妻は大物だった》。以下为 DramaBox 的 57 个分集页。",
+    "episode_provider": "DramaBox · 日文版",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+    "archive_url": "https://shiweicong1234.github.io/film-jp1.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "施维聪确认参与本项目，具体职务未单列。年份为参与项目的时间。",
+    "credit_scope": "participation_only",
+    "medium": "vertical",
+    "medium_zh": "竖屏剧",
+    "collection_url": "https://shiweicong1234.github.io/vertical.html",
+    "market": "overseas",
+    "market_zh": "海外 · 日本",
+    "country": "JP",
+    "orientation": "portrait",
+    "soundtrack": [],
+    "summary_en": "After a car accident, Ryosuke Takahashi falls into a coma. Yuko Nakamura stays to care for him. By asking for a divorce when he wakes, he misses the chance to find out who his wife really is."
+  }
+}

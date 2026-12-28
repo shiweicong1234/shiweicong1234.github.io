@@ -1,0 +1,40 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "依据本人简历、作品清单与公开报道整理。年份可能指拍摄、播出或参与项目的时间。具体分工和版本见各条目。",
+  "work": {
+    "id": "short7",
+    "title": "老范系列",
+    "aliases": [
+      "老范",
+      "边演边看"
+    ],
+    "year": 2007,
+    "category": "微电影与新媒体",
+    "roles": [],
+    "credit_note": "简历合列编剧、导演、制片等工作，未逐片分配职务。",
+    "summary": "电视栏目《边演边看》中的系列短片，以老范为中心人物。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [],
+    "url": "https://shiweicong1234.github.io/film-short7.html",
+    "section": "screen",
+    "direct_url": null,
+    "summary_type": "program_note",
+    "archive_url": "https://shiweicong1234.github.io/film-short7.html",
+    "legacy_url": "https://shiweicong1234.github.io/works.html#short7",
+    "recognition": [],
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "简历合列编剧、导演、制片等工作，未逐片分配职务。",
+    "credit_scope": "participation_only",
+    "medium": "short",
+    "medium_zh": "短片与栏目",
+    "collection_url": "https://shiweicong1234.github.io/short.html",
+    "soundtrack": [],
+    "summary_en": "A series of television shorts about Lao Fan for the programme 边演边看."
+  }
+}

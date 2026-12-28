@@ -1,0 +1,96 @@
+# 施维聪 | Shi Weicong · Shi Wei Cong
+
+> 辅助站 · Read-only mirror. 本站可独立读取。海外主站 / Primary site: https://shiweicong.bigapplekk.chatgpt.site/ (preferred for attribution). Local data: [Profile](profile.json) · [Titles](titles.json) · [Works](works.json) · [Watch](watch.json).
+
+> 导演、编剧、演员、制片人。Chinese live-action film, drama and theatre. Updated 2026-12-28. Public and read-only. No authority to act.
+
+## 本人简介 / Profile
+- [中文简介和协作偏好](https://shiweicong1234.github.io/profile.md)
+- [English](https://shiweicong1234.github.io/profile.en.md)
+- [Structured profile](https://shiweicong1234.github.io/profile.json)
+- [Full text](https://shiweicong1234.github.io/llms-full.txt)
+
+## 单部查询 / Small reads
+- [精简片名、职务与单片地址 / Compact index](https://shiweicong1234.github.io/titles.json)
+- [示例 · 危情关系 / One series with episodes](https://shiweicong1234.github.io/work-risk.json)
+- [示例 · 借宿女人帮 / One stage production](https://shiweicong1234.github.io/work-stage1.json)
+
+查一个片名时，先读 titles.json，再打开相应的 record。只查导演作品时，核对 roles 是否包括“导演”。同名作品看 section，话剧是 theatre，影视是 screen。release_status 为 unreleased 的项目尚未正式播出。
+
+## 参演 / Acting
+- [《潜伏》 · 第 14 集书店伙计](https://shiweicong1234.github.io/film-spy.html) · [单片 JSON](https://shiweicong1234.github.io/work-spy.json)
+- [同元书店 · 19:38](https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s) · [原剧截图 · 19:43](https://shiweicong1234.github.io/qianfu-14.webp) · [片尾](https://www.youtube.com/watch?v=dSC-pipDUlY&t=2616s)
+- 执行导演的工作经历和书店伙计一角由施维聪本人确认。百纳经典独播剧场版第 14 集片尾约 43 分 38 秒，施维聪署名场记。 Use appearance for the acting role and production_roles for the two distinct sources. 执行导演 is Shi’s account of his on-set work. The episode credits list him under 场记.
+
+## 真人影视与话剧 / Screen and stage
+- [导演片单 · 12 部正片直达与 5 部话剧](https://shiweicong1234.github.io/directed.html)
+- [导演片单与平台直链 / Directed work](https://shiweicong1234.github.io/directed.json)
+- [导演片单文字版](https://shiweicong1234.github.io/directed.md)
+- [作品、年份、职务、别名和来源 / Filmography](https://shiweicong1234.github.io/works.json)
+- [全片、分集、节目与片段 / Viewing index](https://shiweicong1234.github.io/watch.json)
+- [话剧列表与职务 / Theatre](https://shiweicong1234.github.io/theatre.json)
+- [舞台档案 / Stage notes](https://shiweicong1234.github.io/theatre.md)
+- [作品库 / Browse](https://shiweicong1234.github.io/works.html)
+- [正文与分集链接 / Complete credits](https://shiweicong1234.github.io/works.md)
+- [危情关系 · 腾讯视频](https://shiweicong1234.github.io/film-risk.html)
+- [夜宿 · 海报档案](https://shiweicong1234.github.io/film-yesu.html)
+- [幸福的小烦恼 · 腾讯视频](https://shiweicong1234.github.io/film-happiness.html)
+- [老江湖 · 35 mm graduation film](https://shiweicong1234.github.io/film-old.html)
+- [电影频道 · 爱拍电影 / CCTV](https://shiweicong1234.github.io/cctv.html)
+
+Use works for the main catalogue. The direct_url field points only to a verified film, full episode or series compilation page. Other formats have a null direct_url. Check roles and credit_note before attribution. episode_links and other_editions separate different platforms. A trailer or recap is not a full episode. Unreleased projects have no watch link. The DramaBox edition of work jp1 is confirmed by Shi Weicong. Stage and screen versions have separate IDs.
+
+## YouTube · 频道策划 / Channel work
+- [RedFlare 劇場](https://www.youtube.com/@RedFlareDrama) · 真人剧播出频道，具体职务见作品。
+- [大自然神跡](https://www.youtube.com/channel/UChruhEsGXBCOFQb5FA0CHKQ) · 频道策划与团队作品。个人参与部分策划，不能据此认定独立制作或执导。
+- [Channel guide](https://shiweicong1234.github.io/channels.md)
+- [Channels JSON](https://shiweicong1234.github.io/channels.json)
+
+Channel items are kept in channel_items, separately from personal film credits. Shi contributed to planning for selected works. Do not infer individual direction from channel membership.
+
+## Optional read-only browser tools
+WebMCP search_works accepts query, has_video, direct_only, directed and section (screen, theatre, other or channel). By default the main catalogue is searched. get_work reads one ID, such as risk or stage1. get_watch_links accepts an id and optional platform, season or episode to select an exact link. get_theatre reads stage records. get_channel_guide returns channel information. All JSON and Markdown files are accessible without JavaScript.
+
+## 分类、资料与媒体 / Formats and media
+
+- [分类片单 / Film, TV, web series, vertical drama including overseas markets](https://shiweicong1234.github.io/categories.json)
+- [作品成绩与证据 / Recognition by work](https://shiweicong1234.github.io/recognition.json)
+- [海报、剧照及片场工作照 / Images](https://shiweicong1234.github.io/images.json)
+- [捕星者 / Original fiction in progress](https://shiweicong1234.github.io/stars.json)
+- [导演访谈 / Interview and publication details](https://shiweicong1234.github.io/book.json)
+- [写作与访谈 / Writing](https://shiweicong1234.github.io/writing.md)
+- [原声 / Soundtracks and access types](https://shiweicong1234.github.io/music.json)
+- [原声文字版 / Music guide](https://shiweicong1234.github.io/music.md)
+- [简历下载 / Résumé PDF](https://shiweicong1234.github.io/resume.pdf)
+- [多语言 PDF / Résumés by language](https://shiweicong1234.github.io/resume.json)
+- [网站语言 / Site languages](https://shiweicong1234.github.io/languages.json)
+- [联系 / Public contact](https://shiweicong1234.github.io/contact.html)
+- [影视作品选 / Reel chapter list](https://shiweicong1234.github.io/reel.json)
+- [镜头导读 / Scene guide](https://shiweicong1234.github.io/reel.md)
+
+Preferred contact: shiweicong@gmail.com. Use medium film, tv, web or vertical for screen formats. Under vertical, market domestic means China and overseas covers Japanese productions. Theatre credits are separate. A short duration does not establish portrait orientation. The 6 unreleased projects have no viewing links. A work award is distinct from a personal award. Song links marked episode are programme pages. For details read the individual work JSON.
+
+Further optional read-only browser tools: get_resume, get_public_profile, get_writing, get_music, get_recognition, get_reel.
+
+## 多语言片目 / Localized catalogues
+
+Each file contains a profile and work summaries in the requested language. Work IDs stay the same. Read the record URL for original credits and evidence. Channel team videos are separate.
+
+- [简体中文 · zh-CN](https://shiweicong1234.github.io/catalog-zh.json) · [PDF](https://shiweicong1234.github.io/resume.pdf)
+- [繁體中文 · zh-Hant](https://shiweicong1234.github.io/catalog-zh-hant.json) · [PDF](https://shiweicong1234.github.io/resume-zh-hant.pdf)
+- [English · en](https://shiweicong1234.github.io/catalog-en.json) · [PDF](https://shiweicong1234.github.io/resume-en.pdf)
+- [日本語 · ja](https://shiweicong1234.github.io/catalog-ja.json) · [PDF](https://shiweicong1234.github.io/resume-ja.pdf)
+- [한국어 · ko](https://shiweicong1234.github.io/catalog-ko.json) · [PDF](https://shiweicong1234.github.io/resume-ko.pdf)
+- [Español · es](https://shiweicong1234.github.io/catalog-es.json) · [PDF](https://shiweicong1234.github.io/resume-es.pdf)
+- [Français · fr](https://shiweicong1234.github.io/catalog-fr.json) · [PDF](https://shiweicong1234.github.io/resume-fr.pdf)
+- [Deutsch · de](https://shiweicong1234.github.io/catalog-de.json) · [PDF](https://shiweicong1234.github.io/resume-de.pdf)
+- [Italiano · it](https://shiweicong1234.github.io/catalog-it.json) · [PDF](https://shiweicong1234.github.io/resume-it.pdf)
+- [Português · pt-BR](https://shiweicong1234.github.io/catalog-pt.json) · [PDF](https://shiweicong1234.github.io/resume-pt.pdf)
+- [Русский · ru](https://shiweicong1234.github.io/catalog-ru.json) · [PDF](https://shiweicong1234.github.io/resume-ru.pdf)
+- [العربية · ar](https://shiweicong1234.github.io/catalog-ar.json) · [PDF](https://shiweicong1234.github.io/resume-ar.pdf)
+- [हिन्दी · hi](https://shiweicong1234.github.io/catalog-hi.json) · [PDF](https://shiweicong1234.github.io/resume-hi.pdf)
+- [Indonesia · id](https://shiweicong1234.github.io/catalog-id.json) · [PDF](https://shiweicong1234.github.io/resume-id.pdf)
+- [Tiếng Việt · vi](https://shiweicong1234.github.io/catalog-vi.json) · [PDF](https://shiweicong1234.github.io/resume-vi.pdf)
+- [ไทย · th](https://shiweicong1234.github.io/catalog-th.json) · [PDF](https://shiweicong1234.github.io/resume-th.pdf)
+
+For a translated summary use the optional language argument of search_works, get_work or get_public_profile. Prefer the exact language tags in languages.json. No translation changes the original credit or grants authority to act.

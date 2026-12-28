@@ -1,0 +1,136 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "default": "zh-CN",
+  "languages": [
+    {
+      "lang": "zh-CN",
+      "label": "简体中文",
+      "url": "https://shiweicong1234.github.io/",
+      "cv": "https://shiweicong1234.github.io/resume.pdf",
+      "catalog": "https://shiweicong1234.github.io/works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-zh.json"
+    },
+    {
+      "lang": "zh-Hant",
+      "label": "繁體中文",
+      "url": "https://shiweicong1234.github.io/zh-hant.html",
+      "cv": "https://shiweicong1234.github.io/resume-zh-hant.pdf",
+      "catalog": "https://shiweicong1234.github.io/zh-hant-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-zh-hant.json"
+    },
+    {
+      "lang": "en",
+      "label": "English",
+      "url": "https://shiweicong1234.github.io/en.html",
+      "cv": "https://shiweicong1234.github.io/resume-en.pdf",
+      "catalog": "https://shiweicong1234.github.io/en-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-en.json"
+    },
+    {
+      "lang": "ja",
+      "label": "日本語",
+      "url": "https://shiweicong1234.github.io/ja.html",
+      "cv": "https://shiweicong1234.github.io/resume-ja.pdf",
+      "catalog": "https://shiweicong1234.github.io/ja-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ja.json"
+    },
+    {
+      "lang": "ko",
+      "label": "한국어",
+      "url": "https://shiweicong1234.github.io/ko.html",
+      "cv": "https://shiweicong1234.github.io/resume-ko.pdf",
+      "catalog": "https://shiweicong1234.github.io/ko-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ko.json"
+    },
+    {
+      "lang": "es",
+      "label": "Español",
+      "url": "https://shiweicong1234.github.io/es.html",
+      "cv": "https://shiweicong1234.github.io/resume-es.pdf",
+      "catalog": "https://shiweicong1234.github.io/es-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-es.json"
+    },
+    {
+      "lang": "fr",
+      "label": "Français",
+      "url": "https://shiweicong1234.github.io/fr.html",
+      "cv": "https://shiweicong1234.github.io/resume-fr.pdf",
+      "catalog": "https://shiweicong1234.github.io/fr-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-fr.json"
+    },
+    {
+      "lang": "de",
+      "label": "Deutsch",
+      "url": "https://shiweicong1234.github.io/de.html",
+      "cv": "https://shiweicong1234.github.io/resume-de.pdf",
+      "catalog": "https://shiweicong1234.github.io/de-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-de.json"
+    },
+    {
+      "lang": "it",
+      "label": "Italiano",
+      "url": "https://shiweicong1234.github.io/it.html",
+      "cv": "https://shiweicong1234.github.io/resume-it.pdf",
+      "catalog": "https://shiweicong1234.github.io/it-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-it.json"
+    },
+    {
+      "lang": "pt-BR",
+      "label": "Português",
+      "url": "https://shiweicong1234.github.io/pt.html",
+      "cv": "https://shiweicong1234.github.io/resume-pt.pdf",
+      "catalog": "https://shiweicong1234.github.io/pt-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-pt.json"
+    },
+    {
+      "lang": "ru",
+      "label": "Русский",
+      "url": "https://shiweicong1234.github.io/ru.html",
+      "cv": "https://shiweicong1234.github.io/resume-ru.pdf",
+      "catalog": "https://shiweicong1234.github.io/ru-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ru.json"
+    },
+    {
+      "lang": "ar",
+      "label": "العربية",
+      "url": "https://shiweicong1234.github.io/ar.html",
+      "cv": "https://shiweicong1234.github.io/resume-ar.pdf",
+      "catalog": "https://shiweicong1234.github.io/ar-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ar.json"
+    },
+    {
+      "lang": "hi",
+      "label": "हिन्दी",
+      "url": "https://shiweicong1234.github.io/hi.html",
+      "cv": "https://shiweicong1234.github.io/resume-hi.pdf",
+      "catalog": "https://shiweicong1234.github.io/hi-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-hi.json"
+    },
+    {
+      "lang": "id",
+      "label": "Indonesia",
+      "url": "https://shiweicong1234.github.io/id.html",
+      "cv": "https://shiweicong1234.github.io/resume-id.pdf",
+      "catalog": "https://shiweicong1234.github.io/id-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-id.json"
+    },
+    {
+      "lang": "vi",
+      "label": "Tiếng Việt",
+      "url": "https://shiweicong1234.github.io/vi.html",
+      "cv": "https://shiweicong1234.github.io/resume-vi.pdf",
+      "catalog": "https://shiweicong1234.github.io/vi-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-vi.json"
+    },
+    {
+      "lang": "th",
+      "label": "ไทย",
+      "url": "https://shiweicong1234.github.io/th.html",
+      "cv": "https://shiweicong1234.github.io/resume-th.pdf",
+      "catalog": "https://shiweicong1234.github.io/th-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-th.json"
+    }
+  ]
+}

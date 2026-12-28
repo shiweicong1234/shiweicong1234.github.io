@@ -1,0 +1,102 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "alien",
+    "title": "抓住那个外星人",
+    "aliases": [
+      "Catch That Alien"
+    ],
+    "year": 2026,
+    "category": "竖屏短剧",
+    "roles": [
+      "导演"
+    ],
+    "credit_note": "搜短剧 2026 年 12 月 25 日的页面列明导演。本人简历记为 2025 年项目，红果页面标注 2026 年 1 月 3 日上线。",
+    "summary": "为了拿回拖欠的工资，小唐打算借助一个外星女孩。可当一次测试变成真实的追捕，他得在完成任务和送她回家之间做决定。",
+    "viewing_note": "从讨薪这个日常难题进入科幻故事，看小唐怎样从利用对方变成需要保护对方的人。",
+    "episodes": 30,
+    "watch": [
+      {
+        "label": "红果短剧 · 第 1 集",
+        "url": "https://hongguoduanju.com/player/7589952743406570558",
+        "kind": "episode",
+        "number": 1
+      },
+      {
+        "label": "红果短剧 · 选集",
+        "url": "https://hongguoduanju.com/detail?series_id=7589952743406570558",
+        "kind": "series"
+      }
+    ],
+    "sources": [
+      {
+        "label": "搜短剧 · 导演资料（访问可能不稳定）",
+        "url": "https://www.soduanju.com/duanju/zhuazhunagewaixingren.html"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-alien.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://hongguoduanju.com/player/7589952743406570558",
+        "provider": "红果短剧"
+      },
+      {
+        "number": 2,
+        "url": "https://hongguoduanju.com/player/7589952743406570558/v1_iZvWdGkdT2enBoCW823yFdBdVf8",
+        "provider": "红果短剧"
+      },
+      {
+        "number": 3,
+        "url": "https://hongguoduanju.com/player/7589952743406570558/v1_6hsFJVuMKxBRP-i3n6BthKq1wjg",
+        "provider": "红果短剧"
+      },
+      {
+        "number": 4,
+        "url": "https://hongguoduanju.com/player/7589952743406570558/v1_RmOQT5RM_TzaiibtP9ijMS3f21Y",
+        "provider": "红果短剧"
+      },
+      {
+        "number": 5,
+        "url": "https://hongguoduanju.com/player/7589952743406570558/v1_7zdldhxNwuq0ZPx021xXLM2Plfo",
+        "provider": "红果短剧"
+      }
+    ],
+    "episode_note": "已核实网页版第 1 至 5 集的独立地址。更多集数可前往平台选集，可能需要客户端。",
+    "episode_provider": "红果短剧",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://hongguoduanju.com/player/7589952743406570558",
+    "primary_credit": "导演",
+    "archive_url": "https://shiweicong1234.github.io/film-alien.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-alien-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 920,
+        "height": 1380
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-alien-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "搜短剧 2026 年 12 月 25 日的页面列明导演。本人简历记为 2025 年项目，红果页面标注 2026 年 1 月 3 日上线。",
+    "credit_scope": "work",
+    "medium": "vertical",
+    "medium_zh": "竖屏剧",
+    "collection_url": "https://shiweicong1234.github.io/vertical.html",
+    "market": "domestic",
+    "market_zh": "国内",
+    "country": "CN",
+    "orientation": "portrait",
+    "soundtrack": [],
+    "summary_en": "Xiao Tang hopes an alien girl can help him recover his unpaid wages. When a test turns into a manhunt, he has to choose between the mission and helping her get home.",
+    "market_note": "中国竖屏剧，由施维聪本人确认。"
+  }
+}

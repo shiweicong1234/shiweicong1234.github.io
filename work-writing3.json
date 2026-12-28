@@ -1,0 +1,44 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "依据本人简历、作品清单与公开报道整理。年份可能指拍摄、播出或参与项目的时间。具体分工和版本见各条目。",
+  "work": {
+    "id": "writing3",
+    "title": "魔术师传奇",
+    "aliases": [],
+    "year": null,
+    "category": "项目记录",
+    "roles": [
+      "编剧"
+    ],
+    "credit_note": "剧本工作见公开人物资料。仅按项目名收录，不推定与同名播出作品有关。",
+    "summary": "根据小说《魔术师传奇之百年迷局》改编的剧本项目。",
+    "viewing_note": "",
+    "episodes": null,
+    "watch": [],
+    "sources": [
+      {
+        "label": "百度百科 · 施维聪",
+        "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-writing3.html",
+    "section": "screen",
+    "direct_url": null,
+    "summary_type": "project_note",
+    "archive_url": "https://shiweicong1234.github.io/film-writing3.html",
+    "legacy_url": "https://shiweicong1234.github.io/works.html#writing3",
+    "recognition": [],
+    "artwork": [],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "剧本工作见公开人物资料。仅按项目名收录，不推定与同名播出作品有关。",
+    "credit_scope": "work",
+    "medium": "writing",
+    "medium_zh": "剧本",
+    "collection_url": "https://shiweicong1234.github.io/works.html#writing",
+    "soundtrack": [],
+    "summary_en": "A screenplay based on the novel 魔术师传奇之百年迷局."
+  }
+}

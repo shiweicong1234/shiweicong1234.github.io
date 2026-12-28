@@ -1,0 +1,142 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "short4",
+    "title": "大牛打鼾",
+    "aliases": [],
+    "year": 2010,
+    "category": "微电影与新媒体",
+    "roles": [],
+    "credit_note": "简历合列编剧、导演、制片等工作，未逐片分配职务。 年份按央视网节目日期。",
+    "summary": "大牛一睡着，整间宿舍就醒了。室友们想出的办法越来越多，鼾声还一路跟着大牛进了旅馆、单位和相亲现场。",
+    "viewing_note": "在《爱电影》2010 年第 5 期看完整节目，或按情节选择央视网的独立片段。",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "央视网 · 整期节目",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354284337943877.shtml",
+        "kind": "program"
+      }
+    ],
+    "sources": [
+      {
+        "label": "百度百科 · 施维聪",
+        "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+      },
+      {
+        "label": "央视网 · 大牛打鼾",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354284337943877.shtml"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-short4.html",
+    "programs": [
+      {
+        "date": "2010-01-06",
+        "series": "爱拍电影",
+        "title": "大牛打鼾",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354284337943877.shtml",
+        "scope": "整期节目"
+      }
+    ],
+    "clip_links": [
+      {
+        "label": "旅馆惊魂夜",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354295459849422.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "老四的耳机",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354298058424155.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "耳机背后的故事",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354293922491919.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "李子磨牙",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354363391219202.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "解决办法",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354345860326854.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "去看医生",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354294188445962.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "感动医生",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354284716937185.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "工作上打呼噜的困窘",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354349536326769.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "相亲谈呼噜",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354353780735232.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "相亲相对亲",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354293861555270.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "真正的感情不在乎呼噜",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354293925392952.shtml",
+        "kind": "clip"
+      },
+      {
+        "label": "打呼噜，大家的成功",
+        "url": "https://tv.cctv.com/2010/01/06/VIDE1354362101503263.shtml",
+        "kind": "clip"
+      }
+    ],
+    "section": "screen",
+    "viewing_scope": "program",
+    "direct_url": null,
+    "archive_url": "https://shiweicong1234.github.io/film-short4.html",
+    "recognition": [
+      {
+        "kind": "broadcast",
+        "scope": "work",
+        "text": "2010-01-06，央视网收录《爱拍电影》之《大牛打鼾》。",
+        "en": "2010-01-06 · CCTV programme archive · 大牛打鼾",
+        "source": "央视网 · 大牛打鼾",
+        "source_url": "https://tv.cctv.com/2010/01/06/VIDE1354284337943877.shtml"
+      }
+    ],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-short4-1.webp",
+        "credit": "央视网 · 节目画面",
+        "caption": "",
+        "width": 160,
+        "height": 120,
+        "source_url": "https://tv.cctv.com/2010/01/06/VIDE1354284337943877.shtml"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": false,
+    "credit_basis": "简历合列编剧、导演、制片等工作，未逐片分配职务。 年份按央视网节目日期。",
+    "credit_scope": "participation_only",
+    "medium": "short",
+    "medium_zh": "短片与栏目",
+    "collection_url": "https://shiweicong1234.github.io/short.html",
+    "soundtrack": [],
+    "summary_en": "The moment Daniu falls asleep, everyone in his dorm wakes up. His snoring follows him to hotels, the office and even a blind date."
+  }
+}

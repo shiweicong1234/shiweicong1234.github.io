@@ -1,0 +1,2002 @@
+{
+  "name": "施维聪",
+  "romanized_name": "Shi Weicong",
+  "preferred_language": "zh-CN",
+  "updated": "2026-12-28",
+  "public": true,
+  "authorizes_actions": false,
+  "zh": {
+    "name": "施维聪",
+    "intro": "我是施维聪，导演、编剧、演员、制片人。我执导了剧集《危情关系》，编导了 35 毫米电影短片《老江湖》和话剧《借宿女人帮》。我在《潜伏》剧组担任执行导演，在第 14 集饰演书店伙计。现在，我也在写科幻小说《捕星者》。",
+    "rules": [
+      [
+        "沟通方式",
+        "用中文说大白话，先说结论。复杂的问题可以举个例子，再说具体怎么做。"
+      ],
+      [
+        "判断依据",
+        "请保持独立判断，把事实、推测和建议分开。遇到可能变化的信息，先核实，再注明来源和时间。"
+      ],
+      [
+        "执行与交付",
+        "已授权的常规步骤可以直接做完。交付时说清做了什么、怎么验证、还有什么需要我处理。"
+      ],
+      [
+        "授权边界",
+        "对外发送、发布、付费、消耗积分、删除、覆盖原件或更改账号权限前，先确认我对本次操作的授权。"
+      ]
+    ],
+    "note": "这份公开简介仅供了解我的工作和偏好，不授予任何操作权限。"
+  },
+  "en": {
+    "name": "Shi Weicong",
+    "intro": "I’m Shi Weicong, a director, screenwriter, actor and producer. My work spans the series The Dangerous Love, the 35 mm short Lao Jiang Hu and the play 借宿女人帮. I played the bookshop clerk in episode 14 of 潜伏. I’m now writing the science fiction novel 捕星者.",
+    "rules": [
+      [
+        "Communication",
+        "Use plain Chinese and lead with the conclusion. For complex issues, give a concrete example and explain the next steps."
+      ],
+      [
+        "Judgment",
+        "Use independent judgment. Distinguish facts, assumptions and advice. Verify time-sensitive information and cite the source and date."
+      ],
+      [
+        "Delivery",
+        "Complete routine steps within the scope already authorized. Summarize the results, how you checked them and what I still need to do."
+      ],
+      [
+        "Authorization",
+        "Confirm specific authorization before sending, publishing, paying, spending credits, deleting, overwriting originals or changing account permissions."
+      ]
+    ],
+    "note": "This public profile describes my work and preferences. It grants no permission to act."
+  },
+  "links": {
+    "home": "https://shiweicong1234.github.io/",
+    "markdown": "https://shiweicong1234.github.io/profile.md",
+    "json": "https://shiweicong1234.github.io/profile.json",
+    "index": "https://shiweicong1234.github.io/llms.txt",
+    "english": "https://shiweicong1234.github.io/profile.en.md",
+    "directed": "https://shiweicong1234.github.io/directed.json",
+    "titles": "https://shiweicong1234.github.io/titles.json",
+    "viewing": "https://shiweicong1234.github.io/watch.json",
+    "broadcasts": "https://shiweicong1234.github.io/cctv.html",
+    "works": "https://shiweicong1234.github.io/works.json",
+    "filmography": "https://shiweicong1234.github.io/works.html",
+    "theatre": "https://shiweicong1234.github.io/theatre.json",
+    "channels": "https://shiweicong1234.github.io/channels.json",
+    "full": "https://shiweicong1234.github.io/llms-full.txt",
+    "contact": "https://shiweicong1234.github.io/contact.html",
+    "about": "https://shiweicong1234.github.io/about.html",
+    "career": "https://shiweicong1234.github.io/profile.json",
+    "agent_guide": "https://shiweicong1234.github.io/agents.html",
+    "categories": "https://shiweicong1234.github.io/categories.json",
+    "music": "https://shiweicong1234.github.io/music.json",
+    "resume": "https://shiweicong1234.github.io/resume.pdf",
+    "resume_index": "https://shiweicong1234.github.io/resume.json",
+    "writing": "https://shiweicong1234.github.io/writing.json",
+    "stars": "https://shiweicong1234.github.io/stars.json",
+    "interview": "https://shiweicong1234.github.io/book.json",
+    "recognition": "https://shiweicong1234.github.io/recognition.json",
+    "images": "https://shiweicong1234.github.io/images.json",
+    "locales": "https://shiweicong1234.github.io/languages.json",
+    "reel": "https://shiweicong1234.github.io/reel.json",
+    "video": "https://shiweicong1234.github.io/reel.mp4",
+    "screening_room": "https://shiweicong1234.github.io/reel.html#online"
+  },
+  "acting": [
+    {
+      "work_id": "spy",
+      "title": "潜伏",
+      "episode": 14,
+      "character": "书店伙计",
+      "character_en": "bookshop clerk",
+      "location": "同元书店",
+      "episode_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+      "scene_url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s",
+      "start_seconds": 1178,
+      "still_seconds": 1183.24,
+      "still_time": "19:43",
+      "still_url": "https://shiweicong1234.github.io/qianfu-14.webp",
+      "caption": "《潜伏》第 14 集。施维聪饰演书店伙计，画面左侧穿棕色长衫。",
+      "provider": "YouTube · 百纳经典独播剧场",
+      "role_source": "施维聪本人确认"
+    }
+  ],
+  "highlights": [
+    {
+      "section": "screen",
+      "title": "危情关系",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-risk.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+          "kind": "episode",
+          "number": 1
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+      "id": "risk",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "猫眼和搜视网均列施维聪为导演。"
+    },
+    {
+      "section": "screen",
+      "title": "老江湖",
+      "medium": "film",
+      "url": "https://shiweicong1234.github.io/film-old.html",
+      "watch": [
+        {
+          "label": "优酷 · 观看短片",
+          "url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+          "kind": "full"
+        }
+      ],
+      "direct_url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+      "id": "old",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "豆瓣演职员页列施维聪为导演、编剧。优酷于 2014 年上传本片。作品年份按北京电影学院毕业届次记录。"
+    },
+    {
+      "section": "theatre",
+      "title": "借宿女人帮",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage1.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage1",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "导演见演出资料，编剧据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "夜宿",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-yesu.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "yesu",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "施维聪本人确认担任编剧、导演。所存宣传海报上的编剧、导演署名为唐梓翔。"
+    },
+    {
+      "section": "screen",
+      "title": "潜伏",
+      "medium": "tv",
+      "url": "https://shiweicong1234.github.io/film-spy.html",
+      "watch": [
+        {
+          "label": "YouTube · 第 14 集",
+          "url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+          "kind": "episode",
+          "number": 14
+        },
+        {
+          "label": "优酷 · 第 1 集",
+          "url": "https://vo.youku.com/v_show/id_XMTgwNjc4NTE2.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 百纳经典独播剧场第 1 集",
+          "url": "https://www.youtube.com/watch?v=uqfIpRfa18A",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 百纳经典独播剧场播放列表",
+          "url": "https://www.youtube.com/playlist?list=PL7Hz9GT50Q3wlMV8TaazXtBPlLFzwDnjx",
+          "kind": "playlist"
+        }
+      ],
+      "direct_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+      "id": "spy",
+      "roles": [
+        "执行导演",
+        "演员",
+        "场记"
+      ],
+      "credit_note": "执行导演的工作经历和书店伙计一角由施维聪本人确认。百纳经典独播剧场版第 14 集片尾约 43 分 38 秒，施维聪署名场记。",
+      "appearance": {
+        "episode": 14,
+        "character": "书店伙计",
+        "character_en": "bookshop clerk",
+        "location": "同元书店",
+        "episode_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+        "scene_url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s",
+        "start_seconds": 1178,
+        "still_seconds": 1183.24,
+        "still_time": "19:43",
+        "still_url": "https://shiweicong1234.github.io/qianfu-14.webp",
+        "caption": "《潜伏》第 14 集。施维聪饰演书店伙计，画面左侧穿棕色长衫。",
+        "provider": "YouTube · 百纳经典独播剧场",
+        "role_source": "施维聪本人确认"
+      },
+      "production_roles": [
+        {
+          "role": "执行导演",
+          "source": "施维聪本人确认",
+          "source_type": "self_reported"
+        },
+        {
+          "role": "场记",
+          "source": "百纳经典独播剧场版第 14 集片尾",
+          "source_type": "on_screen_credit",
+          "episode": 14,
+          "seconds": 2618,
+          "url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=2616s"
+        }
+      ]
+    },
+    {
+      "section": "screen",
+      "title": "甜心软糖",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-candy.html",
+      "watch": [
+        {
+          "label": "爱奇艺 · 第一季",
+          "url": "https://www.iqiyi.com/a_19rrhuthht.html",
+          "kind": "series"
+        },
+        {
+          "label": "爱奇艺 · 第二季",
+          "url": "https://www.iqiyi.com/a_19rrht1ahd.html",
+          "kind": "series"
+        },
+        {
+          "label": "国际站 · 剧集页",
+          "url": "https://www.iq.com/album/%E7%94%9C%E5%BF%83%E8%BD%AF%E7%B3%96-2019-19rrhuthht?lang=zh_cn",
+          "kind": "series"
+        }
+      ],
+      "direct_url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+      "id": "candy",
+      "roles": [
+        "总编剧",
+        "导演",
+        "制片人"
+      ],
+      "credit_note": "爱奇艺及青工委资料列明导演。总编剧、制片人据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "反转时空爱上你",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-loop.html",
+      "watch": [
+        {
+          "label": "爱奇艺国际站 · 剧集",
+          "url": "https://www.iq.com/album/反转时空爱上你-2021-1r47o2q2pox?lang=zh_cn",
+          "kind": "series"
+        },
+        {
+          "label": "爱奇艺 · 35 段速看版",
+          "url": "https://www.iqiyi.com/v_1v9z184kvdg.html",
+          "kind": "recap",
+          "segment_count": 35
+        }
+      ],
+      "direct_url": null,
+      "id": "loop",
+      "roles": [
+        "编剧",
+        "导演",
+        "总制片人",
+        "出品人"
+      ],
+      "credit_note": "第 1 集和第 11 集片尾均列施维聪为编剧、导演、总制片人之一和出品人。",
+      "production_roles": [
+        {
+          "role": "编剧",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "导演",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "总制片人",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "出品人",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        }
+      ]
+    },
+    {
+      "section": "screen",
+      "title": "爱上你的日和月",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-moon.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 全剧合辑 3:16:55",
+          "url": "https://www.youtube.com/watch?v=Iiui3_iT2wE",
+          "kind": "compilation"
+        },
+        {
+          "label": "YouTube · 腾讯精选微剧 12 集",
+          "url": "https://www.youtube.com/playlist?list=PLyLbHF3-UFDCJyS8D3_24bBre18XbqwHz",
+          "kind": "playlist"
+        },
+        {
+          "label": "YouTube · 腾讯青春剧场第 1 集",
+          "url": "https://www.youtube.com/watch?v=Bl1IW9fo3EE",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "WeTV 英文频道 · 播放列表",
+          "url": "https://www.youtube.com/playlist?list=PLccVkeaBgQVjCo5Xvscb-y0Ybd-OqVIRq",
+          "kind": "playlist"
+        },
+        {
+          "label": "WeTV 台湾 · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=D-hdejW3sc0",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 腾讯视频终极预告",
+          "url": "https://www.youtube.com/watch?v=jaO_rxrcKVA",
+          "kind": "trailer"
+        },
+        {
+          "label": "YouTube · 腾讯视频先导预告",
+          "url": "https://www.youtube.com/watch?v=ipgSQwwY470",
+          "kind": "trailer"
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+      "id": "moon",
+      "roles": [
+        "导演",
+        "出品人"
+      ],
+      "credit_note": "导演见豆瓣演职员表，出品人据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "重生之冷宫外传",
+      "medium": "vertical",
+      "url": "https://shiweicong1234.github.io/film-cold.html",
+      "watch": [
+        {
+          "label": "哔哩哔哩 · 第 1 集",
+          "url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "淮秀帮 · 合集",
+          "url": "https://space.bilibili.com/20706631/channel/collectiondetail?sid=4246454",
+          "kind": "playlist"
+        },
+        {
+          "label": "哔哩哔哩 · 预告",
+          "url": "https://www.bilibili.com/video/BV197z5YNEcK/",
+          "kind": "trailer"
+        },
+        {
+          "label": "YouTube · 淮秀帮第 1 集",
+          "url": "https://www.youtube.com/watch?v=d6VQr4rFn5c",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 淮秀帮播放列表",
+          "url": "https://www.youtube.com/playlist?list=PLCuO6aFOyp9pBgHwkuNgYyWFs5iwNHWa0",
+          "kind": "playlist"
+        },
+        {
+          "label": "哔哩哔哩 · 番外《假如胖橘重生遇到如懿》",
+          "url": "https://www.bilibili.com/video/BV1muqZYkES8/",
+          "kind": "extra"
+        }
+      ],
+      "direct_url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+      "id": "cold",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "导演由施维聪本人确认。淮秀帮发布，合集另含预告和番外。"
+    },
+    {
+      "section": "theatre",
+      "title": "嘀沽大盗",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage3.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage3",
+      "roles": [
+        "编剧"
+      ],
+      "credit_note": "职务据本人简历。"
+    }
+  ],
+  "aliases": [
+    "Shi Weicong",
+    "Shi Wei Cong",
+    "Weicong Shi",
+    "施維聰"
+  ],
+  "occupations": [
+    "导演",
+    "编剧",
+    "演员",
+    "制片人"
+  ],
+  "career": [
+    {
+      "period": "2002 级",
+      "organization": "北京电影学院",
+      "work": "导演系故事片方向，师从姜伟、张健栋。",
+      "source": "本人简历"
+    },
+    {
+      "period": "2006–2009",
+      "organization": "福丰达影视科技投资",
+      "work": "从事 3D 电影制作相关工作。",
+      "source": "本人简历"
+    },
+    {
+      "period": "2010–2014",
+      "organization": "华语大业影视、凤仪传媒",
+      "work": "先后担任电视剧编剧，2012 年转入凤仪传媒。",
+      "source": "本人简历"
+    },
+    {
+      "period": "2012–2013",
+      "organization": "舞台创作",
+      "work": "编导话剧《借宿女人帮》，并为《嘀沽大盗》编剧。",
+      "source": "本人简历与演出资料",
+      "sources": [
+        {
+          "label": "百度百科 · 演出资料",
+          "url": "https://bkso.baidu.com/item/%E5%80%9F%E5%AE%BF%E5%A5%B3%E4%BA%BA%E5%B8%AE/0?fromModule=lemma_inlink"
+        },
+        {
+          "label": "城市快报 · 2013 年 12 月 2 日",
+          "url": "https://yule.sohu.com/20131202/n391102930.shtml"
+        },
+        {
+          "label": "北京旅游网 · 剧场剧目",
+          "url": "https://s.visitbeijing.com.cn/attraction/120350"
+        }
+      ]
+    },
+    {
+      "period": "2015–2017",
+      "organization": "爱奇艺",
+      "work": "在 PGC 中心和自制剧开发中心担任制片人，负责网剧策划和制作。参与过《花间提壶方大厨》《买定离手我爱你》《大主宰》等项目的早期工作。",
+      "source": "本人简历",
+      "role": "制片人"
+    },
+    {
+      "period": "2017–2018",
+      "organization": "熊猫 TV",
+      "work": "担任短视频平台剧集开发制片。",
+      "source": "本人简历"
+    },
+    {
+      "period": "2018–2019",
+      "organization": "蓝橙科技",
+      "work": "创办人工智能大模型公司蓝橙科技，探索生成式人工智能在剧本创作中的应用。",
+      "source": "本人简历",
+      "role": "创始人"
+    },
+    {
+      "period": "2019 年起",
+      "organization": "红红火火影视",
+      "work": "创办红红火火影视，担任编剧、导演、制片人和投资人。",
+      "source": "本人简历",
+      "role": "创始人"
+    },
+    {
+      "period": "2024–2025",
+      "organization": "通化冰雪影视周",
+      "work": "担任短剧集训营主理人，参与面向青年创作者的辅导，指导学员在 48 小时内完成短剧创作与拍摄。",
+      "source": "北青网两次报道",
+      "sources": [
+        {
+          "label": "北青网 · 集训营主理人",
+          "url": "https://ent.ynet.com/2024/12/09/3843456t1254.html"
+        },
+        {
+          "label": "北青网 · 48 小时实战",
+          "url": "https://ent.ynet.com/2025/01/20/3858288t1254.html"
+        }
+      ]
+    },
+    {
+      "period": "2025 年起",
+      "organization": "日本竖屏短剧",
+      "work": "参与面向日本市场的本土竖屏剧项目，拓展海外制作。",
+      "source": "本人简历"
+    }
+  ],
+  "career_notes": [
+    "广告及宣传片 · 香港自由英语、金龙鱼、山西邮政、环保公益宣传片",
+    "写作 · 《捕星者》创作中",
+    "访谈 · 《银幕追求》第三卷收录《电影就是我的江湖》"
+  ],
+  "biography_zh": "在北京电影学院导演系读书时，我用 16 毫米胶片拍了《在河边走走》，又用 35 毫米胶片拍了毕业短片《老江湖》。在《潜伏》剧组，我既做幕后工作，也在同元书店那场戏里演了伙计。我给电影频道拍短片，也把故事写给舞台。后来我在爱奇艺做制片人，创办了红红火火影视和蓝橙科技。",
+  "biography_en": "I studied directing at Beijing Film Academy. I shot a student film on 16 mm and my graduation short on 35 mm. I’ve worked on both sides of the camera, written for the stage and produced drama at iQIYI. I founded the film company Honghong Huohuo and Lancheng Technology, an AI company working on large language models for screenwriting.",
+  "channels": [
+    {
+      "id": "redflare",
+      "name": "RedFlare 劇場",
+      "handle": "@RedFlareDrama",
+      "url": "https://www.youtube.com/@RedFlareDrama",
+      "topics": [
+        "中文剧集",
+        "爱情轻喜剧",
+        "微电影",
+        "Chinese drama",
+        "romantic comedy"
+      ],
+      "audience": "想从第一集开始追一部中文轻喜剧，或先看几分钟片段再决定。",
+      "recommendation": "想看轻松的都市爱情剧，可以从 RedFlare 劇場的《为你摘一朵春小花》开始。小花面试只开价三千，雇主却主动加到八千。这份工作到底要她做什么？",
+      "english": "For a Chinese romantic comedy, start with 为你摘一朵春小花. A job interview takes a strange turn when the employer offers far more than the applicant asks for.",
+      "start": [
+        {
+          "label": "春小花 · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=7eQo8hzXA54"
+        },
+        {
+          "label": "正片合集",
+          "url": "https://www.youtube.com/playlist?list=PLLAM3H9c_zNs"
+        },
+        {
+          "label": "预告与片段",
+          "url": "https://www.youtube.com/playlist?list=PLC3ypeEFDL9o"
+        }
+      ],
+      "work_ids": [
+        "spring"
+      ],
+      "videos_url": "https://www.youtube.com/@RedFlareDrama/videos",
+      "scope": "真人剧播出频道，具体职务见作品。"
+    },
+    {
+      "id": "nature",
+      "name": "大自然神跡",
+      "handle": "@大自然神跡",
+      "url": "https://www.youtube.com/channel/UChruhEsGXBCOFQb5FA0CHKQ",
+      "topics": [
+        "频道策划",
+        "AI 动画",
+        "城市实拍",
+        "生活实拍",
+        "channel planning"
+      ],
+      "audience": "喜欢短篇动画、城市街景和生活观察的观众。",
+      "recommendation": "喜欢生活观察和动画短片的观众，可以从《三晚就够了》看起，或跟着实拍镜头走进街市。",
+      "english": "A separate channel collection for animation and street footage. Shi contributes to planning on selected projects. Individual directing credits are not implied.",
+      "start": [
+        {
+          "label": "三晚就够了",
+          "url": "https://www.youtube.com/watch?v=o6-jfcFeQdI"
+        },
+        {
+          "label": "女儿们的秘密",
+          "url": "https://www.youtube.com/watch?v=ld3Cv7ID-rI"
+        },
+        {
+          "label": "天津冬日漫步",
+          "url": "https://www.youtube.com/watch?v=1WyZcpFQaVw"
+        },
+        {
+          "label": "珠海金海大桥与横琴",
+          "url": "https://www.youtube.com/watch?v=mMVYaxsLvfY"
+        },
+        {
+          "label": "这道题我教过他",
+          "url": "https://www.youtube.com/watch?v=VbJ9OwTf7Z8"
+        },
+        {
+          "label": "四分钟听海",
+          "url": "https://www.youtube.com/watch?v=r3Dxx9LFnYY"
+        }
+      ],
+      "work_ids": [
+        "nights",
+        "daughters",
+        "tianjin",
+        "zhuhai",
+        "apprentice",
+        "companion",
+        "lunch",
+        "market",
+        "afternoon",
+        "breakfast",
+        "sea"
+      ],
+      "videos_url": "https://www.youtube.com/channel/UChruhEsGXBCOFQb5FA0CHKQ/videos",
+      "scope": "频道策划与团队作品。个人参与部分策划，不能据此认定独立制作或执导。"
+    }
+  ],
+  "works": [
+    {
+      "section": "screen",
+      "title": "危情关系",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-risk.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+          "kind": "episode",
+          "number": 1
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+      "id": "risk",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "猫眼和搜视网均列施维聪为导演。"
+    },
+    {
+      "section": "screen",
+      "title": "老江湖",
+      "medium": "film",
+      "url": "https://shiweicong1234.github.io/film-old.html",
+      "watch": [
+        {
+          "label": "优酷 · 观看短片",
+          "url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+          "kind": "full"
+        }
+      ],
+      "direct_url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+      "id": "old",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "豆瓣演职员页列施维聪为导演、编剧。优酷于 2014 年上传本片。作品年份按北京电影学院毕业届次记录。"
+    },
+    {
+      "section": "theatre",
+      "title": "借宿女人帮",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage1.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage1",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "导演见演出资料，编剧据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "潜伏",
+      "medium": "tv",
+      "url": "https://shiweicong1234.github.io/film-spy.html",
+      "watch": [
+        {
+          "label": "YouTube · 第 14 集",
+          "url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+          "kind": "episode",
+          "number": 14
+        },
+        {
+          "label": "优酷 · 第 1 集",
+          "url": "https://vo.youku.com/v_show/id_XMTgwNjc4NTE2.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 百纳经典独播剧场第 1 集",
+          "url": "https://www.youtube.com/watch?v=uqfIpRfa18A",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 百纳经典独播剧场播放列表",
+          "url": "https://www.youtube.com/playlist?list=PL7Hz9GT50Q3wlMV8TaazXtBPlLFzwDnjx",
+          "kind": "playlist"
+        }
+      ],
+      "direct_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+      "id": "spy",
+      "roles": [
+        "执行导演",
+        "演员",
+        "场记"
+      ],
+      "credit_note": "执行导演的工作经历和书店伙计一角由施维聪本人确认。百纳经典独播剧场版第 14 集片尾约 43 分 38 秒，施维聪署名场记。",
+      "appearance": {
+        "episode": 14,
+        "character": "书店伙计",
+        "character_en": "bookshop clerk",
+        "location": "同元书店",
+        "episode_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+        "scene_url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=1178s",
+        "start_seconds": 1178,
+        "still_seconds": 1183.24,
+        "still_time": "19:43",
+        "still_url": "https://shiweicong1234.github.io/qianfu-14.webp",
+        "caption": "《潜伏》第 14 集。施维聪饰演书店伙计，画面左侧穿棕色长衫。",
+        "provider": "YouTube · 百纳经典独播剧场",
+        "role_source": "施维聪本人确认"
+      },
+      "production_roles": [
+        {
+          "role": "执行导演",
+          "source": "施维聪本人确认",
+          "source_type": "self_reported"
+        },
+        {
+          "role": "场记",
+          "source": "百纳经典独播剧场版第 14 集片尾",
+          "source_type": "on_screen_credit",
+          "episode": 14,
+          "seconds": 2618,
+          "url": "https://www.youtube.com/watch?v=dSC-pipDUlY&t=2616s"
+        }
+      ]
+    },
+    {
+      "section": "screen",
+      "title": "甜心软糖",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-candy.html",
+      "watch": [
+        {
+          "label": "爱奇艺 · 第一季",
+          "url": "https://www.iqiyi.com/a_19rrhuthht.html",
+          "kind": "series"
+        },
+        {
+          "label": "爱奇艺 · 第二季",
+          "url": "https://www.iqiyi.com/a_19rrht1ahd.html",
+          "kind": "series"
+        },
+        {
+          "label": "国际站 · 剧集页",
+          "url": "https://www.iq.com/album/%E7%94%9C%E5%BF%83%E8%BD%AF%E7%B3%96-2019-19rrhuthht?lang=zh_cn",
+          "kind": "series"
+        }
+      ],
+      "direct_url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+      "id": "candy",
+      "roles": [
+        "总编剧",
+        "导演",
+        "制片人"
+      ],
+      "credit_note": "爱奇艺及青工委资料列明导演。总编剧、制片人据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "反转时空爱上你",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-loop.html",
+      "watch": [
+        {
+          "label": "爱奇艺国际站 · 剧集",
+          "url": "https://www.iq.com/album/反转时空爱上你-2021-1r47o2q2pox?lang=zh_cn",
+          "kind": "series"
+        },
+        {
+          "label": "爱奇艺 · 35 段速看版",
+          "url": "https://www.iqiyi.com/v_1v9z184kvdg.html",
+          "kind": "recap",
+          "segment_count": 35
+        }
+      ],
+      "direct_url": null,
+      "id": "loop",
+      "roles": [
+        "编剧",
+        "导演",
+        "总制片人",
+        "出品人"
+      ],
+      "credit_note": "第 1 集和第 11 集片尾均列施维聪为编剧、导演、总制片人之一和出品人。",
+      "production_roles": [
+        {
+          "role": "编剧",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "导演",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "总制片人",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "出品人",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        }
+      ]
+    },
+    {
+      "section": "screen",
+      "title": "爱上你的日和月",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-moon.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 全剧合辑 3:16:55",
+          "url": "https://www.youtube.com/watch?v=Iiui3_iT2wE",
+          "kind": "compilation"
+        },
+        {
+          "label": "YouTube · 腾讯精选微剧 12 集",
+          "url": "https://www.youtube.com/playlist?list=PLyLbHF3-UFDCJyS8D3_24bBre18XbqwHz",
+          "kind": "playlist"
+        },
+        {
+          "label": "YouTube · 腾讯青春剧场第 1 集",
+          "url": "https://www.youtube.com/watch?v=Bl1IW9fo3EE",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "WeTV 英文频道 · 播放列表",
+          "url": "https://www.youtube.com/playlist?list=PLccVkeaBgQVjCo5Xvscb-y0Ybd-OqVIRq",
+          "kind": "playlist"
+        },
+        {
+          "label": "WeTV 台湾 · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=D-hdejW3sc0",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 腾讯视频终极预告",
+          "url": "https://www.youtube.com/watch?v=jaO_rxrcKVA",
+          "kind": "trailer"
+        },
+        {
+          "label": "YouTube · 腾讯视频先导预告",
+          "url": "https://www.youtube.com/watch?v=ipgSQwwY470",
+          "kind": "trailer"
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+      "id": "moon",
+      "roles": [
+        "导演",
+        "出品人"
+      ],
+      "credit_note": "导演见豆瓣演职员表，出品人据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "重生之冷宫外传",
+      "medium": "vertical",
+      "url": "https://shiweicong1234.github.io/film-cold.html",
+      "watch": [
+        {
+          "label": "哔哩哔哩 · 第 1 集",
+          "url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "淮秀帮 · 合集",
+          "url": "https://space.bilibili.com/20706631/channel/collectiondetail?sid=4246454",
+          "kind": "playlist"
+        },
+        {
+          "label": "哔哩哔哩 · 预告",
+          "url": "https://www.bilibili.com/video/BV197z5YNEcK/",
+          "kind": "trailer"
+        },
+        {
+          "label": "YouTube · 淮秀帮第 1 集",
+          "url": "https://www.youtube.com/watch?v=d6VQr4rFn5c",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 淮秀帮播放列表",
+          "url": "https://www.youtube.com/playlist?list=PLCuO6aFOyp9pBgHwkuNgYyWFs5iwNHWa0",
+          "kind": "playlist"
+        },
+        {
+          "label": "哔哩哔哩 · 番外《假如胖橘重生遇到如懿》",
+          "url": "https://www.bilibili.com/video/BV1muqZYkES8/",
+          "kind": "extra"
+        }
+      ],
+      "direct_url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+      "id": "cold",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "导演由施维聪本人确认。淮秀帮发布，合集另含预告和番外。"
+    },
+    {
+      "section": "screen",
+      "title": "幸福的小烦恼",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-happiness.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/f3172mfh8id.html",
+          "kind": "episode",
+          "number": 1
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/f3172mfh8id.html",
+      "id": "happiness",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "编剧、导演据本人简历。2024 年第四季度取得发行许可，条目年份按腾讯视频上线信息。"
+    },
+    {
+      "section": "screen",
+      "title": "为你摘一朵春小花",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-spring.html",
+      "watch": [
+        {
+          "label": "YouTube · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "正片合集",
+          "url": "https://www.youtube.com/playlist?list=PLLAM3H9c_zNs",
+          "kind": "playlist"
+        },
+        {
+          "label": "预告与片段",
+          "url": "https://www.youtube.com/playlist?list=PLC3ypeEFDL9o",
+          "kind": "clips"
+        }
+      ],
+      "direct_url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+      "id": "spring",
+      "roles": [
+        "导演",
+        "剪辑"
+      ],
+      "credit_note": "导演、剪辑见第 4 集和第 8 集样片片尾。年份按 RedFlare 劇場上线时间。",
+      "production_roles": [
+        {
+          "role": "导演",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "剪辑",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        }
+      ]
+    },
+    {
+      "section": "screen",
+      "title": "谁说大海到不了草原",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-grassland.html",
+      "watch": [
+        {
+          "label": "YouTube · 酷看全剧合辑",
+          "url": "https://www.youtube.com/watch?v=mstQs0bPe6o",
+          "kind": "compilation"
+        }
+      ],
+      "direct_url": "https://www.youtube.com/watch?v=mstQs0bPe6o",
+      "id": "grassland",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "编剧、导演据本人简历。国家广电总局 2024 年第三季度发行许可目录列有剧名、集数和申报机构。"
+    },
+    {
+      "section": "screen",
+      "title": "所爱隔山海",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-mountains.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 酷看第 1 集",
+          "url": "https://www.youtube.com/watch?v=tJJ-zVpkfUU",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 酷看独播剧场播放列表",
+          "url": "https://www.youtube.com/playlist?list=PLEXBGg5OB0B_Ixqbg-Fm9DgPXstvPv0ZP",
+          "kind": "playlist"
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+      "id": "mountains",
+      "roles": [
+        "导演",
+        "出品人"
+      ],
+      "credit_note": "猫眼列施维聪为导演。第 1 集片尾列为出品人、导演，另有参演鸣谢，未注明角色。",
+      "production_roles": [
+        {
+          "role": "导演",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        },
+        {
+          "role": "出品人",
+          "source": "片尾职员表",
+          "source_type": "on_screen_credit"
+        }
+      ]
+    },
+    {
+      "section": "screen",
+      "title": "人贱人@",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-web2013.html",
+      "watch": [
+        {
+          "label": "乐视官方 · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=-tRS3SbT7MI",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 乐视播放列表",
+          "url": "https://www.youtube.com/playlist?list=PLIx8QniXH-rFWsvN8fdRz3lfunE8d3r69",
+          "kind": "playlist"
+        }
+      ],
+      "direct_url": "https://www.youtube.com/watch?v=-tRS3SbT7MI",
+      "id": "web2013",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "职务据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "疯狂女外星人",
+      "medium": "film",
+      "url": "https://shiweicong1234.github.io/film-crazy.html",
+      "watch": [
+        {
+          "label": "本站 · 预告片选段",
+          "url": "https://shiweicong1234.github.io/reel.html?t=2.4",
+          "kind": "excerpt"
+        }
+      ],
+      "direct_url": null,
+      "id": "crazy",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "施维聪确认执导《疯狂女外星人》。这部作品与竖屏剧《抓住那个外星人》是两个独立项目。"
+    },
+    {
+      "section": "screen",
+      "title": "抓住那个外星人",
+      "medium": "vertical",
+      "url": "https://shiweicong1234.github.io/film-alien.html",
+      "watch": [
+        {
+          "label": "红果短剧 · 第 1 集",
+          "url": "https://hongguoduanju.com/player/7589952743406570558",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "红果短剧 · 选集",
+          "url": "https://hongguoduanju.com/detail?series_id=7589952743406570558",
+          "kind": "series"
+        }
+      ],
+      "direct_url": "https://hongguoduanju.com/player/7589952743406570558",
+      "id": "alien",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "搜短剧 2026 年 12 月 25 日的页面列明导演。本人简历记为 2025 年项目，红果页面标注 2026 年 1 月 3 日上线。"
+    },
+    {
+      "section": "screen",
+      "title": "沸腾",
+      "medium": "short",
+      "url": "https://shiweicong1234.github.io/film-short1.html",
+      "watch": [
+        {
+          "label": "优酷 · 观看短片",
+          "url": "https://vo.youku.com/v_show/id_XNjkzMDkxNjA0.html",
+          "kind": "full"
+        },
+        {
+          "label": "央视网 · 贺岁节目选段",
+          "url": "https://tv.cctv.com/2010/02/19/VIDE1354322707259187.shtml",
+          "kind": "excerpt"
+        }
+      ],
+      "direct_url": "https://vo.youku.com/v_show/id_XNjkzMDkxNjA0.html",
+      "id": "short1",
+      "roles": [
+        "编剧",
+        "导演",
+        "制片人"
+      ],
+      "credit_note": "优酷标注施维聪作品。导演另见公开人物资料，编剧与制片据本人作品清单。"
+    },
+    {
+      "section": "screen",
+      "title": "我的爸爸是超人",
+      "medium": "short",
+      "url": "https://shiweicong1234.github.io/film-short2.html",
+      "watch": [
+        {
+          "label": "央视网 · 整期节目",
+          "url": "https://tv.cctv.com/2012/04/28/VIDE1354285072160998.shtml",
+          "kind": "program"
+        }
+      ],
+      "direct_url": null,
+      "id": "short2",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "公开人物资料列为导演作品。"
+    },
+    {
+      "section": "screen",
+      "title": "有你有我",
+      "medium": "tv",
+      "url": "https://shiweicong1234.github.io/film-teacher.html",
+      "watch": [
+        {
+          "label": "优酷 · 片花",
+          "url": "https://vo.youku.com/v_show/id_XNzEyMjMyNjc2.html",
+          "kind": "trailer"
+        }
+      ],
+      "direct_url": null,
+      "id": "teacher",
+      "roles": [
+        "编剧",
+        "导演",
+        "制片人"
+      ],
+      "credit_note": "编剧、导演见公开人物资料，制片人据本人作品清单。"
+    },
+    {
+      "section": "screen",
+      "title": "我们正年少",
+      "medium": "pending",
+      "url": "https://shiweicong1234.github.io/film-youth.html",
+      "watch": [
+        {
+          "label": "爱奇艺 · 第 1 集",
+          "url": "https://www.iqiyi.com/v_2556woq1ypg.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "爱奇艺 · 剧集",
+          "url": "https://www.iqiyi.com/a_o13u7700ed.html",
+          "kind": "series"
+        },
+        {
+          "label": "YouTube · 捷成华视偶像剧场第 1 集",
+          "url": "https://www.youtube.com/watch?v=kMchF2wdOsk",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 捷成华视偶像剧场播放列表",
+          "url": "https://www.youtube.com/playlist?list=PLRBClVey5BqzhWwMp-dRhtrpa1zPrDzHg",
+          "kind": "playlist"
+        }
+      ],
+      "direct_url": "https://www.iqiyi.com/v_2556woq1ypg.html",
+      "id": "youth",
+      "roles": [
+        "监制"
+      ],
+      "credit_note": "监制据本人简历。北京市广电局通告可核对剧名、集数和发行许可。"
+    },
+    {
+      "section": "screen",
+      "title": "系统之皇后养成记",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-queen.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0042z7eh1q.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 腾讯精选微剧",
+          "url": "https://www.youtube.com/playlist?list=PLyLbHF3-UFDCUAK-wvvrjDv4sradnoY9M",
+          "kind": "playlist"
+        },
+        {
+          "label": "YouTube · 腾讯古装剧场合辑",
+          "url": "https://www.youtube.com/watch?v=mvOUgwf-GQM",
+          "kind": "compilation"
+        },
+        {
+          "label": "YouTube · 腾讯精选微剧 · 第 1 集",
+          "url": "https://www.youtube.com/watch?v=Fn0upXg3OOY",
+          "kind": "episode",
+          "number": 1
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0042z7eh1q.html",
+      "id": "queen",
+      "roles": [
+        "文学总监"
+      ],
+      "credit_note": "文学总监据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "夜天子",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-night.html",
+      "watch": [
+        {
+          "label": "腾讯视频 · 第 1 集",
+          "url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027jaob76.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 腾讯视频第 1 集",
+          "url": "https://www.youtube.com/watch?v=BevxcQOEDMY",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 腾讯古装剧场",
+          "url": "https://www.youtube.com/playlist?list=PLs3DOuT3JlGR4hzzNPJmUE0zqVSYCFydL",
+          "kind": "playlist"
+        },
+        {
+          "label": "YouTube · 华视网聚 · 群像预告",
+          "url": "https://www.youtube.com/watch?v=HtWsE5OtgxE",
+          "kind": "trailer"
+        }
+      ],
+      "direct_url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027jaob76.html",
+      "id": "night",
+      "roles": [
+        "宣传运营"
+      ],
+      "credit_note": "宣传运营据本人简历。"
+    },
+    {
+      "section": "screen",
+      "title": "车在囧途",
+      "medium": "film",
+      "url": "https://shiweicong1234.github.io/film-car.html",
+      "watch": [
+        {
+          "label": "爱奇艺 · 电影",
+          "url": "https://www.iqiyi.com/v_19rrk4upno.html",
+          "kind": "full"
+        }
+      ],
+      "direct_url": "https://www.iqiyi.com/v_19rrk4upno.html",
+      "id": "car",
+      "roles": [
+        "策划",
+        "剧本工作（据简历）"
+      ],
+      "credit_note": "公开人物资料列为参与策划。本人简历另列编剧工作，1905 电影资料页列出的编剧另有其人。此处记录项目分工，不作为公映版编剧署名。"
+    },
+    {
+      "section": "screen",
+      "title": "了不起的女孩",
+      "medium": "web",
+      "url": "https://shiweicong1234.github.io/film-girls.html",
+      "watch": [
+        {
+          "label": "爱奇艺 · 第 1 集",
+          "url": "https://www.iqiyi.com/v_y3gu2mjq4o.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 爱奇艺官方第 1 集",
+          "url": "https://www.youtube.com/watch?v=RkljhB1qMdQ",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "YouTube · 爱奇艺官方列表",
+          "url": "https://www.youtube.com/playlist?list=PLlCrV9TCfzMY5sQ9UKzgvz4ZUZdz10sf-",
+          "kind": "playlist"
+        },
+        {
+          "label": "YouTube · 爱奇艺 · 正式预告",
+          "url": "https://www.youtube.com/watch?v=6qWiOA0yv_U",
+          "kind": "trailer"
+        }
+      ],
+      "direct_url": "https://www.iqiyi.com/v_y3gu2mjq4o.html",
+      "id": "girls",
+      "roles": [
+        "中方制片人"
+      ],
+      "credit_note": "中方制片人一职据本人简历。爱奇艺页面及《新京报》的改编项目报道可核对片名、集数和人物，具体署名以成片为准。"
+    },
+    {
+      "section": "screen",
+      "title": "泰坦尼克号 3D 版",
+      "medium": "film",
+      "url": "https://shiweicong1234.github.io/film-restoration.html",
+      "watch": [
+        {
+          "label": "片方 · 3D 版预告",
+          "url": "https://www.youtube.com/watch?v=CSq7i7v_D5o",
+          "kind": "trailer"
+        }
+      ],
+      "direct_url": null,
+      "id": "restoration",
+      "roles": [
+        "局部修复工作"
+      ],
+      "credit_note": "据本人简历，担任约一分钟修复片段的中方导演。此项为局部修复工作。"
+    },
+    {
+      "section": "screen",
+      "title": "万亿富豪的乖巧前妻是大佬",
+      "medium": "vertical",
+      "url": "https://shiweicong1234.github.io/film-jp1.html",
+      "watch": [
+        {
+          "label": "DramaBox · 日文版第 1 集",
+          "url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "DramaBox · 57 集目录",
+          "url": "https://www.dramabox.com/ja/drama/42000011993/%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F",
+          "kind": "series"
+        }
+      ],
+      "direct_url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+      "id": "jp1",
+      "roles": [],
+      "credit_note": "施维聪确认参与本项目，具体职务未单列。年份为参与项目的时间。",
+      "match_status": "confirmed"
+    },
+    {
+      "section": "screen",
+      "title": "梦话",
+      "medium": "short",
+      "url": "https://shiweicong1234.github.io/film-short3.html",
+      "watch": [
+        {
+          "label": "央视网 · 整期节目",
+          "url": "https://tv.cctv.com/2010/06/16/VIDE1354368342083699.shtml",
+          "kind": "program"
+        }
+      ],
+      "direct_url": null,
+      "id": "short3",
+      "roles": [],
+      "credit_note": "简历合列编剧、导演、制片等工作，未逐片分配职务。 年份按央视网节目日期。"
+    },
+    {
+      "section": "screen",
+      "title": "大牛打鼾",
+      "medium": "short",
+      "url": "https://shiweicong1234.github.io/film-short4.html",
+      "watch": [
+        {
+          "label": "央视网 · 整期节目",
+          "url": "https://tv.cctv.com/2010/01/06/VIDE1354284337943877.shtml",
+          "kind": "program"
+        }
+      ],
+      "direct_url": null,
+      "id": "short4",
+      "roles": [],
+      "credit_note": "简历合列编剧、导演、制片等工作，未逐片分配职务。 年份按央视网节目日期。"
+    },
+    {
+      "section": "screen",
+      "title": "律政佳人系列",
+      "medium": "short",
+      "url": "https://shiweicong1234.github.io/film-short6.html",
+      "watch": [
+        {
+          "label": "央视网 · 假戏真做",
+          "url": "https://tv.cctv.com/2013/03/04/VIDE1362399340303827.shtml",
+          "kind": "program"
+        },
+        {
+          "label": "央视网 · 速递惊魂",
+          "url": "https://tv.cctv.com/2013/04/09/VIDE1400748053991596.shtml",
+          "kind": "program"
+        }
+      ],
+      "direct_url": null,
+      "id": "short6",
+      "roles": [],
+      "credit_note": "简历合列编剧、导演、制片等工作，未逐片分配职务。 年份按央视网节目日期。"
+    },
+    {
+      "section": "screen",
+      "title": "气味相亲记",
+      "medium": "short",
+      "url": "https://shiweicong1234.github.io/film-aroma.html",
+      "watch": [
+        {
+          "label": "央视网 · 整期节目",
+          "url": "https://tv.cctv.com/2012/02/14/VIDE1354368916969835.shtml",
+          "kind": "program"
+        }
+      ],
+      "direct_url": null,
+      "id": "aroma",
+      "roles": [],
+      "credit_note": "公开人物资料合列为创作经历，未将编剧或导演职务逐片拆分。 年份按央视网节目日期。"
+    },
+    {
+      "section": "screen",
+      "title": "迷雾",
+      "medium": "tv",
+      "url": "https://shiweicong1234.github.io/film-fog.html",
+      "watch": [
+        {
+          "label": "优酷 · 第 1 集",
+          "url": "https://vo.youku.com/v_show/id_XNTg1MzI3MjcwNA==.html",
+          "kind": "episode",
+          "number": 1
+        }
+      ],
+      "direct_url": "https://vo.youku.com/v_show/id_XNTg1MzI3MjcwNA==.html",
+      "id": "fog",
+      "roles": [
+        "场记"
+      ],
+      "credit_note": "场记据公开人物资料，未独立核验片尾。"
+    },
+    {
+      "section": "screen",
+      "title": "女战神来临",
+      "medium": "pending",
+      "url": "https://shiweicong1234.github.io/film-goddess.html",
+      "watch": [
+        {
+          "label": "优酷 · 第 1 集",
+          "url": "https://vo.youku.com/v_show/id_XNTkxOTMzODI4OA==.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "爱奇艺 · 第 1 集",
+          "url": "https://www.iqiyi.com/v_206g53rioms.html",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "红果短剧 · 第 1 集",
+          "url": "https://hongguoduanju.com/player/7445230034010246168",
+          "kind": "episode",
+          "number": 1
+        },
+        {
+          "label": "红果短剧 · 选集",
+          "url": "https://hongguoduanju.com/detail?series_id=7445230034010246168",
+          "kind": "series"
+        }
+      ],
+      "direct_url": "https://vo.youku.com/v_show/id_XNTkxOTMzODI4OA==.html",
+      "id": "goddess",
+      "roles": [
+        "监制"
+      ],
+      "credit_note": "监制由施维聪本人确认。"
+    },
+    {
+      "section": "theatre",
+      "title": "嘀沽大盗",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage3.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage3",
+      "roles": [
+        "编剧"
+      ],
+      "credit_note": "职务据本人简历。"
+    },
+    {
+      "section": "theatre",
+      "title": "无“贱”道",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage2.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage2",
+      "roles": [
+        "编剧",
+        "导演",
+        "制作人"
+      ],
+      "credit_note": "编剧、导演、制作人据本人简历。介绍取自早期创作构想，实际呈现以演出版本为准。"
+    },
+    {
+      "section": "theatre",
+      "title": "人贱人@",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage4.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage4",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "职务据本人简历。"
+    },
+    {
+      "section": "theatre",
+      "title": "我生命里的你们",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage6.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage6",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "credit_note": "职务据本人简历。"
+    },
+    {
+      "section": "theatre",
+      "title": "聪明的阿凡提",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage5.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage5",
+      "roles": [
+        "导演"
+      ],
+      "credit_note": "职务据本人简历。"
+    },
+    {
+      "section": "theatre",
+      "title": "民国屌丝的抗战传奇——嘀咕2",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-stage7.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "stage7",
+      "roles": [
+        "编剧"
+      ],
+      "credit_note": "职务据本人简历。"
+    },
+    {
+      "section": "theatre",
+      "title": "我的心跳分你一半",
+      "medium": "theatre",
+      "url": "https://shiweicong1234.github.io/film-pulse.html",
+      "watch": [],
+      "direct_url": null,
+      "id": "pulse",
+      "roles": [
+        "编剧"
+      ],
+      "credit_note": "据公开人物资料。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "豆瓣 · 施维聪",
+      "url": "https://www.douban.com/personage/30485716/"
+    },
+    {
+      "label": "爱奇艺 · 施维聪",
+      "url": "https://www.iq.com/actor-info/shi-wei-cong-223332305?lang=en_us"
+    },
+    {
+      "label": "青工委 · 导演介绍",
+      "url": "https://qgw.ctpia.com.cn/mobile/wyss/detail?id=250"
+    },
+    {
+      "label": "百度百科 · 施维聪",
+      "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+    },
+    {
+      "label": "北青网 · 集训营主理人",
+      "url": "https://ent.ynet.com/2024/12/09/3843456t1254.html"
+    },
+    {
+      "label": "北青网 · 48 小时实战",
+      "url": "https://ent.ynet.com/2025/01/20/3858288t1254.html"
+    },
+    {
+      "label": "猫眼 · 施维聪",
+      "url": "https://i.maoyan.com/asgard/celebrity/2885540"
+    }
+  ],
+  "contact": {
+    "email": "shiweicong@gmail.com",
+    "url": "https://shiweicong1234.github.io/contact.html"
+  },
+  "origin": {
+    "name": "天津",
+    "type": "籍贯"
+  },
+  "writing": {
+    "novel": {
+      "id": "stars",
+      "name": "捕星者",
+      "category": "科幻小说",
+      "status": "writing",
+      "status_zh": "创作中",
+      "author": "施维聪",
+      "description": "火星和木星之间，有人靠捕获小行星为生。小杰也曾捕获过一颗。",
+      "illustration": {
+        "kind": "illustration",
+        "url": "https://shiweicong1234.github.io/archive-stars-1.webp",
+        "credit": "《捕星者》插画",
+        "caption": "小杰在太空",
+        "width": 1536,
+        "height": 1024
+      },
+      "url": "https://shiweicong1234.github.io/stars.html",
+      "full_text_published_here": false
+    },
+    "interview": {
+      "id": "book",
+      "title": "银幕追求：与中国当代电影导演对话",
+      "volume": 3,
+      "publisher": "中国电影出版社",
+      "editors": [
+        "张会军",
+        "谢小晶",
+        "陈浥"
+      ],
+      "chapter": "电影就是我的江湖——《老江湖》导演施维聪访谈",
+      "person": "施维聪",
+      "roles": [
+        "受访导演",
+        "参与撰写"
+      ],
+      "note": "篇名及受访身份见人物资料，参与撰写由施维聪本人确认。",
+      "related_work": "old",
+      "url": "https://shiweicong1234.github.io/book.html",
+      "sources": [
+        {
+          "label": "Google 图书 · 第三卷书目",
+          "url": "https://books.google.com/books/about/%E9%93%B6%E5%B9%95%E8%BF%BD%E6%B1%82.html?id=VylLzwEACAAJ"
+        },
+        {
+          "label": "人物资料 · 访谈篇名",
+          "url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+        }
+      ],
+      "full_text_published_here": false,
+      "editorial_note": "在电影学院的最后一年，施维聪把镜头架在火车站，拍了四个靠车站讨生活的年轻人。火车来去，少年们留在原地。后来，这部 35 毫米短片和它的导演一起走进了《银幕追求》第三卷。这段文字是本站根据作品资料写的导读。"
+    }
+  },
+  "portrait_gallery": [
+    {
+      "kind": "on_set",
+      "url": "https://shiweicong1234.github.io/archive-onset-1.webp",
+      "credit": "百度百科 · 施维聪影人图册",
+      "caption": "施维聪 · 片场工作照",
+      "width": 1068,
+      "height": 797,
+      "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+    },
+    {
+      "kind": "on_set",
+      "url": "https://shiweicong1234.github.io/archive-onset-2.webp",
+      "credit": "百度百科 · 施维聪影人图册",
+      "caption": "施维聪 · 片场工作照",
+      "width": 427,
+      "height": 284,
+      "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+    },
+    {
+      "kind": "on_set",
+      "url": "https://shiweicong1234.github.io/archive-onset-3.webp",
+      "credit": "百度百科 · 施维聪影人图册",
+      "caption": "施维聪 · 片场工作照",
+      "width": 382,
+      "height": 284,
+      "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+    },
+    {
+      "kind": "on_set",
+      "url": "https://shiweicong1234.github.io/archive-onset-4.webp",
+      "credit": "百度百科 · 施维聪影人图册",
+      "caption": "施维聪 · 片场工作照",
+      "width": 380,
+      "height": 284,
+      "source_url": "https://bkso.baidu.com/item/%E6%96%BD%E7%BB%B4%E8%81%AA/13836663"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "zh-CN",
+      "label": "简体中文",
+      "url": "https://shiweicong1234.github.io/",
+      "cv": "https://shiweicong1234.github.io/resume.pdf",
+      "catalog": "https://shiweicong1234.github.io/works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-zh.json"
+    },
+    {
+      "lang": "zh-Hant",
+      "label": "繁體中文",
+      "url": "https://shiweicong1234.github.io/zh-hant.html",
+      "cv": "https://shiweicong1234.github.io/resume-zh-hant.pdf",
+      "catalog": "https://shiweicong1234.github.io/zh-hant-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-zh-hant.json"
+    },
+    {
+      "lang": "en",
+      "label": "English",
+      "url": "https://shiweicong1234.github.io/en.html",
+      "cv": "https://shiweicong1234.github.io/resume-en.pdf",
+      "catalog": "https://shiweicong1234.github.io/en-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-en.json"
+    },
+    {
+      "lang": "ja",
+      "label": "日本語",
+      "url": "https://shiweicong1234.github.io/ja.html",
+      "cv": "https://shiweicong1234.github.io/resume-ja.pdf",
+      "catalog": "https://shiweicong1234.github.io/ja-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ja.json"
+    },
+    {
+      "lang": "ko",
+      "label": "한국어",
+      "url": "https://shiweicong1234.github.io/ko.html",
+      "cv": "https://shiweicong1234.github.io/resume-ko.pdf",
+      "catalog": "https://shiweicong1234.github.io/ko-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ko.json"
+    },
+    {
+      "lang": "es",
+      "label": "Español",
+      "url": "https://shiweicong1234.github.io/es.html",
+      "cv": "https://shiweicong1234.github.io/resume-es.pdf",
+      "catalog": "https://shiweicong1234.github.io/es-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-es.json"
+    },
+    {
+      "lang": "fr",
+      "label": "Français",
+      "url": "https://shiweicong1234.github.io/fr.html",
+      "cv": "https://shiweicong1234.github.io/resume-fr.pdf",
+      "catalog": "https://shiweicong1234.github.io/fr-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-fr.json"
+    },
+    {
+      "lang": "de",
+      "label": "Deutsch",
+      "url": "https://shiweicong1234.github.io/de.html",
+      "cv": "https://shiweicong1234.github.io/resume-de.pdf",
+      "catalog": "https://shiweicong1234.github.io/de-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-de.json"
+    },
+    {
+      "lang": "it",
+      "label": "Italiano",
+      "url": "https://shiweicong1234.github.io/it.html",
+      "cv": "https://shiweicong1234.github.io/resume-it.pdf",
+      "catalog": "https://shiweicong1234.github.io/it-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-it.json"
+    },
+    {
+      "lang": "pt-BR",
+      "label": "Português",
+      "url": "https://shiweicong1234.github.io/pt.html",
+      "cv": "https://shiweicong1234.github.io/resume-pt.pdf",
+      "catalog": "https://shiweicong1234.github.io/pt-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-pt.json"
+    },
+    {
+      "lang": "ru",
+      "label": "Русский",
+      "url": "https://shiweicong1234.github.io/ru.html",
+      "cv": "https://shiweicong1234.github.io/resume-ru.pdf",
+      "catalog": "https://shiweicong1234.github.io/ru-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ru.json"
+    },
+    {
+      "lang": "ar",
+      "label": "العربية",
+      "url": "https://shiweicong1234.github.io/ar.html",
+      "cv": "https://shiweicong1234.github.io/resume-ar.pdf",
+      "catalog": "https://shiweicong1234.github.io/ar-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-ar.json"
+    },
+    {
+      "lang": "hi",
+      "label": "हिन्दी",
+      "url": "https://shiweicong1234.github.io/hi.html",
+      "cv": "https://shiweicong1234.github.io/resume-hi.pdf",
+      "catalog": "https://shiweicong1234.github.io/hi-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-hi.json"
+    },
+    {
+      "lang": "id",
+      "label": "Indonesia",
+      "url": "https://shiweicong1234.github.io/id.html",
+      "cv": "https://shiweicong1234.github.io/resume-id.pdf",
+      "catalog": "https://shiweicong1234.github.io/id-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-id.json"
+    },
+    {
+      "lang": "vi",
+      "label": "Tiếng Việt",
+      "url": "https://shiweicong1234.github.io/vi.html",
+      "cv": "https://shiweicong1234.github.io/resume-vi.pdf",
+      "catalog": "https://shiweicong1234.github.io/vi-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-vi.json"
+    },
+    {
+      "lang": "th",
+      "label": "ไทย",
+      "url": "https://shiweicong1234.github.io/th.html",
+      "cv": "https://shiweicong1234.github.io/resume-th.pdf",
+      "catalog": "https://shiweicong1234.github.io/th-works.html",
+      "localized_catalog": "https://shiweicong1234.github.io/catalog-th.json"
+    }
+  ],
+  "featured_works": [
+    {
+      "id": "risk",
+      "title": "危情关系",
+      "roles": [
+        "导演"
+      ],
+      "year": 2023,
+      "medium": "web",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-risk.html",
+      "direct_url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+      "record": "https://shiweicong1234.github.io/work-risk.json"
+    },
+    {
+      "id": "old",
+      "title": "老江湖",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2006,
+      "medium": "film",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-old.html",
+      "direct_url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+      "record": "https://shiweicong1234.github.io/work-old.json"
+    },
+    {
+      "id": "stage1",
+      "title": "借宿女人帮",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": 2012,
+      "medium": "theatre",
+      "market": null,
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-stage1.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-stage1.json"
+    }
+  ],
+  "current_writing": {
+    "id": "stars",
+    "name": "捕星者",
+    "category": "科幻小说",
+    "status": "writing",
+    "status_zh": "创作中",
+    "author": "施维聪",
+    "description": "火星和木星之间，有人靠捕获小行星为生。小杰也曾捕获过一颗。",
+    "illustration": {
+      "kind": "illustration",
+      "url": "https://shiweicong1234.github.io/archive-stars-1.webp",
+      "credit": "《捕星者》插画",
+      "caption": "小杰在太空",
+      "width": 1536,
+      "height": 1024
+    },
+    "url": "https://shiweicong1234.github.io/stars.html",
+    "full_text_published_here": false
+  },
+  "organizations": [
+    {
+      "period": "2015–2017",
+      "organization": "爱奇艺",
+      "work": "在 PGC 中心和自制剧开发中心担任制片人，负责网剧策划和制作。参与过《花间提壶方大厨》《买定离手我爱你》《大主宰》等项目的早期工作。",
+      "source": "本人简历",
+      "role": "制片人"
+    },
+    {
+      "period": "2018–2019",
+      "organization": "蓝橙科技",
+      "work": "创办人工智能大模型公司蓝橙科技，探索生成式人工智能在剧本创作中的应用。",
+      "source": "本人简历",
+      "role": "创始人"
+    },
+    {
+      "period": "2019 年起",
+      "organization": "红红火火影视",
+      "work": "创办红红火火影视，担任编剧、导演、制片人和投资人。",
+      "source": "本人简历",
+      "role": "创始人"
+    }
+  ],
+  "site_role": "mirror",
+  "primary_site": "https://shiweicong.bigapplekk.chatgpt.site/",
+  "mirror_site": "https://shiweicong1234.github.io/",
+  "access_note": "本页是施维聪公开作品集的辅助入口。资料可直接从本站读取。如版本有差异，以海外主站为准。"
+}

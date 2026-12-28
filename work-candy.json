@@ -1,0 +1,293 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "candy",
+    "title": "甜心软糖",
+    "aliases": [
+      "甜心软糖第二季",
+      "Sweet Jelly",
+      "Sweetheart"
+    ],
+    "year": 2019,
+    "category": "剧集",
+    "roles": [
+      "总编剧",
+      "导演",
+      "制片人"
+    ],
+    "credit_note": "爱奇艺及青工委资料列明导演。总编剧、制片人据本人简历。",
+    "summary": "阮棠一次次回到男团的生活中。原本为追爱而来的她，逐渐发现自己还得让走散的队友重新站到一起。",
+    "viewing_note": "两季分开选集。可以比较同一段关系重来一次之后，人物做了哪些不同的决定。",
+    "episodes": 24,
+    "watch": [
+      {
+        "label": "爱奇艺 · 第一季",
+        "url": "https://www.iqiyi.com/a_19rrhuthht.html",
+        "kind": "series"
+      },
+      {
+        "label": "爱奇艺 · 第二季",
+        "url": "https://www.iqiyi.com/a_19rrht1ahd.html",
+        "kind": "series"
+      },
+      {
+        "label": "国际站 · 剧集页",
+        "url": "https://www.iq.com/album/%E7%94%9C%E5%BF%83%E8%BD%AF%E7%B3%96-2019-19rrhuthht?lang=zh_cn",
+        "kind": "series"
+      }
+    ],
+    "sources": [
+      {
+        "label": "爱奇艺 · 导演与剧情",
+        "url": "https://www.iq.com/album/%E7%94%9C%E5%BF%83%E8%BD%AF%E7%B3%96-2019-19rrhuthht?lang=zh_cn"
+      },
+      {
+        "label": "青工委 · 导演介绍",
+        "url": "https://qgw.ctpia.com.cn/mobile/wyss/detail?id=250"
+      },
+      {
+        "label": "北方网 · 首播报道",
+        "url": "https://ent.enorth.com.cn/system/2019/02/14/036847576.shtml"
+      },
+      {
+        "label": "猫眼 · 甜心软糖第二季",
+        "url": "https://i.maoyan.com/asgard/movie/1278121?_v_=yes"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-candy.html",
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+        "season": 1
+      },
+      {
+        "number": 2,
+        "url": "https://www.iqiyi.com/v_19rqy1fvxc.html",
+        "season": 1
+      },
+      {
+        "number": 3,
+        "url": "https://www.iqiyi.com/v_19rqy1h0t0.html",
+        "season": 1
+      },
+      {
+        "number": 4,
+        "url": "https://www.iqiyi.com/v_19rqy1h0xc.html",
+        "season": 1
+      },
+      {
+        "number": 5,
+        "url": "https://www.iqiyi.com/v_19rqy1h0js.html",
+        "season": 1
+      },
+      {
+        "number": 6,
+        "url": "https://www.iqiyi.com/v_19rqy1h0mk.html",
+        "season": 1
+      },
+      {
+        "number": 7,
+        "url": "https://www.iqiyi.com/v_19rqxl4q5g.html",
+        "season": 1
+      },
+      {
+        "number": 8,
+        "url": "https://www.iqiyi.com/v_19rqxl4q7w.html",
+        "season": 1
+      },
+      {
+        "number": 9,
+        "url": "https://www.iqiyi.com/v_19rqxl4pos.html",
+        "season": 1
+      },
+      {
+        "number": 10,
+        "url": "https://www.iqiyi.com/v_19rqxl4pj8.html",
+        "season": 1
+      },
+      {
+        "number": 11,
+        "url": "https://www.iqiyi.com/v_19rqxl4pnk.html",
+        "season": 1
+      },
+      {
+        "number": 12,
+        "url": "https://www.iqiyi.com/v_19rqxl4pbs.html",
+        "season": 1
+      },
+      {
+        "number": 1,
+        "url": "https://www.iqiyi.com/v_19rqvdtj2o.html",
+        "season": 2
+      },
+      {
+        "number": 2,
+        "url": "https://www.iqiyi.com/v_19rqvdtirw.html",
+        "season": 2
+      },
+      {
+        "number": 3,
+        "url": "https://www.iqiyi.com/v_19rqvdtitg.html",
+        "season": 2
+      },
+      {
+        "number": 4,
+        "url": "https://www.iqiyi.com/v_19rqvdtiew.html",
+        "season": 2
+      },
+      {
+        "number": 5,
+        "url": "https://www.iqiyi.com/v_19rqvdti5o.html",
+        "season": 2
+      },
+      {
+        "number": 6,
+        "url": "https://www.iqiyi.com/v_19rqvdtigg.html",
+        "season": 2
+      },
+      {
+        "number": 7,
+        "url": "https://www.iqiyi.com/v_19rqvdtia0.html",
+        "season": 2
+      },
+      {
+        "number": 8,
+        "url": "https://www.iqiyi.com/v_19rqvdthxc.html",
+        "season": 2
+      },
+      {
+        "number": 9,
+        "url": "https://www.iqiyi.com/v_19rqvdthx0.html",
+        "season": 2
+      },
+      {
+        "number": 10,
+        "url": "https://www.iqiyi.com/v_19rqvdtktk.html",
+        "season": 2
+      },
+      {
+        "number": 11,
+        "url": "https://www.iqiyi.com/v_19rqvdtkjo.html",
+        "season": 2
+      },
+      {
+        "number": 12,
+        "url": "https://www.iqiyi.com/v_19rqvdtkm4.html",
+        "season": 2
+      }
+    ],
+    "episode_note": "爱奇艺 · 两季各 12 集。请按季选集。",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+    "episode_provider": "爱奇艺",
+    "primary_credit": "导演",
+    "recognition": [
+      {
+        "kind": "snapshot",
+        "scope": "work",
+        "text": "上线第 2 天，猫眼网播实时热度第 7，截图记录的热度值为 7492。",
+        "en": "No. 7 on the real-time Maoyan streaming chart on day two, with a score of 7,492.",
+        "evidence_url": "https://shiweicong1234.github.io/archive-candy-7.webp",
+        "source": "猫眼专业版 · 红红火火影视存档"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-candy.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-candy-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1080,
+        "height": 1620
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-candy-2.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1035,
+        "height": 1380
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-candy-3.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 920,
+        "height": 1380
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-candy-4.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 929,
+        "height": 1380
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-candy-5.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 920,
+        "height": 1380
+      },
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-candy-6.webp",
+        "credit": "iQIYI",
+        "caption": "",
+        "width": 1080,
+        "height": 608,
+        "source_url": "https://www.iq.com/album/%E7%94%9C%E5%BF%83%E8%BD%AF%E7%B3%96-2019-19rrhuthht?lang=zh_cn"
+      },
+      {
+        "kind": "chart",
+        "url": "https://shiweicong1234.github.io/archive-candy-7.webp",
+        "credit": "猫眼专业版 · 红红火火影视存档",
+        "caption": "上线第 2 天 · 猫眼网播实时热度第 7",
+        "width": 1125,
+        "height": 1374
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-candy-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "爱奇艺及青工委资料列明导演。总编剧、制片人据本人简历。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [
+      {
+        "id": "candy-theme",
+        "name": "恋爱糖果系",
+        "work_id": "candy",
+        "placement": "theme",
+        "performer": "郑鹏、梁古驰",
+        "access": "episode",
+        "platform": "爱奇艺",
+        "url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+        "source_url": "https://bkso.baidu.com/item/%E3%80%8A%E7%94%9C%E5%BF%83%E8%BD%AF%E7%B3%96%E3%80%8B/22664571?fromModule=lemma_inlink"
+      },
+      {
+        "id": "candy-end",
+        "name": "我只喜欢你",
+        "work_id": "candy",
+        "placement": "ending",
+        "performer": "郑鹏、王武义、李俊叡、张家睿、李志豪、柏辰、梁古驰",
+        "access": "episode",
+        "platform": "爱奇艺",
+        "url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+        "source_url": "https://bkso.baidu.com/item/%E3%80%8A%E7%94%9C%E5%BF%83%E8%BD%AF%E7%B3%96%E3%80%8B/22664571?fromModule=lemma_inlink"
+      }
+    ],
+    "summary_en": "Ruan Tang keeps finding herself back in the lives of a boy band. She came looking for love. Now she has to get the band back together."
+  }
+}

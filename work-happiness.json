@@ -1,0 +1,147 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "happiness",
+    "title": "幸福的小烦恼",
+    "aliases": [
+      "幸福小烦恼"
+    ],
+    "year": 2025,
+    "category": "短剧",
+    "roles": [
+      "编剧",
+      "导演"
+    ],
+    "credit_note": "编剧、导演据本人简历。2024 年第四季度取得发行许可，条目年份按腾讯视频上线信息。",
+    "summary": "为了保住民宿，多鱼要在一个暑假里带好三个孩子。计划里没写的是，孩子们的爸爸也需要人照顾。",
+    "viewing_note": "第一集先看多鱼怎样应付这笔特别的生意。",
+    "episodes": 12,
+    "watch": [
+      {
+        "label": "腾讯视频 · 第 1 集",
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/f3172mfh8id.html",
+        "kind": "episode",
+        "number": 1
+      }
+    ],
+    "sources": [
+      {
+        "label": "国家广电总局 · 第 11 项",
+        "url": "https://www.nrta.gov.cn/cms_files/jcms1/web1/site/attach/0/fb20d41aad2f4ae19c5beb29503d2b32.pdf?fileName=fb20d41aad2f4ae19c5beb29503d2b32.pdf#page=1"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-happiness.html",
+    "notes": [
+      "《幸福的小烦恼》给小演员的五次课计划，从一起读绘本开始。先弄清楚场上有谁、彼此是什么关系、每个人想做什么，再分场排练前三集，随后进入余下九集。这里记录的是排练设计。"
+    ],
+    "episode_links": [
+      {
+        "number": 1,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/f3172mfh8id.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 2,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/r3172wb6juf.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 3,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/s3172ek7sba.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 4,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/k31723tlkgi.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 5,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/a317237j2n4.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 6,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/w3172wmntcs.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 7,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/m3172e5kd8x.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 8,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/v3172vsa06z.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 9,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/p3172dlvfey.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 10,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/b31725tlqgm.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 11,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/v3172qrxugw.html",
+        "provider": "腾讯视频"
+      },
+      {
+        "number": 12,
+        "url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/n31720mh726.html",
+        "provider": "腾讯视频"
+      }
+    ],
+    "episode_note": "红红火火影视在腾讯视频发布的 12 集正片。",
+    "episode_provider": "腾讯视频",
+    "section": "screen",
+    "viewing_scope": "episodes",
+    "direct_url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/f3172mfh8id.html",
+    "primary_credit": "导演",
+    "archive_url": "https://shiweicong1234.github.io/film-happiness.html",
+    "recognition": [],
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-happiness-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1245,
+        "height": 1660
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-happiness-2.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "定档海报",
+        "width": 1035,
+        "height": 1380
+      },
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-happiness-3.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "横版海报",
+        "width": 1380,
+        "height": 776
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-happiness-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "编剧、导演据本人简历。2024 年第四季度取得发行许可，条目年份按腾讯视频上线信息。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "To keep her guesthouse, Duoyu has one summer to look after three children. Nobody mentioned their father would need looking after too."
+  }
+}

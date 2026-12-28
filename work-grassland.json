@@ -1,0 +1,82 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "grassland",
+    "title": "谁说大海到不了草原",
+    "aliases": [
+      "誰說大海到不了草原",
+      "The Sea Can’t Reach the Grassland",
+      "The Sea Can't Reach the Grassland"
+    ],
+    "year": 2024,
+    "category": "短剧",
+    "roles": [
+      "编剧",
+      "导演"
+    ],
+    "credit_note": "编剧、导演据本人简历。国家广电总局 2024 年第三季度发行许可目录列有剧名、集数和申报机构。",
+    "summary": "被父亲送到草原的赵骄阳，一心想走。遇见安琪儿以后，留在哪里，和谁一起走，变成了两个问题。",
+    "viewing_note": "酷看独播剧场把故事剪在同一条视频里。发行许可登记为 20 集，平台上是合辑。",
+    "episodes": 20,
+    "watch": [
+      {
+        "label": "YouTube · 酷看全剧合辑",
+        "url": "https://www.youtube.com/watch?v=mstQs0bPe6o",
+        "kind": "compilation"
+      }
+    ],
+    "sources": [
+      {
+        "label": "国家广电总局 · 第 132 项",
+        "url": "https://www.nrta.gov.cn/cms_files/jcms1/web1/site/attach/0/bfe08beebb234ed297bb77bb0db8c1a9.pdf?fileName=bfe08beebb234ed297bb77bb0db8c1a9.pdf#page=6"
+      }
+    ],
+    "url": "https://shiweicong1234.github.io/film-grassland.html",
+    "section": "screen",
+    "viewing_scope": "compilation",
+    "direct_url": "https://www.youtube.com/watch?v=mstQs0bPe6o",
+    "primary_credit": "导演",
+    "recognition": [
+      {
+        "kind": "production",
+        "scope": "work",
+        "text": "与乌兰察布文旅部门合作拍摄的文旅题材作品。",
+        "en": "A screen production in collaboration with Ulanqab’s culture and tourism authorities.",
+        "source": "红红火火影视 · 项目资料"
+      }
+    ],
+    "archive_url": "https://shiweicong1234.github.io/film-grassland.html",
+    "summary_type": "synopsis",
+    "artwork": [
+      {
+        "kind": "poster",
+        "url": "https://shiweicong1234.github.io/archive-grassland-1.webp",
+        "credit": "施维聪 · 项目宣传资料",
+        "caption": "",
+        "width": 1245,
+        "height": 1660
+      },
+      {
+        "kind": "cover",
+        "url": "https://shiweicong1234.github.io/archive-grassland-2.webp",
+        "credit": "YouTube · 视频封面",
+        "caption": "",
+        "width": 480,
+        "height": 360,
+        "source_url": "https://www.youtube.com/watch?v=mstQs0bPe6o"
+      }
+    ],
+    "poster_url": "https://shiweicong1234.github.io/archive-grassland-1.webp",
+    "has_individual_credit": true,
+    "credit_basis": "编剧、导演据本人简历。国家广电总局 2024 年第三季度发行许可目录列有剧名、集数和申报机构。",
+    "credit_scope": "work",
+    "medium": "web",
+    "medium_zh": "网剧",
+    "collection_url": "https://shiweicong1234.github.io/web.html",
+    "soundtrack": [],
+    "summary_en": "Zhao Jiaoyang wants nothing more than to leave the grasslands where her father sent her. Then she meets Angel."
+  }
+}

@@ -1,0 +1,1274 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "count": 75,
+  "groups": [
+    {
+      "id": "film",
+      "label": "电影",
+      "label_en": "Film",
+      "count": 7,
+      "works": [
+        {
+          "id": "old",
+          "title": "老江湖",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2006,
+          "medium": "film",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-old.html",
+          "direct_url": "https://vo.youku.com/v_show/id_XNjkzMjE2MjI4.html",
+          "record": "https://shiweicong1234.github.io/work-old.json"
+        },
+        {
+          "id": "crazy",
+          "title": "疯狂女外星人",
+          "roles": [
+            "导演"
+          ],
+          "year": null,
+          "medium": "film",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-crazy.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-crazy.json"
+        },
+        {
+          "id": "car",
+          "title": "车在囧途",
+          "roles": [
+            "策划",
+            "剧本工作（据简历）"
+          ],
+          "year": 2012,
+          "medium": "film",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-car.html",
+          "direct_url": "https://www.iqiyi.com/v_19rrk4upno.html",
+          "record": "https://shiweicong1234.github.io/work-car.json"
+        },
+        {
+          "id": "restoration",
+          "title": "泰坦尼克号 3D 版",
+          "roles": [
+            "局部修复工作"
+          ],
+          "year": 2012,
+          "medium": "film",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-restoration.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-restoration.json"
+        },
+        {
+          "id": "clown",
+          "title": "小丑速递",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2010,
+          "medium": "film",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-clown.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-clown.json"
+        },
+        {
+          "id": "mom",
+          "title": "我和妈妈，有时候还有他和它",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": null,
+          "medium": "film",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-mom.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-mom.json"
+        },
+        {
+          "id": "car2",
+          "title": "车在囧途2",
+          "roles": [
+            "策划",
+            "编剧"
+          ],
+          "year": null,
+          "medium": "film",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-car2.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-car2.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/film.html"
+    },
+    {
+      "id": "tv",
+      "label": "电视剧",
+      "label_en": "Television",
+      "count": 4,
+      "works": [
+        {
+          "id": "spy",
+          "title": "潜伏",
+          "roles": [
+            "执行导演",
+            "演员",
+            "场记"
+          ],
+          "year": 2008,
+          "medium": "tv",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-spy.html",
+          "direct_url": "https://www.youtube.com/watch?v=dSC-pipDUlY",
+          "record": "https://shiweicong1234.github.io/work-spy.json"
+        },
+        {
+          "id": "teacher",
+          "title": "有你有我",
+          "roles": [
+            "编剧",
+            "导演",
+            "制片人"
+          ],
+          "year": 2006,
+          "medium": "tv",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-teacher.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-teacher.json"
+        },
+        {
+          "id": "fog",
+          "title": "迷雾",
+          "roles": [
+            "场记"
+          ],
+          "year": 2007,
+          "medium": "tv",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-fog.html",
+          "direct_url": "https://vo.youku.com/v_show/id_XNTg1MzI3MjcwNA==.html",
+          "record": "https://shiweicong1234.github.io/work-fog.json"
+        },
+        {
+          "id": "warm",
+          "title": "温暖",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2009,
+          "medium": "tv",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-warm.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-warm.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/tv.html"
+    },
+    {
+      "id": "web",
+      "label": "网剧",
+      "label_en": "Web series",
+      "count": 17,
+      "works": [
+        {
+          "id": "risk",
+          "title": "危情关系",
+          "roles": [
+            "导演"
+          ],
+          "year": 2023,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-risk.html",
+          "direct_url": "https://v.qq.com/x/cover/mzc002001tpnswq/y0046h2jdbc.html",
+          "record": "https://shiweicong1234.github.io/work-risk.json"
+        },
+        {
+          "id": "yesu",
+          "title": "夜宿",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2016,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-yesu.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-yesu.json"
+        },
+        {
+          "id": "candy",
+          "title": "甜心软糖",
+          "roles": [
+            "总编剧",
+            "导演",
+            "制片人"
+          ],
+          "year": 2019,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-candy.html",
+          "direct_url": "https://www.iqiyi.com/v_19rqy1fw2w.html",
+          "record": "https://shiweicong1234.github.io/work-candy.json"
+        },
+        {
+          "id": "loop",
+          "title": "反转时空爱上你",
+          "roles": [
+            "编剧",
+            "导演",
+            "总制片人",
+            "出品人"
+          ],
+          "year": 2021,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-loop.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-loop.json"
+        },
+        {
+          "id": "moon",
+          "title": "爱上你的日和月",
+          "roles": [
+            "导演",
+            "出品人"
+          ],
+          "year": 2022,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-moon.html",
+          "direct_url": "https://v.qq.com/x/cover/mzc00200yfqfm0b/z00428dh2ei.html",
+          "record": "https://shiweicong1234.github.io/work-moon.json"
+        },
+        {
+          "id": "happiness",
+          "title": "幸福的小烦恼",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2025,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-happiness.html",
+          "direct_url": "https://v.qq.com/x/cover/mzc0037jcn7kwtn/f3172mfh8id.html",
+          "record": "https://shiweicong1234.github.io/work-happiness.json"
+        },
+        {
+          "id": "spring",
+          "title": "为你摘一朵春小花",
+          "roles": [
+            "导演",
+            "剪辑"
+          ],
+          "year": 2026,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-spring.html",
+          "direct_url": "https://www.youtube.com/watch?v=7eQo8hzXA54",
+          "record": "https://shiweicong1234.github.io/work-spring.json"
+        },
+        {
+          "id": "grassland",
+          "title": "谁说大海到不了草原",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2024,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-grassland.html",
+          "direct_url": "https://www.youtube.com/watch?v=mstQs0bPe6o",
+          "record": "https://shiweicong1234.github.io/work-grassland.json"
+        },
+        {
+          "id": "mountains",
+          "title": "所爱隔山海",
+          "roles": [
+            "导演",
+            "出品人"
+          ],
+          "year": 2024,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-mountains.html",
+          "direct_url": "https://v.qq.com/x/cover/mzc00200pr99wmw/x4100b0kpyp.html",
+          "record": "https://shiweicong1234.github.io/work-mountains.json"
+        },
+        {
+          "id": "web2013",
+          "title": "人贱人@",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2013,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-web2013.html",
+          "direct_url": "https://www.youtube.com/watch?v=-tRS3SbT7MI",
+          "record": "https://shiweicong1234.github.io/work-web2013.json"
+        },
+        {
+          "id": "queen",
+          "title": "系统之皇后养成记",
+          "roles": [
+            "文学总监"
+          ],
+          "year": 2022,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-queen.html",
+          "direct_url": "https://v.qq.com/x/cover/mzc002000vi98lz/h0042z7eh1q.html",
+          "record": "https://shiweicong1234.github.io/work-queen.json"
+        },
+        {
+          "id": "night",
+          "title": "夜天子",
+          "roles": [
+            "宣传运营"
+          ],
+          "year": 2018,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-night.html",
+          "direct_url": "https://v.qq.com/x/cover/7xoocndx1w8g085/a0027jaob76.html",
+          "record": "https://shiweicong1234.github.io/work-night.json"
+        },
+        {
+          "id": "girls",
+          "title": "了不起的女孩",
+          "roles": [
+            "中方制片人"
+          ],
+          "year": 2020,
+          "medium": "web",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-girls.html",
+          "direct_url": "https://www.iqiyi.com/v_y3gu2mjq4o.html",
+          "record": "https://shiweicong1234.github.io/work-girls.json"
+        },
+        {
+          "id": "project3",
+          "title": "缘来只爱你",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": null,
+          "medium": "web",
+          "market": null,
+          "status": "unreleased",
+          "url": "https://shiweicong1234.github.io/film-project3.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-project3.json"
+        },
+        {
+          "id": "project4",
+          "title": "浮光恋影",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": null,
+          "medium": "web",
+          "market": null,
+          "status": "unreleased",
+          "url": "https://shiweicong1234.github.io/film-project4.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-project4.json"
+        },
+        {
+          "id": "project5",
+          "title": "恐怕爱上你",
+          "roles": [
+            "导演"
+          ],
+          "year": null,
+          "medium": "web",
+          "market": null,
+          "status": "unreleased",
+          "url": "https://shiweicong1234.github.io/film-project5.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-project5.json"
+        },
+        {
+          "id": "project6",
+          "title": "爱的家事",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": null,
+          "medium": "web",
+          "market": null,
+          "status": "unreleased",
+          "url": "https://shiweicong1234.github.io/film-project6.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-project6.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/web.html"
+    },
+    {
+      "id": "vertical",
+      "label": "竖屏剧",
+      "label_en": "Vertical drama",
+      "count": 10,
+      "works": [
+        {
+          "id": "cold",
+          "title": "重生之冷宫外传",
+          "roles": [
+            "导演"
+          ],
+          "year": 2024,
+          "medium": "vertical",
+          "market": "domestic",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-cold.html",
+          "direct_url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+          "record": "https://shiweicong1234.github.io/work-cold.json"
+        },
+        {
+          "id": "alien",
+          "title": "抓住那个外星人",
+          "roles": [
+            "导演"
+          ],
+          "year": 2026,
+          "medium": "vertical",
+          "market": "domestic",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-alien.html",
+          "direct_url": "https://hongguoduanju.com/player/7589952743406570558",
+          "record": "https://shiweicong1234.github.io/work-alien.json"
+        },
+        {
+          "id": "jp1",
+          "title": "万亿富豪的乖巧前妻是大佬",
+          "roles": [],
+          "year": 2025,
+          "medium": "vertical",
+          "market": "overseas",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-jp1.html",
+          "direct_url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+          "record": "https://shiweicong1234.github.io/work-jp1.json"
+        },
+        {
+          "id": "former",
+          "title": "天价总裁的霸道前妻",
+          "roles": [
+            "制作",
+            "开发"
+          ],
+          "year": 2023,
+          "medium": "vertical",
+          "market": "domestic",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-former.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-former.json"
+        },
+        {
+          "id": "jp2",
+          "title": "和暴君大佬极限拉扯的三年",
+          "roles": [],
+          "year": 2025,
+          "medium": "vertical",
+          "market": "overseas",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-jp2.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-jp2.json"
+        },
+        {
+          "id": "jp3",
+          "title": "惊！我丈夫的小三是我安排的",
+          "roles": [],
+          "year": 2025,
+          "medium": "vertical",
+          "market": "overseas",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-jp3.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-jp3.json"
+        },
+        {
+          "id": "jp4",
+          "title": "男装复仇姬",
+          "roles": [],
+          "year": 2025,
+          "medium": "vertical",
+          "market": "overseas",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-jp4.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-jp4.json"
+        },
+        {
+          "id": "jp5",
+          "title": "昼颜之后：暗夜狩猎",
+          "roles": [],
+          "year": 2025,
+          "medium": "vertical",
+          "market": "overseas",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-jp5.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-jp5.json"
+        },
+        {
+          "id": "jp6",
+          "title": "毒之家",
+          "roles": [],
+          "year": 2025,
+          "medium": "vertical",
+          "market": "overseas",
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-jp6.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-jp6.json"
+        },
+        {
+          "id": "project2",
+          "title": "第二次初吻",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": null,
+          "medium": "vertical",
+          "market": "domestic",
+          "status": "unreleased",
+          "url": "https://shiweicong1234.github.io/film-project2.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-project2.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/vertical.html"
+    },
+    {
+      "id": "short",
+      "label": "短片与栏目",
+      "label_en": "Shorts & TV features",
+      "count": 10,
+      "works": [
+        {
+          "id": "short1",
+          "title": "沸腾",
+          "roles": [
+            "编剧",
+            "导演",
+            "制片人"
+          ],
+          "year": 2009,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short1.html",
+          "direct_url": "https://vo.youku.com/v_show/id_XNjkzMDkxNjA0.html",
+          "record": "https://shiweicong1234.github.io/work-short1.json"
+        },
+        {
+          "id": "short2",
+          "title": "我的爸爸是超人",
+          "roles": [
+            "导演"
+          ],
+          "year": 2012,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short2.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short2.json"
+        },
+        {
+          "id": "short3",
+          "title": "梦话",
+          "roles": [],
+          "year": 2010,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short3.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short3.json"
+        },
+        {
+          "id": "short4",
+          "title": "大牛打鼾",
+          "roles": [],
+          "year": 2010,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short4.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short4.json"
+        },
+        {
+          "id": "short6",
+          "title": "律政佳人系列",
+          "roles": [],
+          "year": 2013,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short6.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short6.json"
+        },
+        {
+          "id": "aroma",
+          "title": "气味相亲记",
+          "roles": [],
+          "year": 2012,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-aroma.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-aroma.json"
+        },
+        {
+          "id": "short5",
+          "title": "摄影师",
+          "roles": [],
+          "year": null,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short5.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short5.json"
+        },
+        {
+          "id": "short7",
+          "title": "老范系列",
+          "roles": [],
+          "year": 2007,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short7.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short7.json"
+        },
+        {
+          "id": "short8",
+          "title": "疯狂的酒店",
+          "roles": [],
+          "year": null,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short8.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short8.json"
+        },
+        {
+          "id": "short9",
+          "title": "一年不回家",
+          "roles": [],
+          "year": null,
+          "medium": "short",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-short9.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-short9.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/short.html"
+    },
+    {
+      "id": "student",
+      "label": "学生作品",
+      "label_en": "Student films",
+      "count": 7,
+      "works": [
+        {
+          "id": "lift",
+          "title": "电梯",
+          "roles": [],
+          "year": 2001,
+          "medium": "student",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-lift.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-lift.json"
+        },
+        {
+          "id": "knife",
+          "title": "玩刀",
+          "roles": [],
+          "year": 2002,
+          "medium": "student",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-knife.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-knife.json"
+        },
+        {
+          "id": "killer",
+          "title": "杀手",
+          "roles": [],
+          "year": 2003,
+          "medium": "student",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-killer.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-killer.json"
+        },
+        {
+          "id": "horse",
+          "title": "扁马",
+          "roles": [],
+          "year": 2003,
+          "medium": "student",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-horse.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-horse.json"
+        },
+        {
+          "id": "house",
+          "title": "房子还有往事",
+          "roles": [],
+          "year": 2004,
+          "medium": "student",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-house.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-house.json"
+        },
+        {
+          "id": "passion",
+          "title": "热爱",
+          "roles": [],
+          "year": 2004,
+          "medium": "student",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-passion.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-passion.json"
+        },
+        {
+          "id": "river",
+          "title": "在河边走走",
+          "roles": [],
+          "year": 2004,
+          "medium": "student",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-river.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-river.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/works.html#student"
+    },
+    {
+      "id": "writing",
+      "label": "剧本",
+      "label_en": "Screenplays",
+      "count": 8,
+      "works": [
+        {
+          "id": "room",
+          "title": "借宿女人帮",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-room.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-room.json"
+        },
+        {
+          "id": "writing1",
+          "title": "知情者",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-writing1.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-writing1.json"
+        },
+        {
+          "id": "writing2",
+          "title": "高兴家的爱情",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-writing2.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-writing2.json"
+        },
+        {
+          "id": "writing3",
+          "title": "魔术师传奇",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-writing3.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-writing3.json"
+        },
+        {
+          "id": "writing4",
+          "title": "神墓",
+          "roles": [
+            "参与编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-writing4.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-writing4.json"
+        },
+        {
+          "id": "writing5",
+          "title": "男欢女爱",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-writing5.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-writing5.json"
+        },
+        {
+          "id": "writing6",
+          "title": "北京偏北",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-writing6.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-writing6.json"
+        },
+        {
+          "id": "writing7",
+          "title": "张一一今年28",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "writing",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-writing7.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-writing7.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/works.html#writing"
+    },
+    {
+      "id": "theatre",
+      "label": "话剧",
+      "label_en": "Theatre",
+      "count": 8,
+      "works": [
+        {
+          "id": "stage1",
+          "title": "借宿女人帮",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": 2012,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-stage1.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-stage1.json"
+        },
+        {
+          "id": "stage3",
+          "title": "嘀沽大盗",
+          "roles": [
+            "编剧"
+          ],
+          "year": 2013,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-stage3.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-stage3.json"
+        },
+        {
+          "id": "stage2",
+          "title": "无“贱”道",
+          "roles": [
+            "编剧",
+            "导演",
+            "制作人"
+          ],
+          "year": null,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-stage2.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-stage2.json"
+        },
+        {
+          "id": "stage4",
+          "title": "人贱人@",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": null,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-stage4.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-stage4.json"
+        },
+        {
+          "id": "stage6",
+          "title": "我生命里的你们",
+          "roles": [
+            "编剧",
+            "导演"
+          ],
+          "year": null,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-stage6.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-stage6.json"
+        },
+        {
+          "id": "stage5",
+          "title": "聪明的阿凡提",
+          "roles": [
+            "导演"
+          ],
+          "year": null,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-stage5.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-stage5.json"
+        },
+        {
+          "id": "stage7",
+          "title": "民国屌丝的抗战传奇——嘀咕2",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-stage7.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-stage7.json"
+        },
+        {
+          "id": "pulse",
+          "title": "我的心跳分你一半",
+          "roles": [
+            "编剧"
+          ],
+          "year": null,
+          "medium": "theatre",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-pulse.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-pulse.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/theatre.html"
+    },
+    {
+      "id": "other",
+      "label": "其他创作",
+      "label_en": "Other projects",
+      "count": 1,
+      "works": [
+        {
+          "id": "tonghua",
+          "title": "通化故事",
+          "roles": [],
+          "year": null,
+          "medium": "other",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-tonghua.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-tonghua.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/works.html#other"
+    },
+    {
+      "id": "pending",
+      "label": "短剧",
+      "label_en": "Short dramas",
+      "count": 3,
+      "works": [
+        {
+          "id": "youth",
+          "title": "我们正年少",
+          "roles": [
+            "监制"
+          ],
+          "year": 2025,
+          "medium": "pending",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-youth.html",
+          "direct_url": "https://www.iqiyi.com/v_2556woq1ypg.html",
+          "record": "https://shiweicong1234.github.io/work-youth.json"
+        },
+        {
+          "id": "goddess",
+          "title": "女战神来临",
+          "roles": [
+            "监制"
+          ],
+          "year": 2022,
+          "medium": "pending",
+          "market": null,
+          "status": null,
+          "url": "https://shiweicong1234.github.io/film-goddess.html",
+          "direct_url": "https://vo.youku.com/v_show/id_XNTkxOTMzODI4OA==.html",
+          "record": "https://shiweicong1234.github.io/work-goddess.json"
+        },
+        {
+          "id": "project1",
+          "title": "少妇的反击",
+          "roles": [
+            "导演"
+          ],
+          "year": null,
+          "medium": "pending",
+          "market": null,
+          "status": "unreleased",
+          "url": "https://shiweicong1234.github.io/film-project1.html",
+          "direct_url": null,
+          "record": "https://shiweicong1234.github.io/work-project1.json"
+        }
+      ],
+      "url": "https://shiweicong1234.github.io/works.html#pending"
+    }
+  ],
+  "domestic": [
+    {
+      "id": "cold",
+      "title": "重生之冷宫外传",
+      "roles": [
+        "导演"
+      ],
+      "year": 2024,
+      "medium": "vertical",
+      "market": "domestic",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-cold.html",
+      "direct_url": "https://www.bilibili.com/video/BV1T1z3YJEKB/",
+      "record": "https://shiweicong1234.github.io/work-cold.json"
+    },
+    {
+      "id": "alien",
+      "title": "抓住那个外星人",
+      "roles": [
+        "导演"
+      ],
+      "year": 2026,
+      "medium": "vertical",
+      "market": "domestic",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-alien.html",
+      "direct_url": "https://hongguoduanju.com/player/7589952743406570558",
+      "record": "https://shiweicong1234.github.io/work-alien.json"
+    },
+    {
+      "id": "former",
+      "title": "天价总裁的霸道前妻",
+      "roles": [
+        "制作",
+        "开发"
+      ],
+      "year": 2023,
+      "medium": "vertical",
+      "market": "domestic",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-former.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-former.json"
+    },
+    {
+      "id": "project2",
+      "title": "第二次初吻",
+      "roles": [
+        "编剧",
+        "导演"
+      ],
+      "year": null,
+      "medium": "vertical",
+      "market": "domestic",
+      "status": "unreleased",
+      "url": "https://shiweicong1234.github.io/film-project2.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-project2.json"
+    }
+  ],
+  "overseas": [
+    {
+      "id": "jp1",
+      "title": "万亿富豪的乖巧前妻是大佬",
+      "roles": [],
+      "year": 2025,
+      "medium": "vertical",
+      "market": "overseas",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-jp1.html",
+      "direct_url": "https://www.dramabox.com/ja/video/42000011993_%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%81%AE%E5%A4%A7%E4%BA%BA%E3%81%97%E3%81%84%E5%85%83%E5%A6%BB%E3%81%AF%E5%A4%A7%E7%89%A9%E3%81%A0%E3%81%A3%E3%81%9F/700769287_Episode-1",
+      "record": "https://shiweicong1234.github.io/work-jp1.json"
+    },
+    {
+      "id": "jp2",
+      "title": "和暴君大佬极限拉扯的三年",
+      "roles": [],
+      "year": 2025,
+      "medium": "vertical",
+      "market": "overseas",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-jp2.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-jp2.json"
+    },
+    {
+      "id": "jp3",
+      "title": "惊！我丈夫的小三是我安排的",
+      "roles": [],
+      "year": 2025,
+      "medium": "vertical",
+      "market": "overseas",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-jp3.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-jp3.json"
+    },
+    {
+      "id": "jp4",
+      "title": "男装复仇姬",
+      "roles": [],
+      "year": 2025,
+      "medium": "vertical",
+      "market": "overseas",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-jp4.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-jp4.json"
+    },
+    {
+      "id": "jp5",
+      "title": "昼颜之后：暗夜狩猎",
+      "roles": [],
+      "year": 2025,
+      "medium": "vertical",
+      "market": "overseas",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-jp5.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-jp5.json"
+    },
+    {
+      "id": "jp6",
+      "title": "毒之家",
+      "roles": [],
+      "year": 2025,
+      "medium": "vertical",
+      "market": "overseas",
+      "status": null,
+      "url": "https://shiweicong1234.github.io/film-jp6.html",
+      "direct_url": null,
+      "record": "https://shiweicong1234.github.io/work-jp6.json"
+    }
+  ],
+  "channel_guide": "https://shiweicong1234.github.io/channels.json",
+  "notes": "按媒介分类，竖屏剧单列并按市场分组。分工、播出状态和版本以各片 record 为准。"
+}

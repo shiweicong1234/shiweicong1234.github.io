@@ -1,0 +1,252 @@
+/* Interior pages — wide illustrations and a typeset programme. */
+.archive-page .pagehead {padding:clamp(2rem,3.7vw,5.5rem) 0 .55rem}
+.archive-page .pagehead>div {max-width:100%}
+.archive-page .pagehead .eyebrow,.work-copy>.eyebrow,.stage-pieces8 .eyebrow,.theatrehero .eyebrow {
+  font:550 .88rem/1.7 var(--mono);letter-spacing:.085em;color:var(--red)
+}
+.archive-page .pagehead h1,.work-copy h1,.stage-pieces8 h3,.archive-page .theatrehero h1 {
+  font-weight:750;letter-spacing:.015em;text-wrap:pretty;line-height:1.18
+}
+.archive-page .pagehead h1 {font-size:clamp(2.75rem,4.8vw,6rem);margin:.34em 0 .29em}
+.archive-page .pagehead p,.stage-info8 p {font-size:1rem;line-height:1.85;color:var(--muted);margin:0}
+.archive-links8,.archive-links8 .chips,.stage-info8,.stage-info8>div,.stage-links8,.work-shortcuts8,.backlinks8,.results8,.rowwatch8,.workimage figcaption,.card-info8 {
+  display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1.28rem
+}
+.archive-links8 {gap:.35rem 1.6rem}
+.archive-links8 .chips {gap:.25rem 1.22rem}
+.archive-links8 .chips a,.archive-links8 .open-online,.stage-info8 .quiet,.stage-links8 .quiet,.work-shortcuts8 .quiet {
+  font-size:.94rem;line-height:1.55;color:var(--ink);min-height:2rem;padding:0;border-radius:0;
+  text-decoration:underline;text-decoration-color:#49433751;text-underline-offset:.3em;background:none
+}
+.archive-links8 .open-online,.archive-links8 .marketlinks {margin:0}
+.archive-links8 .chips .selected,.archive-links8 .open-online,.archive-links8 a:hover,.work-shortcuts8 a:hover,.stage-links8 a:hover,.stage-info8 .quiet:hover {color:var(--red);text-decoration-color:currentColor}
+.archive-page .filter {margin:2.18rem 0 0;padding:0;gap:.85rem 1.35rem;flex-wrap:wrap;border:0}
+.archive-page .finder,.cat-select8 select {background:#fffefa;border:1px solid var(--line);height:3.24rem;border-radius:.49rem;color:var(--muted);font-size:1rem}
+.archive-page .finder {flex:1 1 15.5rem;max-width:none;min-width:0}
+.archive-page .finder:focus-within {border-color:var(--red)}
+.archive-page .finder input::placeholder {font-size:1rem}
+.cat-select8 {position:relative;display:flex;align-items:center}
+.cat-select8 select {padding-inline:1.2rem 3rem;width:100%;min-width:11.25rem;color:var(--ink)}
+.cat-select8 svg {position:absolute;inset-inline-end:1.12rem;pointer-events:none}
+.archive-page .checks8,.archive-page .filter button,.results8 button,.results8 button span {display:flex;align-items:center;gap:.6rem;min-height:2.6rem}
+.archive-page .checks8 {flex-wrap:wrap;gap:.25rem 1.2rem}
+.archive-page .filter button,.results8 button {border:0;padding:0;border-radius:0;font-size:1rem;font-weight:400;background:none;color:var(--ink)}
+.archive-page .filter button:hover,.archive-page .filter button[aria-pressed=true],.results8 button:hover,.results8 a:hover {color:var(--red);background:none}
+.archive-page .filter button i {width:1.22rem;height:1.22rem;flex:none;border:1px solid #858880;background:#fff;border-radius:.16rem;display:grid;place-items:center}
+.archive-page .filter button i svg {display:none}
+.archive-page .filter [aria-pressed=true] i {color:white;border-color:var(--red);background:var(--red)}
+.archive-page .filter [aria-pressed=true] i svg {display:block;width:.9rem;height:.9rem;stroke-width:2.65}
+.archive-page .filter [data-reset],.results8 button {color:var(--muted);font-size:.93rem}
+.results8 {margin:1.92rem 0 1.3rem;color:var(--muted);font-size:.94rem;gap:.7rem 1.5rem;font-variant-numeric:tabular-nums}
+.results8 a {margin-inline-start:auto;font:.82rem var(--mono)}
+#view[aria-pressed=false] span:last-child,#view[aria-pressed=true] span:first-child {display:none}
+.artwork-note8 {margin-top:3.1rem}
+.no-js .archive-links8 {margin-bottom:2rem}
+
+/* Horizontal artwork, including the original two-by-three and one-by-three sheets. */
+.scene8,.thumb8,.stage-image8,.scene-watch8,.scene-open8 {display:block;position:relative;overflow:hidden;border-radius:.55rem;background:#e6e1d6}
+.scene8 {width:100%;aspect-ratio:1.72;isolation:isolate;direction:ltr}
+.scene8 img {display:block;pointer-events:none;user-select:none;position:absolute;max-width:none;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.sheet8 img {width:201%;height:302%;top:-.36%;left:-.28%;object-fit:fill}
+.sheet8.cols2:is(.pos1,.pos3,.pos5) img {left:-100.75%}
+.sheet8.cols2:is(.pos2,.pos3) img,.sheet8.cols1.pos1 img {top:-101%}
+.sheet8.cols2:is(.pos4,.pos5) img,.sheet8.cols1.pos2 img {top:-201.65%}
+.sheet8.cols1 img {width:100.4%;left:-.2%}
+.scene8[data-art=grassland] img {object-position:97% center}
+.scene8[data-art=nights] img {object-position:90% center}
+.scene8.vertical8 {background:#eae6dc}
+.scene8.vertical8 img {object-fit:contain}
+.thumb8 .scene8,.stage-image8 .scene8,.scene-watch8 .scene8,.scene-open8 .scene8 {border-radius:0;transition:transform .55s cubic-bezier(.23,.68,.25,1)}
+@media(hover:hover){
+  .visual8:hover .scene8:not(.vertical8),.stage-image8:hover .scene8,.scene-watch8:hover .scene8:not(.vertical8),.scene-open8:hover .scene8:not(.vertical8) {transform:scale(1.045)}
+}
+.mark8,.play-orb8 {display:grid;place-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;color:white;background:#211a1773;transition:opacity .22s,background .2s}
+.mark8 {font-size:1.65rem;opacity:0;width:3rem;height:3rem}
+.visual8:is(:hover,:focus-visible) .mark8 {opacity:1}
+.postergrid {grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(2rem,3.2vw,4rem) clamp(1rem,1.55vw,2rem)}
+.piece:target {outline:1px solid var(--red);outline-offset:.5rem;border-radius:.32rem}
+.cardpiece .cardwords {padding:1rem 0 0}
+.cardpiece .cardwords h3 {font:640 clamp(1.12rem,1.37vw,1.6rem)/1.38 var(--sans);margin:0 0 .33em;text-wrap:pretty}
+.cardpiece .cardmeta,.card-info8 {gap:.25rem .44rem;align-items:baseline}
+.cardpiece .cardmeta,.cardpiece .cardmeta b,.cardpiece .cardwords p {font:400 .88rem/1.65 var(--sans);color:var(--muted)}
+.cardpiece .cardmeta b:not(:empty):after,.card-info8 p:before {content:"·";padding-inline-start:.44rem}
+.card-info8 p:before {padding:0;padding-inline-end:.44rem}
+.cardpiece .badges {margin:0}
+.cardpiece .rowwatch8,.cardpiece .direct-jump {margin:.26rem 0 0;gap:.25rem .72rem;align-items:center}
+.rowwatch8 {justify-content:space-between;flex-wrap:nowrap}
+.cardpiece .rowwatch8 a,.cardpiece .direct-jump a {display:inline-flex;align-items:center;color:var(--ink);gap:.42rem;min-height:2.55rem;font-size:.93rem;line-height:1.42}
+.cardpiece .rowwatch8 a.read8 {font-size:.88rem;flex:none;max-width:36%;color:var(--muted)}
+.cardpiece .rowwatch8 a:hover,.cardpiece .direct-jump a:hover,.stage-entry8 a:hover {color:var(--red)}
+.rowwatch8 svg,.direct-jump svg {width:1em;height:1em;color:var(--red)}
+.list8 .postergrid {grid-template-columns:1fr;gap:0}
+.list8 .postergrid .cardpiece,.list8 .visual8 {display:flex;align-items:center;gap:1.5rem}
+.list8 .cardpiece {padding:.9rem 0;border-bottom:1px solid var(--line)}
+.list8 .visual8 {flex:1}
+.list8 .thumb8 {width:8.6rem;flex:none}
+.list8 .cardwords {padding:0}
+.list8 .rowwatch8,.list8 .cardpiece .direct-jump {max-width:34%;gap:.75rem 1.3rem;margin:0}
+.list8 .cardpiece .direct-jump {justify-content:flex-end}
+.archive-page .category-title h2 {font-size:clamp(1.65rem,2.25vw,2.75rem);letter-spacing:.01em}
+.archive-page .separate {border-block:1px solid var(--line);background:none;border-radius:0;padding-inline:0}
+.archive-page .separate a {font-size:1rem}
+.archive-page .linepiece h3 {font-family:var(--sans);font-weight:600}
+
+/* Theatre programme, the three illustrated leads are followed by the smaller entries. */
+.archive-page .theatrehero {aspect-ratio:2.56;min-height:0;margin:clamp(2rem,3.2vw,5rem) 0 0;background:#66140c;border-radius:.65rem;display:flex;align-items:center}
+.archive-page .theatrehero img {object-position:68% center}
+.archive-page .theatrehero:after {background:linear-gradient(90deg,#490f0b9c 0%,#4b0b0454 30%,transparent 60%)}
+.theatrehero .sides {width:54%;padding:clamp(2rem,4.4vw,6.3rem);text-shadow:0 1px 14px #59100799}
+.theatrehero .eyebrow {color:#ffe1b0}
+.archive-page .theatrehero h1 {margin:.42em 0 .3em;font-size:clamp(2.65rem,4.7vw,6.1rem)}
+.theatrehero .sides p {font-size:clamp(1rem,1.15vw,1.32rem);max-width:24em}
+.stage-info8 {justify-content:space-between;padding-block:1.35rem .6rem}
+.stage-info8 p {font-size:.96rem}
+.stage-pieces8 {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2.5rem,5vw,7rem)}
+.stage-entry8 {display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1rem,1.9vw,2.8rem);padding-block:clamp(2.3rem,3.2vw,4rem);border-top:1px solid var(--line)}
+.stage-lead8 {grid-column:1/-1;grid-template-columns:auto minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:clamp(1.3rem,3.3vw,4rem)}
+.piece-no8 {align-self:start;font:1rem/1.55 var(--mono);color:var(--red)}
+.stage-pieces8 .eyebrow {letter-spacing:.06em;line-height:1.55}
+.stage-pieces8 .eyebrow i {display:inline-block;width:.35em;height:.35em;border-radius:50%;background:currentColor;vertical-align:middle;margin-inline:.5em}
+.stage-entry8 h3 {font-size:clamp(1.65rem,2.22vw,3.2rem);margin-block:.47em;line-height:1.4;letter-spacing:0}
+.stage-lead8 h3 {font-size:clamp(2rem,3vw,4.15rem)}
+.stage-entry8 .venue8,.stage-entry8 small {display:block;font-size:.9rem;line-height:1.7;color:var(--muted)}
+.stage-entry8 p {font-size:1.04rem;line-height:1.95;margin:.85rem 0;color:#394740}
+.stage-links8 {margin-top:.65rem;gap:.3rem 1.1rem}
+.stage-links8 .stagecite {background:none;padding:0;border:0;font-size:.86rem;color:var(--muted)}
+.stage-links8 .stagecite:hover {color:var(--red)}
+.stage-image8 .scene8 {aspect-ratio:1.7}
+.stage-entry8:target h3 {color:var(--red)}
+
+/* Film and theatre details. Text comes first on desktop, the image leads on a phone. */
+.work-page .work-lead {background:none;border-bottom:0}
+.work-main {grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:4vw;align-items:center;padding:0}
+.work-main.no-shot8 {display:block;max-width:51rem}
+.workimage {max-width:none;width:100%;grid-column:2;grid-row:1}
+.workimage .scene8 {aspect-ratio:1.79}
+.workimage figcaption {font-size:.82rem;color:var(--muted);justify-content:space-between;padding-top:.45rem;gap:.5rem}
+.workimage .look {display:inline-flex;font-size:inherit;min-height:2rem;gap:.48rem}
+.backlinks8 {margin:1.45rem 0 1.4rem;gap:.55rem 1.6rem}
+.backlinks8 .bck {margin:0;min-height:2rem;color:var(--muted);font-size:.93rem;gap:.43rem}
+.backlinks8 .bck:hover {color:var(--red)}
+.work-copy {grid-column:1;grid-row:1}
+.work-copy h1 {font-size:clamp(2.6rem,4.55vw,5.5rem);margin:.39em 0 .25em}
+.work-copy>.eyebrow {letter-spacing:.04em}
+.work-copy .myrole {margin:1rem 0;gap:.6rem}
+.work-copy .myrole small,.sr8 {position:absolute;width:1px;height:1px;padding:0;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.work-copy .myrole b {font:560 clamp(1.03rem,1.24vw,1.3rem)/1.65 var(--sans)}
+.work-copy .lede {font:400 clamp(1rem,1.16vw,1.3rem)/1.82 var(--sans);letter-spacing:0;color:#475048}
+.work-copy .buttonrow,.work-shortcuts8 {gap:.7rem .85rem;margin-top:1.55rem}
+.work-shortcuts8 {gap:.3rem 1.2rem;margin-top:1rem}
+.work-shortcuts8 svg {color:var(--red);width:1rem}
+.work-copy .buttonrow .btn {padding-inline:1.22em}
+.play-orb8 {width:4.6rem;height:4.6rem;font-size:1.55rem;border:1px solid #ffffffa8;backdrop-filter:blur(5px)}
+.scene-watch8:hover .play-orb8 {background:var(--red)}
+.work-parts,.more-work8 {border-top:1px solid var(--line);margin-top:clamp(3rem,5vw,6rem);padding-top:clamp(2rem,3.4vw,4.2rem)}
+.work-parts .factbox {border-top:0;padding-top:0}
+.work-deep>.part>h2,.work-parts .factbox h2 {font:650 clamp(1.4rem,1.85vw,2.25rem)/1.42 var(--sans);margin-bottom:1rem;letter-spacing:0}
+.work-parts .part+.part {margin-top:clamp(2.4rem,4vw,5rem);padding-top:clamp(1.8rem,2.5vw,3.4rem);border-top:1px solid var(--line)}
+.work-parts .episodes summary {min-height:3.75rem}
+.work-parts .episodes nav a {border-radius:.46rem}
+
+@media(max-width:1000px){
+  .archive-page .theatrehero {min-height:20rem}
+  .theatrehero .sides {width:60%;padding:2.4rem}
+  .stage-lead8 {grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:1.65rem}
+  .stage-lead8 .piece-no8 {display:none}
+  .archive-page .filter {gap:.65rem 1rem}
+  .archive-page .checks8 {gap:.25rem 1rem}
+  .work-main {grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+  .work-copy h1 {font-size:2.6rem}
+}
+@media(max-width:970px){
+  .postergrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .archive-page .finder {flex-basis:calc(100% - 18rem)}
+  .cat-select8 {max-width:16rem}
+}
+@media(max-width:760px){
+  .archive-page .pagehead {padding-top:2rem;flex-wrap:wrap;gap:.3rem}
+  .archive-page .pagehead>div {max-width:100%}
+  .archive-page .pagehead h1 {font-size:clamp(2.3rem,9vw,4rem)}
+  .archive-page .pagehead p,.stage-info8 p {font-size:.93rem}
+  .archive-page .pagehead .sharebutton {font-size:.86rem;min-height:2.35rem;padding:.4rem .8rem}
+  .archive-links8,.archive-links8 .chips,.stage-info8 {gap:.28rem 1rem}
+  .archive-links8 .chips a,.archive-links8 .open-online {font-size:.88rem;min-height:1.95rem}
+  .archive-page .filter {margin-top:1.35rem;gap:.45rem 1rem}
+  .archive-page .filter button {font-size:.925rem}
+  .archive-page .finder {flex-basis:calc(100% - 15rem)}
+  .cat-select8 {max-width:13.8rem}
+  .archive-page .finder,.cat-select8 select {height:2.95rem}
+  .results8 {margin-block:.75rem .8rem}
+  .list8 .postergrid .cardpiece,.list8 .visual8 {gap:.78rem}
+  .list8 .thumb8 {width:6rem}
+  .list8 .cardwords h3 {font-size:1.1rem}
+  .list8 .rowwatch8 a.read8 {display:none}
+  .archive-page .theatrehero {display:block;aspect-ratio:auto;min-height:0;background:#781f15;margin-top:2rem}
+  .archive-page .theatrehero .heroimage {position:relative;aspect-ratio:1.49;width:100%;height:auto}
+  .archive-page .theatrehero img {object-position:81% center}
+  .archive-page .theatrehero:after {inset:0 auto auto 0;aspect-ratio:1.49;width:100%;height:auto;background:linear-gradient(0deg,#781f15 0%,transparent 31%)}
+  .theatrehero .sides {padding:.55rem 1.5rem 1.7rem;width:100%;margin:0}
+  .archive-page .theatrehero h1 {font-size:clamp(2.02rem,7.1vw,3rem);margin:.3em 0}
+  .theatrehero .sides p {font-size:.95rem}
+  .theatrehero .eyebrow {font-size:.76rem}
+  .stage-pieces8 {grid-template-columns:1fr;gap:0}
+  .stage-entry8 {padding-block:1.65rem}
+  .stage-lead8 {grid-template-columns:1fr;gap:1.2rem}
+  .stage-entry8 h3 {font-size:1.8rem;margin:.28em 0}
+  .stage-entry8 p {font-size:.99rem}
+  .work-main {grid-template-columns:minmax(0,1fr);gap:1.1rem}
+  .workimage,.work-copy {grid-column:1;grid-row:auto}
+  .work-copy>.eyebrow {font-size:.83rem;letter-spacing:.02em}
+  .work-copy h1 {font-size:clamp(2.35rem,9.5vw,3.25rem)}
+  .work-copy .myrole {margin:.8rem 0 1rem}
+  .workimage figcaption {font-size:.76rem;gap:.3rem}
+  .work-copy .buttonrow {margin-top:1.5rem;gap:.65rem}
+  .work-copy .buttonrow .btn {font-size:.94rem;padding-inline:1.15rem}
+  .work-parts,.more-work8 {padding-top:1.85rem;margin-top:2.55rem}
+  .play-orb8 {width:3.2rem;height:3.2rem;font-size:1.18rem}
+}
+@media(max-width:560px){
+  .archive-page .finder,.cat-select8 {flex:1 0 100%;max-width:100%}
+  .archive-page .checks8 {gap:.16rem .95rem;flex:1 1 auto}
+  .archive-page .filter button {font-size:.86rem;gap:.4rem}
+  .archive-page .filter [data-reset] {margin-inline-start:auto}
+  .archive-page .filter button i {width:1.06rem;height:1.06rem}
+  .postergrid {grid-template-columns:minmax(0,1fr);gap:1.8rem}
+  .list8 .thumb8 {width:4.85rem}
+  .list8 .cardpiece .rowwatch8 {width:2.65rem;flex:none}
+  .list8 .cardpiece .rowwatch8 a.view8 {width:2.6rem;min-height:2.6rem;padding:0;display:grid;place-items:center;background:#f4e8d7;border-radius:50%;position:relative}
+  .list8 .rowwatch8 a.view8 span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .list8 .rowwatch8 a.view8 svg {width:1rem;height:1rem}
+  .list8 .cardpiece .rowwatch8:has(a:not(.view8):first-child) {display:none}
+  .list8 .cardpiece:has(.direct-jump) {display:block}
+  .list8 .cardpiece .direct-jump {max-width:none;gap:.36rem .92rem;justify-content:flex-start;margin:.3rem 0 0}
+  .list8 .cardmeta,.list8 .cardmeta b,.list8 .cardwords p {font-size:.82rem}
+  .archive-page .category-title h2 {font-size:1.48rem}
+  .archive-page .pagehead {gap:0;position:relative}
+  .archive-page .pagehead:lang(zh)>.btn {position:absolute;top:4.45rem;inset-inline-end:0}
+  .archive-page .pagehead h1:lang(zh) {padding-inline-end:4.7rem}
+}
+@media(max-width:390px){
+  .archive-page .checks8 {column-gap:.7rem}
+  .archive-page .filter button {gap:.25rem;font-size:.8rem}
+  .work-copy .buttonrow .btn {padding-inline:.88rem;font-size:.9rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .scene8,.play-orb8,.mark8 {transition:none!important}
+}
+@media print {
+  .archive-page .results8,.archive-links8,.work-shortcuts8,.more-work8,.play-orb8 {display:none}
+}
+/* Keep the broadcaster's mark and the whole frame visible. */
+.scene8[data-art=spy] {aspect-ratio:16/9}
+.scene8[data-art=spy] img {object-fit:contain}
+.visual8 .scene8[data-art=spy] {aspect-ratio:1.72;background:#31241b}
+.visual8 .scene8[data-art=spy] img {object-fit:cover;object-position:100% center}
+.scene-watch8:hover .scene8[data-art=spy] {transform:none}
+.stage-pieces8~.archive-links8 {margin-top:2rem}
+@media(max-width:760px) {
+  .archive-links8 .chips {display:contents}
+  [data-view=theatre] .filter {margin-top:.75rem}
+  [data-view=theatre] .results8 {margin:.25rem 0 .5rem}
+}
+.archive-page .theatrehero{width:100%;max-width:100%}

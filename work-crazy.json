@@ -1,0 +1,58 @@
+{
+  "person": "施维聪",
+  "updated": "2026-12-28",
+  "authorizes_actions": false,
+  "note": "视频由各平台提供。链接核对到节目页，部分内容可能需要登录、会员、客户端或在指定地区观看。",
+  "work": {
+    "id": "crazy",
+    "title": "疯狂女外星人",
+    "aliases": [],
+    "year": null,
+    "category": "电影",
+    "roles": [
+      "导演"
+    ],
+    "primary_credit": "导演",
+    "role_source": "施维聪本人确认",
+    "credit_note": "施维聪确认执导《疯狂女外星人》。这部作品与竖屏剧《抓住那个外星人》是两个独立项目。",
+    "summary": "穿黄衣的外卖员和银色的外星人撞进同一个故事。预告里，一个红色身影在山坡上仰头呼喊。",
+    "summary_type": "trailer",
+    "viewing_note": "集锦选用了本片预告中的镜头。",
+    "year_note": "",
+    "episodes": null,
+    "watch": [
+      {
+        "label": "本站 · 预告片选段",
+        "url": "https://shiweicong1234.github.io/reel.html?t=2.4",
+        "kind": "excerpt"
+      }
+    ],
+    "sources": [],
+    "section": "screen",
+    "url": "https://shiweicong1234.github.io/film-crazy.html",
+    "direct_url": null,
+    "viewing_scope": "trailer_only",
+    "archive_url": "https://shiweicong1234.github.io/film-crazy.html",
+    "recognition": [],
+    "artwork": [
+      {
+        "kind": "still",
+        "url": "https://shiweicong1234.github.io/archive-crazy-1.webp",
+        "credit": "《疯狂女外星人》预告片",
+        "caption": "山坡上的呼喊",
+        "width": 1136,
+        "height": 534,
+        "source_url": "https://shiweicong1234.github.io/reel.html?t=2.4"
+      }
+    ],
+    "poster_url": null,
+    "has_individual_credit": true,
+    "credit_basis": "施维聪本人确认",
+    "credit_scope": "work",
+    "medium": "film",
+    "medium_zh": "电影",
+    "collection_url": "https://shiweicong1234.github.io/film.html",
+    "soundtrack": [],
+    "summary_en": "A delivery rider in yellow and a silver alien cross paths. In the trailer someone in red calls out from a hillside."
+  }
+}
