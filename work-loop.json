@@ -128,6 +128,11 @@
         "source": "片尾职员表",
         "source_type": "on_screen_credit"
       }
-    ]
+    ],
+    "script_excerpt": {
+      "url": "https://shiweicong1234.github.io/scripts.html#loop",
+      "data": "https://shiweicong1234.github.io/scripts.json",
+      "language": "zh-CN"
+    }
   }
 }

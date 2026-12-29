@@ -56,5 +56,19 @@
       "full_text_published_here": false,
       "editorial_note": "在电影学院的最后一年，施维聪把镜头架在火车站，拍了四个靠车站讨生活的年轻人。火车来去，少年们留在原地。后来，这部 35 毫米短片和它的导演一起走进了《银幕追求》第三卷。这段文字是本站根据作品资料写的导读。"
     }
+  ],
+  "script_excerpts": [
+    {
+      "id": "loop",
+      "title": "反转时空爱上你",
+      "url": "https://shiweicong1234.github.io/scripts.html#loop",
+      "data": "https://shiweicong1234.github.io/scripts.json"
+    },
+    {
+      "id": "stage3",
+      "title": "嘀沽大盗",
+      "url": "https://shiweicong1234.github.io/scripts.html#stage3",
+      "data": "https://shiweicong1234.github.io/scripts.json"
+    }
   ]
 }

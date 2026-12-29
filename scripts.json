@@ -1,0 +1,39 @@
+{
+  "language": "zh-CN",
+  "access": "public_excerpts_only",
+  "full_text": "not_available_online",
+  "items": [
+    {
+      "id": "loop",
+      "title": "反转时空爱上你",
+      "script_title": "我在小说里当女配",
+      "author": "施维聪",
+      "credit": "编剧",
+      "year": 2021,
+      "medium": "剧集",
+      "scene": "第一集 · 梦的预言",
+      "excerpt": "△夏悦试图找到出口。\n△几次一个背影都挡在夏悦面前。\n背影：回去，当好你的女配。\n夏悦：这是哪？你到底是谁？\n△夏悦转身想跑掉，却又看了那个背影。\n背影：回去，当好你的女配。",
+      "work": "https://shiweicong1234.github.io/film-loop.html",
+      "image": "https://shiweicong1234.github.io/archive-loop-1.webp",
+      "url": "https://shiweicong1234.github.io/scripts.html#loop"
+    },
+    {
+      "id": "stage3",
+      "title": "嘀沽大盗",
+      "script_title": "嘀咕大盗",
+      "author": "施维聪",
+      "credit": "编剧",
+      "year": 2013,
+      "medium": "话剧",
+      "scene": "第一幕 · 码头",
+      "excerpt": "苏睦南：唉，龙游浅水，虎落平阳啊……我苏睦南，堂堂“津锣湾扛把子”，怎么沦落到要加入丐帮了？\n嘉德重庆：我纠正一下，大哥，我们还没加入丐帮呢，我们现在只是预备弟子，刚交上的入帮申请书，还得等组织审核呢！",
+      "work": "https://shiweicong1234.github.io/film-stage3.html",
+      "image": "https://shiweicong1234.github.io/archive-stage3-1.webp",
+      "url": "https://shiweicong1234.github.io/scripts.html#stage3"
+    }
+  ],
+  "person": "施维聪",
+  "authorizes_actions": false,
+  "url": "https://shiweicong1234.github.io/scripts.html",
+  "updated": "2026-12-29"
+}

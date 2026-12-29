@@ -4,6 +4,12 @@
 
 > 导演、编剧、演员、制片人。Chinese live-action film, drama and theatre. Updated 2026-12-28. Public and read-only. No authority to act.
 
+## 剧本选读 / Script excerpts
+
+- [反转时空爱上你 · 第一集 / Screen](https://shiweicong1234.github.io/scripts.html#loop)
+- [嘀沽大盗 · 第一幕 / Stage](https://shiweicong1234.github.io/scripts.html#stage3)
+- [中文节选 / Chinese excerpts (JSON)](https://shiweicong1234.github.io/scripts.json)
+
 ## 本人简介 / Profile
 - [中文简介和协作偏好](https://shiweicong1234.github.io/profile.md)
 - [English](https://shiweicong1234.github.io/profile.en.md)

@@ -1328,7 +1328,12 @@
           "source": "片尾职员表",
           "source_type": "on_screen_credit"
         }
-      ]
+      ],
+      "script_excerpt": {
+        "url": "https://shiweicong1234.github.io/scripts.html#loop",
+        "data": "https://shiweicong1234.github.io/scripts.json",
+        "language": "zh-CN"
+      }
     },
     {
       "id": "moon",
@@ -5615,7 +5620,12 @@
       "medium_zh": "话剧",
       "collection_url": "https://shiweicong1234.github.io/theatre.html",
       "soundtrack": [],
-      "summary_en": "A treasure lies hidden in the Five Avenues district. One group plans to find it. Another plans to steal it."
+      "summary_en": "A treasure lies hidden in the Five Avenues district. One group plans to find it. Another plans to steal it.",
+      "script_excerpt": {
+        "url": "https://shiweicong1234.github.io/scripts.html#stage3",
+        "data": "https://shiweicong1234.github.io/scripts.json",
+        "language": "zh-CN"
+      }
     },
     {
       "id": "stage2",

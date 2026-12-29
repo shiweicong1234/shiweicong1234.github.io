@@ -82,7 +82,9 @@
     "locales": "https://shiweicong1234.github.io/languages.json",
     "reel": "https://shiweicong1234.github.io/reel.json",
     "video": "https://shiweicong1234.github.io/reel.mp4",
-    "screening_room": "https://shiweicong1234.github.io/reel.html#online"
+    "screening_room": "https://shiweicong1234.github.io/reel.html#online",
+    "scripts": "https://shiweicong1234.github.io/scripts.html",
+    "script_excerpts": "https://shiweicong1234.github.io/scripts.json"
   },
   "acting": [
     {
