@@ -66,11 +66,12 @@
     "artwork": [
       {
         "kind": "poster",
-        "url": "https://shiweicong1234.github.io/archive-loop-1.webp",
-        "credit": "施维聪 · 项目宣传资料",
+        "url": "https://shiweicong1234.github.io/archive-loop-iqiyi.webp",
+        "credit": "iQIYI",
         "caption": "",
-        "width": 1245,
-        "height": 1660
+        "width": 1200,
+        "height": 1600,
+        "source_url": "https://www.iq.com/album/反转时空爱上你-2021-1r47o2q2pox?lang=zh_cn"
       },
       {
         "kind": "poster",
@@ -98,7 +99,7 @@
         "height": 1287
       }
     ],
-    "poster_url": "https://shiweicong1234.github.io/archive-loop-1.webp",
+    "poster_url": "https://shiweicong1234.github.io/archive-loop-iqiyi.webp",
     "has_individual_credit": true,
     "credit_basis": "第 1 集和第 11 集片尾均列施维聪为编剧、导演、总制片人之一和出品人。",
     "credit_scope": "work",

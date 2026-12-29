@@ -168,7 +168,7 @@
 
 - 上线第 2 天，猫眼剧集网播实时热度第 16，热度值为 4523.38。 · 猫眼专业版 · 红红火火影视存档
 
-[施维聪 · 项目宣传资料](https://shiweicong1234.github.io/archive-loop-1.webp) · [开机时的剧名《我在小说里当女配》](https://shiweicong1234.github.io/archive-loop-2.webp) · [iQIYI](https://shiweicong1234.github.io/archive-loop-3.webp) · [上线第 2 天 · 猫眼剧集网播实时热度第 16](https://shiweicong1234.github.io/archive-loop-4.webp)
+[爱奇艺 · 反转时空爱上你](https://shiweicong1234.github.io/archive-loop-iqiyi.webp) · [开机时的剧名《我在小说里当女配》](https://shiweicong1234.github.io/archive-loop-2.webp) · [iQIYI](https://shiweicong1234.github.io/archive-loop-3.webp) · [上线第 2 天 · 猫眼剧集网播实时热度第 16](https://shiweicong1234.github.io/archive-loop-4.webp)
 
 ## [爱上你的日和月](https://shiweicong1234.github.io/film-moon.html)
 
